@@ -22,6 +22,10 @@ Vous pouvez ensuite aller sur `Gestion des lieux`.
 - Pour **déplacer une zone**, faites un appui long sur le marqueur puis glisser.
 Jeedom Connect possède aussi une fonction de Tracking qui vous permet de connaitre à tout moment la position de votre appareil. Les coordonnées GPS (latitude,longitude) sont accessibles dans la commande `Position` de votre équipement.  
 
+:::info Vos zones se mettent à jour en retard ?
+C'est le fonctionnement normal du geofencing seul. Si vous avez besoin d'une réaction rapide, activez le tracking : [geofencing ou tracking, lequel choisir ?](#geofencingTracking)
+:::
+
 <br/>
 <a name="configGeofence"></a>
 Ces actions peuvent également être réalisées depuis le plugin, en utilisant la petite `cible` sous votre équipement, ou via le bouton `Personnaliser les Geofencing` sur la page de configuration de votre équipement JC :  
@@ -55,6 +59,45 @@ Cliquez simplement sur le dernier icone en forme de `pin`, la carte se centre au
 
 Les petits pin bleus utilisés pour caractériser la zone peuvent être déplacés. Cliquez sur le point à déplacer, allez au nouvel endroit désiré, relachez la souris, voilà le point est déplacé !  
 Si vous connaissez les coordonnées GPS du nouveau point, vous pouvez également directement les saisir dans le tableau de droite, et la zone se mettra également à jour.
+
+## Geofencing ou tracking : lequel choisir ? {#geofencingTracking}
+
+| | Geofencing seul | Geofencing + tracking |
+| --- | --- | --- |
+| Entrée / sortie d'une zone | signalée par le système du téléphone, **souvent avec plusieurs minutes de retard** | calculée à chaque position envoyée |
+| Commande `Position` | mise à jour surtout aux entrées et sorties de zone | mise à jour pendant les déplacements |
+| Batterie | consommation très faible | consommation plus élevée pendant les déplacements |
+| Adapté à | savoir si quelqu'un est présent ou absent, quand quelques minutes d'écart ne gênent pas | agir **au bon moment**, par exemple ouvrir un portail avant d'arriver |
+
+### Pourquoi le geofencing réagit-il en retard ? {#geofencingDelay}
+
+Avec le geofencing seul, ce n'est pas Jeedom Connect qui surveille votre position : c'est le système du téléphone (les services Google Play sur Android, iOS sur iPhone). Pour économiser la batterie, il ne la vérifie que de temps en temps.
+
+- **Android** : Google annonce un délai de 2 à 3 minutes en moyenne, et jusqu'à 6 minutes quand le téléphone est resté longtemps immobile. Tant que le système croit le téléphone immobile, il réutilise l'ancienne position : l'entrée ou la sortie peut alors n'être détectée qu'à l'allumage de l'écran.
+- **iOS** : une sortie n'est souvent signalée qu'environ 200 m après la limite de la zone.
+
+Une fois l'entrée ou la sortie détectée, elle est envoyée aussitôt à Jeedom : ni l'application ni le plugin ne peuvent réduire ce délai.
+
+:::warning
+N'utilisez pas le geofencing seul pour une action qui doit avoir lieu à un moment précis (ouverture d'un portail ou d'un garage à votre arrivée). **Activez le tracking**, c'est la solution la plus fiable.
+:::
+
+### Le tracking {#tracking}
+
+Le tracking s'active dans les préférences de l'application, `Géolocalisation / Activer le tracking`. La position est relevée régulièrement pendant vos déplacements, et le GPS est coupé quand le téléphone ne bouge plus. Sur Android, une notification est affichée pendant le suivi.
+
+Le début d'un trajet dépend encore de la détection de mouvement du téléphone : un départ peut donc être vu avec un peu de retard. Une fois le suivi lancé, l'arrivée est détectée bien plus précisément qu'avec le geofencing seul.
+
+Pour **limiter la consommation**, vous pouvez n'activer le tracking que lorsqu'il est utile, depuis un scénario, avec la commande `Modifier Préférences Appli` et le paramètre `Activer le tracking` ([voir les commandes](/docs/documentation/plugin/equipment/commands)). Par exemple :
+
+- à la sortie de la zone `Travail` : activer le tracking ;
+- à l'entrée dans la zone `Maison` : le désactiver.
+
+### Améliorer le geofencing {#geofencingTips}
+
+- Utilisez un rayon d'au moins **200 m** : plus la zone est petite, plus le risque d'un retard ou d'une détection manquée est grand.
+- Sur Android, l'option `Précision geofencing élevée` (`Géolocalisation / Paramètres avancés`) améliore la réactivité pendant un déplacement, mais reste **moins fiable que le tracking** pour une consommation comparable pendant les déplacements : préférez le tracking.
+- Vérifiez les autorisations : localisation sur `Toujours autoriser`, position exacte activée et, sur Android, économie de batterie désactivée pour Jeedom Connect.
 
 ## Localisation depuis le plugin {#localisation}
 

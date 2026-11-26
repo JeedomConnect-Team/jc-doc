@@ -217,6 +217,11 @@ bonne lecture, et attention à vos clics !
 Les différentes cartes se centrent sur la position définie sur la page configuration du plugin JC.  
 Si ces informations ne sont pas renseignées, nous prenons alors les coordonnées de votre Jeedom (`Réglages / Systèmes / Configuration / Coordonnées`). Dans le cas où ces dernières ne sont pas indiquées, alors par défaut nous centrons sur Paris.
 
+## Mes zones de geofencing se mettent à jour en retard, pourquoi ? {#qGeofenceDelay}  
+
+C'est le système du téléphone (Android ou iOS) qui surveille les zones, et il ne vérifie la position que de temps en temps pour économiser la batterie : un retard de plusieurs minutes est normal.  
+Pour une réaction rapide (ouvrir un portail en arrivant, par exemple), activez le tracking : [plus d'informations ici](/docs/documentation/integration/geoloc#geofencingTracking)
+
 ## Comment formater une date/heure dans les widgets ? {#qDatetime}  
 
 Direction quelques exemples donnés [ici](/docs/documentation/plugin/types/widgets/index.md#momentjs)
