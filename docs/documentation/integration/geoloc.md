@@ -97,7 +97,29 @@ Pour **limiter la consommation**, vous pouvez n'activer le tracking que lorsqu'i
 
 - Utilisez un rayon d'au moins **200 m** : plus la zone est petite, plus le risque d'un retard ou d'une détection manquée est grand.
 - Sur Android, l'option `Précision geofencing élevée` (`Géolocalisation / Paramètres avancés`) améliore la réactivité pendant un déplacement, mais reste **moins fiable que le tracking** pour une consommation comparable pendant les déplacements : préférez le tracking.
-- Vérifiez les autorisations : localisation sur `Toujours autoriser`, position exacte activée et, sur Android, économie de batterie désactivée pour Jeedom Connect.
+- Vérifiez les autorisations : localisation sur `Toujours autoriser`, position exacte activée et, sur Android, économie de batterie désactivée pour Jeedom Connect. Si l'accès à la position est réduit, un avertissement s'affiche dans la partie `Géolocalisation` des Préférences de l'application ; appuyez dessus pour ouvrir les réglages du téléphone.
+
+## Positions reçues par Jeedom {#positions}
+
+Le téléphone n'envoie pas toujours sa position du moment : il peut renvoyer une position gardée en cache par le système (par exemple quand l'application est relancée en arrière-plan), des positions enregistrées sans réseau, ou une position peu précise. Le plugin trie donc ce qu'il reçoit :
+
+| Position reçue | Historique | Commandes `Position` / `Distance` | Zones |
+| --- | --- | --- | --- |
+| Récente et précise | ✅ | mises à jour | mises à jour |
+| Envoyée en retard (plus de 5 minutes, par exemple sans réseau) | ✅ | mises à jour **sans déclencher** de scénario | inchangées |
+| Déjà ancienne quand le téléphone l'a enregistrée, plus ancienne que la dernière reçue, ou imprécise (50 m et plus, 400 m et plus en voiture) | ✅ | inchangées | inchangées |
+
+Chaque valeur est ajoutée à l'historique de sa commande (si elle est historisée) **à la date où la position a été relevée**, pas à la date de réception.
+
+Les **entrées et sorties de zone** signalées par le système du téléphone (geofencing) sont appliquées à leur zone même si la position qui les accompagne est imprécise ou arrive en retard. Seule exception : une sortie dont la position est encore à l'intérieur de la zone est ignorée (seulement ajoutée à l'historique).
+
+### Points d'enregistrements {#maxRecords}
+
+Sans réseau, l'application garde les positions et les envoie à Jeedom au retour de la connexion. Le réglage `Points d'enregistrements` (`Géolocalisation / Paramètres avancés`) choisit combien en garder :
+
+- `Illimité` (par défaut) : tout le trajet est envoyé, l'historique est complet ;
+- `Le dernier seulement` : seule la dernière position est envoyée ;
+- `Aucun` : les positions relevées sans réseau sont perdues.
 
 ## Localisation depuis le plugin {#localisation}
 

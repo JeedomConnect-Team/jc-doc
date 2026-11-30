@@ -4,6 +4,27 @@ title: Beta
 
 # Changelog BETA
 
+## Version 1.30.4 (30/11/2026) - BETA
+
+Plugin et application : mettez à jour les deux.
+
+- **Nouveau : nombre de pas** (Android) : le service peut remonter le nombre de pas de la journée, lu dans Health Connect, dans la commande `Nombre de pas` de l'équipement ([plus d'infos](/docs/documentation/integration/service#steps))
+- Préférences : nouvelle option « Garder l'écran allumé » (Thème et interface), qui empêche la mise en veille tant que l'application est au premier plan
+- Widget Caméra : audio bidirectionnel (micro) avec le flux vidéo optimisé (go2rtc), merci à mael-chouteau ([plus d'infos](/docs/documentation/plugin/types/widgets/camera#audio-bidirectionnel))
+- Géolocalisation : une position ancienne (gardée en cache par le téléphone), reçue dans le désordre ou trop imprécise ne change plus l'état des zones : elle est seulement ajoutée à l'historique. Corrige des sorties de zone fantômes, surtout sur iOS ([plus d'infos](/docs/documentation/integration/geoloc#positions))
+- Géolocalisation : une position envoyée en retard (sans réseau) met à jour les commandes sans déclencher de changement de zone
+- Géolocalisation : les entrées / sorties de zone signalées par le téléphone sont appliquées même quand la position qui les accompagne est imprécise (elles étaient ignorées au-delà de 50 m de précision)
+- Géolocalisation : les valeurs sont historisées à leur date réelle, y compris l'activité et la batterie
+- Géolocalisation : avertissement dans les Préférences quand l'accès à la position est réduit (pas « Toujours », position approximative ou localisation désactivée)
+- Géolocalisation : « Points d'enregistrements » propose Illimité / Le dernier seulement / Aucun
+- Fix zones de géolocalisation qui n'étaient plus surveillées après une mise à jour de l'application (Android)
+- Fix réglages de géolocalisation parfois appliqués comme du texte, et réappliqués après une restauration
+- Fix message d'erreur et barre de reconnexion affichés au retour dans l'application après un long moment en arrière-plan
+- Fix plantage du composant Bouton
+- Fix réorganisation des favoris de la voiture
+- Abonnement : une erreur de vérification n'est plus affichée comme « aucun abonnement », et un abonnement expiré n'apparaît plus comme actif
+- Mise à jour des dépendances
+
 ## Version 1.30.3 (17/11/2026) - BETA
 
 Plugin et application : mettez à jour les deux.

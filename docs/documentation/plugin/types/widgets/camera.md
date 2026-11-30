@@ -11,6 +11,34 @@ description: "Permet d'afficher une caméra"
 > Permet d'afficher une caméra
 <!-- AUTO:HEADER:END -->
 
+## Audio bidirectionnel
+
+Avec une caméra compatible (interphone, sonnette vidéo…), l'option **Audio bidirectionnel (micro)** ajoute un bouton micro au live : parlez dans votre téléphone et votre voix sort par le haut-parleur de la caméra.
+
+Prérequis :
+
+- l'option **Flux vidéo optimisé (go2rtc)** doit être activée ;
+- la caméra doit gérer le *backchannel* audio (canal audio vers la caméra), ou une source dédiée doit être renseignée (voir ci-dessous) ;
+- si go2rtc était déjà installé avant la mise à jour du plugin, redémarrez-le une fois avec le bouton **Redémarrer go2rtc** (page `Gestion` du plugin, bouton **Services de streaming**) pour qu'il prenne en compte la configuration nécessaire au micro. Redémarrer le démon ou le plugin ne suffit pas.
+
+Deux configurations sont possibles :
+
+- **Caméra compatible ONVIF Profile T**, qui annonce son canal audio dans son flux RTSP : laissez **URL flux retour micro** vide. go2rtc utilise le canal audio de l'**URL flux**.  
+  Exemple pour une caméra Dahua (les paramètres `unicast=true&proto=Onvif` sont nécessaires pour que la caméra annonce son canal audio) :  
+  `rtsp://#username#:#password#@192.168.1.60/cam/realmonitor?channel=1&subtype=0&unicast=true&proto=Onvif`  
+  Dans ce cas, go2rtc demande le canal audio dès l'ouverture du live et le garde pendant tout le visionnage. Beaucoup de caméras, dont les interphones Dahua (VTO), n'acceptent **qu'une seule conversation à la fois** : les autres utilisateurs du canal (Home Assistant, annonces…) sont alors refusés tant que la caméra est ouverte dans l'application.
+- **Source dédiée au canal retour** : renseignez dans **URL flux retour micro** une source go2rtc qui ne sert qu'à envoyer votre voix. Par exemple l'URL d'interphonie locale fournie par le plugin Reolink (caméras et sonnettes Reolink, y compris derrière un NVR), ou le flux d'un autre go2rtc en WebRTC (`webrtc:ws://<hôte>:1984/api/ws?src=<flux>`). Cette source n'est ouverte que pendant que le micro est actif. Le plugin désactive alors le canal audio de l'**URL flux** (en lui ajoutant `#backchannel=0`, sauf si elle contient déjà un fragment `#…`). Les balises `#username#` et `#password#` sont aussi remplacées dans cette URL.
+
+À l'activation et à l'arrêt du micro, l'image est brièvement coupée le temps de reconnecter le flux.
+
+:::tip Vidéo sans son avec le flux optimisé
+En WebRTC, le son de la caméra n'est lu que s'il est en Opus ou en G.711 (PCMA / PCMU). Beaucoup de caméras, dont les Reolink, diffusent leur son en AAC : la vidéo s'affiche, mais sans son. Renseignez alors dans **URL flux** un flux dont le son est en Opus, par exemple celui que propose le plugin Reolink.
+:::
+
+:::note
+Le micro n'est disponible qu'en WebRTC. Hors LAN, si la connexion bascule en mode de repli MSE (sans relais TURN, voir [Caméra hors LAN](../../../integration/cameraTurn.md)), le live fonctionne mais le bouton micro n'est pas proposé.
+:::
+
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
 ## Configuration
 
@@ -24,6 +52,8 @@ Options communes à tous les widgets (voir [Gestion des widgets](./index.md#gest
 | **Commande URL flux** | Commande info texte |  | Commande info contenant l'URL du flux<br/>Type générique : `CAMERA_URL` |
 | **Flux vidéo uniquement sur le LAN** | Case à cocher |  |  |
 | **Flux vidéo optimisé (go2rtc)** | Case à cocher |  | Flux fluide en LAN et hors LAN via go2rtc, au lieu du flux RTSP/Snapshot classique |
+| **Audio bidirectionnel (micro)** | Case à cocher |  | Bouton micro pour parler via le haut-parleur de la caméra. Nécessite le flux vidéo optimisé (go2rtc) et une caméra compatible |
+| **URL flux retour micro (facultatif)** | Texte |  | Facultatif. Source go2rtc dédiée au canal retour audio lorsque la caméra n'utilise pas le backchannel ONVIF standard (ex : URL RTSP Talk locale fournie par le plugin Reolink) |
 | **Son automatique à l'ouverture** | Case à cocher |  | Active le son dès l'ouverture du widget. Sinon, muet par défaut (bouton son) |
 | **Contrôles toujours visibles** | Case à cocher |  | Boutons de contrôle sur une ligne fixe au-dessus de la vidéo, au lieu des barres affichées au toucher (sauf en plein écran) |
 | **Mise en cache réseau (ms)** | Texte |  | 300ms par défaut. Augmenter en cas de saccades sur réseau instable, réduire pour moins de latence |
