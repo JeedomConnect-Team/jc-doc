@@ -95,7 +95,8 @@ En plus des contrôles habituels du widget caméra (son, rechargement, plein éc
 - **Télécharger une vidéo** : choisissez une heure de début et une durée (1, 5, 15 minutes ou durée personnalisée) pour récupérer l'enregistrement Frigate correspondant ;
 - **Historique** : ouvre la liste complète des événements ;
 - **Directions** : pilotage d'une caméra motorisée, si les commandes *Direction haut/bas/gauche/droite* sont renseignées ;
-- **Micro** : si l'audio bidirectionnel est activé (voir [ci-dessous](#audio-bidirectionnel)).
+- **Micro** : si l'audio bidirectionnel est activé (voir [ci-dessous](#audio-bidirectionnel)) ;
+- **Enregistrement** : démarre / arrête un enregistrement (voir [ci-dessous](#enregistrement-a-la-demande)).
 
 Sous la vidéo (et les éventuels widgets supplémentaires), une carte **Timeline** liste les derniers événements de la caméra, comme la vue Timeline de la carte du widget.
 
@@ -111,6 +112,27 @@ L'écran Historique liste les événements Frigate de la caméra, du plus récen
 - le **supprimer** (après confirmation).
 
 Le bouton **Filtres** permet de restreindre la liste par date (tout, aujourd'hui, hier, 7 jours ou une date précise), par type d'événement, par zone, par sous-étiquette, ou aux seuls événements conservés. Un glissement vers le bas rafraîchit la liste.
+
+## Enregistrement à la demande {#enregistrement-a-la-demande}
+
+Le bouton **Enregistrement** des contrôles du live **démarre** puis **arrête** un enregistrement, quel que soit ce que Frigate détecte. Pendant l'enregistrement, un **point rouge clignotant** s'affiche en haut à droite de l'image, sur la carte, dans la vue détail et en plein écran. L'état est gardé par le plugin et transmis immédiatement à tous les appareils connectés : un enregistrement lancé depuis un téléphone s'affiche aussi sur les autres, qui peuvent l'arrêter.
+
+L'enregistrement est un **événement manuel** de Frigate (étiquette `manual`, sous-étiquette `Jeedom Connect`) : il apparaît dans l'historique comme les autres événements, et Frigate en fait une **alerte**. Il dure jusqu'à l'appui sur le bouton d'arrêt : pensez à l'arrêter.
+
+Prérequis côté Frigate :
+
+- l'enregistrement (`record`) doit être activé pour la caméra ;
+- si l'authentification Frigate est activée, l'utilisateur renseigné dans le widget doit avoir le rôle **admin** (Frigate réserve la création d'événements à ce rôle) ;
+- les images conservées suivent la rétention des **alertes** de la caméra (`record.alerts.retain`). Avec le mode par défaut (`motion`), seuls les passages avec du mouvement sont gardés ; pour tout garder, utilisez `mode: all` :
+
+```yaml
+record:
+  enabled: true
+  alerts:
+    retain:
+      days: 30
+      mode: all
+```
 
 ## Rafraîchissement de l'historique
 

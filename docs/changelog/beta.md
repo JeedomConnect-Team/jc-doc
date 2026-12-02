@@ -4,6 +4,11 @@ title: Beta
 
 # Changelog BETA
 
+## Version 1.30.5 (01/12/2026) - BETA
+
+- Fix menu bas qui pouvait rester affiché à la place d'un autre : le titre et le fond changeaient, mais les widgets restaient ceux d'un menu consulté avant
+- Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](../documentation/plugin/types/widgets/frigate.md#enregistrement-a-la-demande)). Nécessite la mise à jour du plugin
+
 ## Version 1.30.4 (30/11/2026) - BETA
 
 Plugin et application : mettez à jour les deux.
