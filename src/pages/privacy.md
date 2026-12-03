@@ -27,7 +27,9 @@ Les données de localisation sont uniquement envoyées au serveur domotique pers
 
 JeedomConnect peut nécessiter d'accéder aux données d'activité physique de façon à remonter à votre serveur domotique si vous vous déplacez à pied, en vélo, en voiture, ...  
 
-Si vous activez l'option `Nombre de pas` du service (Android uniquement), JeedomConnect lit dans **Health Connect** le nombre de pas effectués depuis minuit (autorisation « Pas », y compris en arrière-plan). Ce total est uniquement transmis à votre serveur domotique personnel, pour vos automatisations. Aucune autre donnée de Health Connect n'est lue, rien n'est écrit dans Health Connect, et ces données ne sont ni conservées par l'application, ni partagées avec des tiers, ni utilisées à des fins publicitaires.  
+Si vous activez l'option `Nombre de pas` du service (Android uniquement), JeedomConnect lit dans **Health Connect** le nombre de pas effectués depuis minuit (autorisation « Pas », y compris en arrière-plan, pour que le service puisse l'envoyer quand l'application n'est pas ouverte). Ce total est uniquement transmis à votre serveur domotique personnel, pour suivre votre activité physique quotidienne (tableau de bord, historique, rappels d'activité). Aucune autre donnée de Health Connect n'est lue, rien n'est écrit dans Health Connect, et ces données ne sont ni conservées par l'application, ni transmises au développeur, ni partagées avec des tiers, ni utilisées à des fins publicitaires.  
+**Conservation et suppression** : le nombre de pas est enregistré sur votre serveur Jeedom, dans la commande `Nombre de pas` de l'équipement, et conservé selon les réglages d'historique de votre Jeedom, que vous contrôlez. Vous pouvez supprimer cet historique ou l'équipement à tout moment depuis Jeedom. Désactiver l'option arrête la lecture, et vous pouvez retirer l'autorisation à tout moment dans Health Connect.  
+**Sécurité** : la valeur est envoyée par la même connexion que le reste de l'application, authentifiée par la clé API de l'équipement, et chiffrée (HTTPS / WSS) lorsque l'adresse de votre Jeedom est en HTTPS.  
 Aucune autre donnée de santé n'est utilisée ni sauvegardée par l'application.  
 
 ### 6. Accès à la galerie photo et aux fichiers
@@ -93,7 +95,9 @@ Location data is sent only to the user's personal smart home server and is not s
 
 JeedomConnect may need to access physical activity data to report to your smart home server whether you are walking, cycling, driving, etc.  
 
-If you enable the service's `Step count` option (Android only), JeedomConnect reads from **Health Connect** the number of steps taken since midnight ("Steps" permission, including in the background). This total is only sent to your personal smart home server, for your automations. No other Health Connect data is read, nothing is written to Health Connect, and this data is neither stored by the application, nor shared with third parties, nor used for advertising.  
+If you enable the service's `Step count` option (Android only), JeedomConnect reads from **Health Connect** the number of steps taken since midnight ("Steps" permission, including in the background, so that the service can send it while the app is not open). This total is only sent to your personal smart home server, so you can follow your daily physical activity (dashboard, history, activity reminders). No other Health Connect data is read, nothing is written to Health Connect, and this data is neither stored by the application, nor sent to the developer, nor shared with third parties, nor used for advertising.  
+**Retention and deletion**: the step count is recorded on your Jeedom server, in the equipment's `Nombre de pas` (step count) command, and kept according to your Jeedom history settings, which you control. You can delete this history or the equipment at any time from Jeedom. Turning the option off stops the reading, and you can revoke the permission at any time in Health Connect.  
+**Security**: the value is sent over the same connection as the rest of the app, authenticated with the equipment's API key, and encrypted (HTTPS / WSS) when your Jeedom address uses HTTPS.  
 No other health data is used nor stored by the application.
 
 ### 6. Access to Photos and Files
