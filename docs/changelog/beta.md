@@ -8,6 +8,8 @@ title: Beta
 
 - Fix menu bas qui pouvait rester affiché à la place d'un autre : le titre et le fond changeaient, mais les widgets restaient ceux d'un menu consulté avant
 - Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](../documentation/plugin/types/widgets/frigate.md#enregistrement-a-la-demande)). Nécessite la mise à jour du plugin
+- Widgets Caméra et Frigate : le port de go2rtc (`1984` par défaut) se règle dans la configuration du plugin, pour les installations où un autre programme l'utilise déjà (go2rtc de Frigate ou de Home Assistant sur la même machine). Ce conflit, signalé maintenant par un message du plugin, donnait environ 30 secondes de chargement puis le snapshot à la place de la vidéo ([plus d'infos](../documentation/plugin/types/widgets/frigate.md#flux-vidéo)). Nécessite la mise à jour du plugin
+- go2rtc du plugin : son serveur RTSP, inutilisé, est désactivé (il prenait le port `8554` du restream de Frigate), et l'arrêt de go2rtc n'arrête plus un autre go2rtc de la machine
 
 ## Version 1.30.4 (30/11/2026) - BETA
 
