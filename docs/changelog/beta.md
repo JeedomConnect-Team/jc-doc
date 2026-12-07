@@ -8,6 +8,20 @@ title: Beta
 
 Android : la 1.30.4 n'est pas sortie sur le Play Store, ses nouveautés arrivent avec cette version, sauf le nombre de pas, reporté à une prochaine version.
 
+Plugin et application : mettez à jour les deux.
+
+- **Sessions** : plusieurs mises en page (menus, pages, widgets) pour un même appareil, créées dans le plugin (ligne « Sessions » de l'équipement) ou dans l'application, et changement de session depuis le menu ou le bouton « Sessions » de la barre du haut ([documentation](/docs/documentation/app/multiJeedom#les-sessions))
+- Sessions : choix de la session à l'ouverture de l'application, et sessions protégées par l'empreinte ou le code du téléphone (ou le mot de passe de l'équipement), dans les Préférences
+- **Plusieurs Jeedom** : l'application se connecte à plusieurs Jeedom et passe de l'un à l'autre, avec les notifications de chacun. Le Jeedom qui reçoit la géolocalisation et les infos du téléphone, et celui affiché dans la voiture, se choisissent ([documentation](/docs/documentation/app/multiJeedom#plusieurs-jeedom))
+- Widgets d'un autre Jeedom dans une page, avec leur état en temps réel : un Jeedom injoignable ne bloque pas les autres, ses widgets sont grisés ([documentation](/docs/documentation/app/multiJeedom#widgets-dun-autre-jeedom-dans-une-page))
+- Conditions de visibilité, badges et fonds d'écran : ils peuvent tester une commande d'un autre Jeedom ([documentation](/docs/documentation/app/multiJeedom#conditions-sur-les-commandes-dun-autre-jeedom))
+- Android : tuiles de réglages rapides et raccourcis gardent leur Jeedom, les contrôles d'appareils listent les widgets de tous les Jeedom
+- Préférences : « Connexions et sessions » remplace « Paramètres de connexion » : état de connexion de chaque Jeedom, ajout d'un Jeedom, gestion des sessions ([documentation](/docs/documentation/app/multiJeedom#préférences--connexions-et-sessions))
+- Nouvel écran de connexion : QR code mis en avant, adresse, compte et équipement en trois étapes, code de double authentification dans l'écran, progression de la connexion. Un équipement attaché à un autre appareil est détaché directement pour un administrateur
+- Sauvegarde des préférences : elle contient la liste des Jeedom connectés, reconnectés à la restauration
+- Websocket ou polling activé / désactivé dans le plugin : l'application s'en aperçoit et se reconnecte avec le bon type de connexion
+- Fix « Copier vers » (configuration d'un équipement vers un autre) qui copiait toujours les personnalisations, même sans l'option
+- Fix import d'une configuration et sauvegarde de l'assistant : la version de la configuration n'était pas toujours mise à jour, l'application pouvait garder l'ancienne
 - Fix menu bas qui pouvait rester affiché à la place d'un autre : le titre et le fond changeaient, mais les widgets restaient ceux d'un menu consulté avant
 - Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](../documentation/plugin/types/widgets/frigate.md#enregistrement-a-la-demande)). Nécessite la mise à jour du plugin
 - Widgets Caméra et Frigate : le port de go2rtc (`1984` par défaut) se règle dans la configuration du plugin, pour les installations où un autre programme l'utilise déjà (go2rtc de Frigate ou de Home Assistant sur la même machine). Ce conflit, signalé maintenant par un message du plugin, donnait environ 30 secondes de chargement puis le snapshot à la place de la vidéo ([plus d'infos](../documentation/plugin/types/widgets/frigate.md#flux-vidéo)). Nécessite la mise à jour du plugin
