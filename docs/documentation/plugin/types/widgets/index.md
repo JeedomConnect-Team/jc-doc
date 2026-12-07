@@ -64,6 +64,20 @@ La duplication d'un widget est réalisable dès que celui-ci a été sauvegardé
 
 La suppression est également possible. Attention toutefois, si un widget est supprimé, alors il disparaîtra de l'ensemble des équipements auxquels il avait été ajouté !  
 
+### Commandes utilisées par les widgets {#utilise-par}
+
+Les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom : configuration avancée d'une commande, confirmation de suppression d'un équipement et graphe des liens. Ils y sont listés pour les commandes, scénarios et équipements qu'ils utilisent, y compris dans leurs personnalisations faites dans l'application (infos supplémentaires, badges, couleurs). Le lien ouvre directement le widget dans le plugin.
+
+### Remplacer des commandes {#remplacer}
+
+L'outil « Remplacer » de Jeedom (Outils → Remplacer) ne modifie pas les widgets Jeedom Connect. Pour remplacer un équipement ou une commande dans les widgets, utilisez **Plus d'options → Remplacer des commandes** sur la page du plugin :
+
+- **Associer leurs commandes** : choisissez l'équipement remplacé et le nouvel équipement. Chaque commande de l'ancien équipement utilisée par un widget est associée à la commande du nouveau de même type (info ou action) ayant le même identifiant logique, sinon le même nom, sinon le même type générique. Vérifiez l'association et complétez les commandes sans correspondance.
+- **Commandes supprimées utilisées par les widgets** : liste les commandes qui n'existent plus (équipement supprimé…) mais restent dans des widgets, pour leur choisir une remplaçante.
+- **Ajouter une commande** : remplacement d'une commande précise.
+
+**Aperçu** liste les widgets qui seront modifiés et signale les incohérences (une commande info ne peut pas remplacer une commande action ; un sous-type différent est signalé). **Remplacer** modifie les widgets et leurs personnalisations dans tous les équipements, puis les appareils reçoivent la nouvelle configuration. Pour annuler, faites le remplacement inverse.
+
 ## Widgets disponibles
 
 Cliquez sur un widget pour accéder à sa page détaillée (options, commandes attendues, variables).
