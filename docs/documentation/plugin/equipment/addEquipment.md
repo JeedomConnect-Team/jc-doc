@@ -40,7 +40,8 @@ Cette partie est propre à JC et c'est ici que nous pouvons indiquer les premier
 - Activer le polling : lorsque les DNS Jeedom sont utilisés comme moyen de connexion, il est préférable d'activer cette option, afin que le rafraichissement des données s'effectue correctement (*incompatible avec le websocket*)
 - Utilisateur : spécifie l'utilisateur Jeedom qui sera "propriétaire" de cet équipement, et donc quels droits, niveau exécution des commandes, sont possibles. Ce sont également les informations d'authentification (user/mot de passe) de cet utilisateur qui seront demandées lors de la connexion.
 - Mot de passe : définit le mot de passe à demander pour toutes les actions sur les commandes verrouillées par mot de passe
-- Assistant : c'est via ce bouton que l'on configure les pages, widgets, composants, ..., à ajouter sur l'équipement. [Plus de détails](deviceConfig)
+- Sessions : les différentes mises en page de cet appareil (session principale et autres sessions). La liste choisit la session sur laquelle agissent l'assistant, l'export, l'import et la copie ; les boutons ajoutent, renomment ou suppriment une session. [Plus de détails](/docs/documentation/app/multiJeedom#les-sessions)
+- Assistant : c'est via ce bouton que l'on configure les pages, widgets, composants, ..., à ajouter sur l'équipement (dans la session choisie au-dessus). [Plus de détails](deviceConfig)
 - Configuration de l'équipement : permet d'exporter importer ou recopier une configuration existante
 - Appareil enregistré : indique le nom de l'appareil (mobile, tablette, ... ) lié à cet équipement
 - Notification : c'est via ce bouton que l'on configure les notifications de cet équipement : les canaux, les criticités, ...

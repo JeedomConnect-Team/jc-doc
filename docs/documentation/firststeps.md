@@ -63,8 +63,14 @@ La version de l’application doit correspondre à celle du plugin (stable ou b�
 ### Étape 2 : Ajouter une connexion dans l’application
 
 1. Ouvrez l'application sur votre téléphone.
-2. Appuyez sur **QR Code**.
+2. Appuyez sur **Scanner le QR code**.
 3. Scannez le QR code depuis l’équipement JeedomConnect (préalablement créé).
+
+Sans QR code, **Saisir l'adresse** vous guide en trois étapes : l'adresse de Jeedom, votre utilisateur et mot de passe, puis le choix de l'équipement.
+
+:::tip Plusieurs Jeedom, plusieurs mises en page
+Une fois connecté, vous pouvez ajouter d'autres Jeedom et créer plusieurs sessions (mises en page) pour le même téléphone : voir [Sessions et plusieurs Jeedom](/docs/documentation/app/multiJeedom).
+:::
 
 :::note
 Vous aurez besoin d'autoriser l’accès à l’appareil photo pour scanner le QR-Code.

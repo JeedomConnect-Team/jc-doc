@@ -3,6 +3,8 @@ title: Paramètres de connexion
 sidebar_position: 1
 ---
 
+Cette page s'ouvre depuis `Préférences` → `Connexions et sessions`, en appuyant sur le Jeedom affiché. L'écran `Connexions et sessions` lui-même (plusieurs Jeedom, sessions, état des connexions) est décrit dans [Sessions et plusieurs Jeedom](/docs/documentation/app/multiJeedom#préférences--connexions-et-sessions).
+
 
 ## Informations sur la connexion
 
@@ -38,13 +40,13 @@ Nom de l'utilisateur Jeedom rattaché à l'équipement.
 
 ### Se déconnecter
 
-Déconnecte l'application de l'équipement.  
-Pour se reconnecter sur une autre instance de Jeedom, il est fortement conseillé de supprimer les données.
+Déconnecte l'application de l'équipement. Si d'autres Jeedom sont connectés, l'application affiche le suivant ; sinon elle revient à l'écran de connexion.  
+Pour utiliser un autre Jeedom, inutile de vous déconnecter : [ajoutez-le](/docs/documentation/app/multiJeedom#ajouter-un-jeedom).
 
 ### Changer d'équipement
 
-Permet de se reconnecter sur un autre équipement du même Jeedom.  
-L'application redémarre après changement.
+Permet de se reconnecter sur un autre équipement du même Jeedom, à la place de celui-ci.  
+L'application redémarre après changement. Pour garder les deux, utilisez plutôt `Ajouter un Jeedom` → `Un autre équipement de ...` ([détails](/docs/documentation/app/multiJeedom#ajouter-un-jeedom)).
 
 ### Connexion par websocket
 

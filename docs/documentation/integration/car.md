@@ -63,6 +63,10 @@ La configuration est commune à toutes les voitures de l'équipement. Elle se fa
 
 Les deux modifient les mêmes réglages, et chaque changement est pris en compte dans la voiture en quelques secondes.
 
+:::note Sessions et plusieurs Jeedom
+La voiture utilise toujours la **session principale** de l'équipement. Avec plusieurs Jeedom connectés sur le téléphone, Android Auto et CarPlay affichent celui choisi dans `Préférences` → `Voiture` → **Jeedom de la voiture** (par défaut le Jeedom de l'appareil) : les favoris se règlent alors pour ce Jeedom. [Plus d'infos](/docs/documentation/app/multiJeedom#le-rôle-de-chaque-jeedom)
+:::
+
 ### Favoris
 
 Choisissez les widgets à afficher (`+` pour en ajouter plusieurs d'un coup) et leur ordre (glisser-déposer). Chaque favori indique ce que fait un appui en voiture.
