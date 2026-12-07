@@ -6,6 +6,8 @@ title: Beta
 
 ## Version 1.30.5 (01/12/2026) - BETA
 
+Android : la 1.30.4 n'est pas sortie sur le Play Store, ses nouveautés arrivent avec cette version, sauf le nombre de pas, reporté à une prochaine version.
+
 - Fix menu bas qui pouvait rester affiché à la place d'un autre : le titre et le fond changeaient, mais les widgets restaient ceux d'un menu consulté avant
 - Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](../documentation/plugin/types/widgets/frigate.md#enregistrement-a-la-demande)). Nécessite la mise à jour du plugin
 - Widgets Caméra et Frigate : le port de go2rtc (`1984` par défaut) se règle dans la configuration du plugin, pour les installations où un autre programme l'utilise déjà (go2rtc de Frigate ou de Home Assistant sur la même machine). Ce conflit, signalé maintenant par un message du plugin, donnait environ 30 secondes de chargement puis le snapshot à la place de la vidéo ([plus d'infos](../documentation/plugin/types/widgets/frigate.md#flux-vidéo)). Nécessite la mise à jour du plugin
@@ -15,7 +17,6 @@ title: Beta
 
 Plugin et application : mettez à jour les deux.
 
-- **Nouveau : nombre de pas** (Android) : le service peut remonter le nombre de pas de la journée, lu dans Health Connect, dans la commande `Nombre de pas` de l'équipement ([plus d'infos](/docs/documentation/integration/service#steps))
 - Préférences : nouvelle option « Garder l'écran allumé » (Thème et interface), qui empêche la mise en veille tant que l'application est au premier plan
 - Widget Caméra : audio bidirectionnel (micro) avec le flux vidéo optimisé (go2rtc), merci à mael-chouteau ([plus d'infos](/docs/documentation/plugin/types/widgets/camera#audio-bidirectionnel))
 - Géolocalisation : une position ancienne (gardée en cache par le téléphone), reçue dans le désordre ou trop imprécise ne change plus l'état des zones : elle est seulement ajoutée à l'historique. Corrige des sorties de zone fantômes, surtout sur iOS ([plus d'infos](/docs/documentation/integration/geoloc#positions))
