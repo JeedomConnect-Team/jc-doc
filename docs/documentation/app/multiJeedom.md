@@ -12,7 +12,7 @@ Jeedom Connect sait :
 - **mélanger les widgets de plusieurs Jeedom** sur une même page : la chaudière du chalet à côté des lumières de la maison.
 
 :::info Prérequis
-- Plugin et application en version **1.30.5** ou plus récente : mettez à jour les deux.
+- Plugin et application en version **1.31.0** ou plus récente : mettez à jour les deux.
 - Créer, renommer ou supprimer une session est réservé aux **administrateurs Jeedom** (l'utilisateur de l'équipement doit avoir le profil administrateur).
 :::
 

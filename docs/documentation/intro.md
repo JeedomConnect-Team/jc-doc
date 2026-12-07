@@ -21,20 +21,9 @@ Pour utiliser Jeedom Connect vous aurez besoin :
 
 #### {#version-table}
 
-Les versions entre le plugin et l'application doivent strictement être identiques, dans le cas inverse vous obtiendrez un message d'erreur vous demandant de réaligner l'ensemble avec la mise à jour du plugin et de l'application.
+Le plugin et l'application sortent ensemble, avec le même numéro de version : mettez-les à jour tous les deux. Si l'un des deux est trop ancien pour l'autre, un message vous demande de mettre à jour l'application (depuis votre Store) ou le plugin (depuis le Market Jeedom).
 
-De façon très simple donc :
-
-- version du plugin en beta `<===>` version de l’application en beta
-- version du plugin en stable `<===>` version de l’application en stable
-
-| Plugin  | Application | Résultat |
-|---------|-------------|----------|
-| Stable  | Stable      | ✅       |
-| Beta    | Beta        | ✅       |
-| ---     | ---         | ---      |
-| Beta    | Stable      | ❌       |
-| Stable  | Beta        | ❌       |
+Il n'y a plus de version bêta depuis la 1.31.0 : une seule version, la même pour tout le monde. Les utilisateurs du canal bêta du Market reçoivent exactement la même version que ceux du canal stable.
 
 :::note
 Le système Android dispose de deux versions différentes :

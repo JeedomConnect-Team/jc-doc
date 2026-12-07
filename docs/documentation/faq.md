@@ -70,14 +70,7 @@ Vous pouvez retourner sur votre page principale du plugin JeedomConnect et vous 
 
 ## J'ai l'erreur suivante "Cette application requiert une version plus récente du plugin" {#qVersion}
 
-Pour fonctionner, il faut que le plugin installé sur Jeedom et l'application (APK) que vous avez téléchargés et utilisés soient alignés.  
-
-| Version Plugin | Version Application | Fonctionnement |
-|----------------|----------------|----------------|
-| Stable         | Stable         |     <img src='../../img/ok.png' />               |
-| Stable         | Beta           | <img src='../../img/ko.png' />               |
-| Beta           | Beta           | <img src='../../img/ok.png' />               |
-| Beta           | Stable         | <img src='../../img/ko.png' />               |
+Le plugin installé sur Jeedom est plus ancien que ce que demande l'application : mettez le plugin à jour depuis le Market Jeedom. Le message inverse (« Le plugin installé requiert une version plus récente de l'application ») demande de mettre à jour l'application depuis votre Store. Plugin et application sortent ensemble, avec le même numéro de version.
 
 La version du plugin est disponible sur la page de `configuration` du plugin :  
 <img src='../../img/JC_pluginVersion.gif' width='30%' />  
@@ -89,12 +82,14 @@ ainsi qu'en bas de la page `Préférences` (dans la menu de l'application) :
 
 <br/>
 
-## Je suis bêta-testeur, que dois-je faire ?{#qBeta}
-  
-Comme son nom l'indique, la version bêta n'est pas une version stable. En l'utilisant, vous savez et acceptez que celle-ci puisse comporter des anomalies, remonter des états incohérents, réaliser (ou pas) des actions, etc ...
-  
-Afin d'utiliser le plugin en version bêta, il est nécessaire d'avoir l'application correspondante. Celle-ci est également disponible sur le Store, mais pour y accéder vous devez au préalable être enregistré en tant que bêta-testeur auprès du Store.  
-Cette inscription est à <a href="https://play.google.com/apps/testing/com.jeedomconnect.app" target="_blank">faire ici pour Android</a> et <a href="https://testflight.apple.com/join/luZsKILI" target="_blank">ici pour Apple</a> (besoin d'avoir l'application <a href='https://apps.apple.com/fr/app/testflight/id899247664'>TestFlight</a> pour ce dernier!)
+## J'étais bêta-testeur, que dois-je faire ?{#qBeta}
+
+Il n'y a plus de version bêta depuis la 1.31.0 : toutes les nouveautés arrivent directement dans la version publiée, la même pour tout le monde. Vos réglages sont conservés.
+
+- **Plugin (Market Jeedom)** : rien à faire. Le canal bêta reçoit exactement la même version que le canal stable ; vous pouvez repasser en stable dans le centre de mise à jour de Jeedom, ou laisser tel quel.
+- **Android (Play Store)** : rien à faire, la mise à jour arrive normalement. Vous pouvez quitter le programme de test depuis <a href="https://play.google.com/apps/testing/com.jeedomconnect.app" target="_blank">cette page</a>, ce n'est pas obligatoire.
+- **iPhone (TestFlight)** : la version TestFlight n'est plus mise à jour et finira par expirer. Installez l'application depuis l'<a href="https://apps.apple.com/app/id1566533727" target="_blank">App Store</a> : elle remplace la version TestFlight. L'application vous le propose aussi au démarrage.
+- **APK Android (GitHub)** : la version complète hors Store reste publiée sur <a href="https://github.com/JeedomConnect-Team/JeedomConnect/releases" target="_blank">GitHub</a>, avec le même numéro de version que les Stores.
 
 <br/>
 

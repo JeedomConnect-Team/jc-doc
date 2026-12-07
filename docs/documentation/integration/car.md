@@ -15,7 +15,7 @@ Trois cas sont possibles :
 Dans tous les cas, les réglages et les commandes disponibles sont les mêmes. Android affiche les favoris en tuiles, CarPlay en listes.
 
 :::info Prérequis
-- Plugin et application en version **1.30.3** ou plus récente : mettez à jour les deux.
+- Plugin et application en version **1.31.0** ou plus récente : mettez à jour les deux.
 - Une **adresse externe** de Jeedom accessible depuis internet (dans la configuration du plugin) : la voiture n'est pas sur votre réseau local.
 :::
 

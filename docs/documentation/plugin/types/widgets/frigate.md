@@ -21,7 +21,7 @@ Le widget **Caméra Frigate** se connecte à votre serveur [Frigate](https://fri
 Toutes les requêtes passent par le plugin : l'application n'accède jamais directement à Frigate. Vous pouvez donc consulter le live et l'historique depuis l'extérieur de votre réseau local, sans ouvrir Frigate sur internet.
 
 :::info Plugin et application
-Ce widget nécessite des versions récentes du plugin **et** de l'application (1.29.3 beta ou supérieure).
+Ce widget nécessite des versions récentes du plugin **et** de l'application (1.30.0 ou supérieure).
 :::
 
 ## Mise en place
@@ -74,7 +74,7 @@ Vous pouvez aussi renseigner une **Source directe du flux** (les snapshots et l'
 - **Image grisée avec un chargement qui tourne, ou snapshot sans vidéo** : Frigate ne fournit pas de flux go2rtc pour cette caméra. Vérifiez la section `go2rtc` de Frigate puis réenregistrez le widget ; le log du plugin indique le flux retenu, ou l'absence de flux.
 - **Écran noir, erreur 404 sur `/api/<nom>/latest.jpg` dans le log** : le nom saisi dans le widget n'est pas celui d'une caméra Frigate (souvent, le nom d'un flux go2rtc a été saisi à la place).
 - **Vidéo sans son** : la piste audio du restream Frigate est absente ou illisible en WebRTC. Renseignez l'URL RTSP de la caméra comme source directe du flux, ou ajoutez dans la section `go2rtc` de Frigate une piste audio convertie en Opus (`- "ffmpeg:<nom du flux>#audio=opus"`), puis réenregistrez le widget.
-- **Environ 30 secondes de chargement, puis le snapshot rafraîchi toutes les 2 secondes, alors que Frigate fonctionne** : le go2rtc du plugin ne peut pas démarrer, car un autre programme utilise déjà son port (`1984`) sur la machine Jeedom, souvent le go2rtc de Frigate ou de Home Assistant installé sur la même machine. Un message du plugin le signale. Choisissez un autre port libre dans la configuration du plugin (**Port go2rtc**, différent de `1985`, utilisé par le plugin lui-même) puis sauvegardez : go2rtc redémarre, et l'application (1.30.5 ou plus) utilise le nouveau port à sa prochaine connexion. Ne modifiez pas le port directement dans le fichier `go2rtc.yaml` : le plugin le remet à la valeur de sa configuration.
+- **Environ 30 secondes de chargement, puis le snapshot rafraîchi toutes les 2 secondes, alors que Frigate fonctionne** : le go2rtc du plugin ne peut pas démarrer, car un autre programme utilise déjà son port (`1984`) sur la machine Jeedom, souvent le go2rtc de Frigate ou de Home Assistant installé sur la même machine. Un message du plugin le signale. Choisissez un autre port libre dans la configuration du plugin (**Port go2rtc**, différent de `1985`, utilisé par le plugin lui-même) puis sauvegardez : go2rtc redémarre, et l'application (1.31.0 ou plus) utilise le nouveau port à sa prochaine connexion. Ne modifiez pas le port directement dans le fichier `go2rtc.yaml` : le plugin le remet à la valeur de sa configuration.
 :::
 
 ## Dans l'application

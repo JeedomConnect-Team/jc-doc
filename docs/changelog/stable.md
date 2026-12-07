@@ -8,6 +8,84 @@ title: Stable
 Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
 :::
 
+## Version 1.31.0 (07/12/2026)
+
+Plugin et application : mettez à jour les deux.
+
+Plus de version bêta : toutes les nouveautés arrivent désormais directement dans la version publiée, la même pour tout le monde. Bêta-testeurs, voir [que faire](/docs/documentation/faq#qBeta).
+
+**Sessions et plusieurs Jeedom**
+
+- **Sessions** : plusieurs mises en page (menus, pages, widgets) pour un même appareil, créées dans le plugin (ligne « Sessions » de l'équipement) ou dans l'application, et changement de session depuis le menu ou le bouton « Sessions » de la barre du haut ([documentation](/docs/documentation/app/multiJeedom#les-sessions))
+- Sessions : choix de la session à l'ouverture de l'application, et sessions protégées par l'empreinte ou le code du téléphone (ou le mot de passe de l'équipement), dans les Préférences
+- **Plusieurs Jeedom** : l'application se connecte à plusieurs Jeedom et passe de l'un à l'autre, avec les notifications de chacun. Le Jeedom qui reçoit la géolocalisation et les infos du téléphone, et celui affiché dans la voiture, se choisissent ([documentation](/docs/documentation/app/multiJeedom#plusieurs-jeedom))
+- Widgets d'un autre Jeedom dans une page, avec leur état en temps réel : un Jeedom injoignable ne bloque pas les autres, ses widgets sont grisés ([documentation](/docs/documentation/app/multiJeedom#widgets-dun-autre-jeedom-dans-une-page))
+- Conditions de visibilité, badges et fonds d'écran : ils peuvent tester une commande d'un autre Jeedom ([documentation](/docs/documentation/app/multiJeedom#conditions-sur-les-commandes-dun-autre-jeedom))
+- Android : tuiles de réglages rapides et raccourcis gardent leur Jeedom, les contrôles d'appareils listent les widgets de tous les Jeedom
+- Préférences : « Connexions et sessions » remplace « Paramètres de connexion » : état de connexion de chaque Jeedom, ajout d'un Jeedom, gestion des sessions ([documentation](/docs/documentation/app/multiJeedom#préférences--connexions-et-sessions))
+- Sauvegarde des préférences : elle contient la liste des Jeedom connectés, reconnectés à la restauration
+
+**Jeedom Connect dans la voiture**
+
+- **Nouveau** : vos widgets favoris sur l'écran de la voiture, avec leur état en temps réel et leurs icônes, rangés par pièce, par type ou selon les menus de l'application ([plus d'infos](/docs/documentation/integration/car))
+- Apple CarPlay sur iPhone
+- Android Auto sur les téléphones Android ; les réglages fins (consigne, intensité, volume, position des volets, curseurs) n'y sont accessibles qu'à l'arrêt
+- Lumières (marche / arrêt et intensité), prises, portail, volets, scénarios, modes, listes de choix, alarme, thermostat, climatiseur, curseurs, lecteur multimédia et groupes de widgets se pilotent depuis l'écran de la voiture ; les actions protégées par un code n'y sont pas disponibles
+- Réglages dans « Préférences → Voiture » de l'application, ou dans le plugin sur la page de l'équipement (« Voiture → Configurer »)
+- Notifications : nouvelle option « Dans la voiture », dans l'application ou dans le plugin, pour afficher aussi une notification sur l'écran de la voiture
+
+**Caméras et Frigate**
+
+- Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](/docs/documentation/plugin/types/widgets/frigate#enregistrement-a-la-demande))
+- Widget Caméra : audio bidirectionnel (micro) avec le flux vidéo optimisé (go2rtc), merci à mael-chouteau ([plus d'infos](/docs/documentation/plugin/types/widgets/camera#audio-bidirectionnel))
+- Widgets Caméra et Frigate : le port de go2rtc (`1984` par défaut) se règle dans la configuration du plugin, pour les installations où un autre programme l'utilise déjà (go2rtc de Frigate ou de Home Assistant sur la même machine). Ce conflit, signalé maintenant par un message du plugin, donnait environ 30 secondes de chargement puis le snapshot à la place de la vidéo ([plus d'infos](/docs/documentation/plugin/types/widgets/frigate#flux-vidéo))
+- go2rtc du plugin : son serveur RTSP, inutilisé, est désactivé (il prenait le port `8554` du restream de Frigate), et l'arrêt de go2rtc n'arrête plus un autre go2rtc de la machine
+
+**Géolocalisation**
+
+- Une position ancienne (gardée en cache par le téléphone), reçue dans le désordre ou trop imprécise ne change plus l'état des zones : elle est seulement ajoutée à l'historique. Corrige des sorties de zone fantômes, surtout sur iOS ([plus d'infos](/docs/documentation/integration/geoloc#positions))
+- Une position envoyée en retard (sans réseau) met à jour les commandes sans déclencher de changement de zone
+- Les entrées / sorties de zone signalées par le téléphone sont appliquées même quand la position qui les accompagne est imprécise (elles étaient ignorées au-delà de 50 m de précision)
+- Les valeurs sont historisées à leur date réelle, y compris l'activité et la batterie
+- Avertissement dans les Préférences quand l'accès à la position est réduit (pas « Toujours », position approximative ou localisation désactivée)
+- « Points d'enregistrements » propose Illimité / Le dernier seulement / Aucun
+
+**Autres nouveautés**
+
+- Nouvel écran de connexion : QR code mis en avant, adresse, compte et équipement en trois étapes, code de double authentification dans l'écran, progression de la connexion. Un équipement attaché à un autre appareil est détaché directement pour un administrateur
+- Préférences : nouvelle option « Garder l'écran allumé » (Thème et interface), qui empêche la mise en veille tant que l'application est au premier plan
+- Notifications iOS : l'appui long sur un Ask (et l'Apple Watch) propose toujours les réponses de cette notification, et une réponse ne peut plus partir vers un autre Ask
+- Notifications iOS : le nombre de notifications non lues s'affiche sur l'icône de l'application
+- Performances : application plus fluide et moins gourmande (enregistrement des données, affichage des widgets, page Scénarios plus rapide à ouvrir, mémoire), historiques téléchargés une seule fois puis seulement complétés, historiques en arrière-plan des widgets allégés
+- Websocket ou polling activé / désactivé dans le plugin : l'application s'en aperçoit et se reconnecte avec le bon type de connexion
+- Plugin : les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d'une commande, confirmation de suppression d'un équipement, graphe des liens), pour les commandes, scénarios et équipements qu'ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat ([plus d'infos](/docs/documentation/plugin/types/widgets/#utilise-par))
+- Plugin : nouvel outil « Remplacer des commandes » (Plus d'options) qui remplace un équipement ou des commandes dans tous les widgets et leurs personnalisations, ce que l'outil « Remplacer » de Jeedom ne fait pas. Il retrouve aussi les commandes supprimées encore utilisées par des widgets ([documentation](/docs/documentation/plugin/types/widgets/#remplacer))
+- Widget Webview : le tirer pour rafraîchir (Android) ne recharge plus la page quand on remonte dans une page qui défile dans un bloc interne (designs Jeedom, Home Assistant, Grafana...)
+- Abonnement : une erreur de vérification n'est plus affichée comme « aucun abonnement », et un abonnement expiré n'apparaît plus comme actif
+- Historiques : libellés des jours alignés avec les barres
+
+**Corrections**
+
+- Fix menu bas qui pouvait rester affiché à la place d'un autre : le titre et le fond changeaient, mais les widgets restaient ceux d'un menu consulté avant
+- Fix interrupteur qui pouvait actionner son équipement tout seul en revenant sur un menu (Android, surtout sur tablette)
+- Fix zones de géolocalisation qui n'étaient plus surveillées après une mise à jour de l'application (Android)
+- Fix « Copier vers » (configuration d'un équipement vers un autre) qui copiait toujours les personnalisations, même sans l'option
+- Fix import d'une configuration et sauvegarde de l'assistant : la version de la configuration n'était pas toujours mise à jour, l'application pouvait garder l'ancienne
+- Fix réglages de géolocalisation parfois appliqués comme du texte, et réappliqués après une restauration
+- Fix message d'erreur et barre de reconnexion affichés au retour dans l'application après un long moment en arrière-plan
+- Fix notifications parfois affichées seulement à l'ouverture suivante de l'application (Android)
+- Fix notification par défaut des automatisations perdue après un enregistrement des notifications depuis l'application
+- Fix appui sur les icônes des widgets dans les groupes et dans la vue modale (Android)
+- Fix défilement horizontal des listes dans les cartes des widgets Pièce, Favoris, Alarme, Résumé et Action générique (Android)
+- Fix curseurs (horizontaux, verticaux, circulaires) dont le glissement pouvait s'interrompre
+- Fix couleurs de la jauge horizontale sur iOS (la première couleur occupait la moitié de la barre)
+- Fix suppression d'une couleur dans l'éditeur de dégradé (la mauvaise couleur pouvait être supprimée) et réglage de la position des bandes de couleur
+- Fix pincement sur une carte qui ouvrait le menu du widget
+- Fix plantage du composant Bouton et de la carte de géolocalisation avec des positions invalides dans l'historique
+- Fix erreur à l'ouverture des accordéons
+- Fix textes incomplets dans les traductions catalane et espagnole
+- Passage à React Native 0.88 et mise à jour des dépendances
+
 ## Version 1.30.0 (12/10/2026)
 
 Plugin et application : mettez à jour les deux.
