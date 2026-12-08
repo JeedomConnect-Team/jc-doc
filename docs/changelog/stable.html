@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.7.0">
 <title data-rh="true">Stable | Jeedom Connect</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" name="twitter:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" property="og:url" content="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><meta data-rh="true" property="og:locale" content="fr"><meta data-rh="true" name="docusaurus_locale" content="fr"><meta data-rh="true" name="docsearch:language" content="fr"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Stable | Jeedom Connect"><meta data-rh="true" name="description" content="Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)"><meta data-rh="true" property="og:description" content="Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)"><link data-rh="true" rel="icon" href="/jc-doc/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="fr"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="x-default"><link rel="stylesheet" href="/jc-doc/assets/css/styles.d1a0382b.css">
-<script src="/jc-doc/assets/js/runtime~main.0c1744eb.js" defer="defer"></script>
+<script src="/jc-doc/assets/js/runtime~main.460ef3ee.js" defer="defer"></script>
 <script src="/jc-doc/assets/js/main.8cfd13e4.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -13,11 +13,11 @@
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="version-1310-07122026">Version 1.31.0 (07/12/2026)<a href="#version-1310-07122026" class="hash-link" aria-label="Lien direct vers Version 1.31.0 (07/12/2026)" title="Lien direct vers Version 1.31.0 (07/12/2026)">​</a></h2>
 <p>Plugin et application : mettez à jour les deux.</p>
 <p>Plus de version bêta : toutes les nouveautés arrivent désormais directement dans la version publiée, la même pour tout le monde. Bêta-testeurs, voir <a href="/jc-doc/docs/documentation/faq#qBeta">que faire</a>.</p>
-<p><strong>Sessions et plusieurs Jeedom</strong></p>
+<p><strong>Sessions et multi Jeedom</strong></p>
 <ul>
 <li><strong>Sessions</strong> : plusieurs mises en page (menus, pages, widgets) pour un même appareil, créées dans le plugin (ligne « Sessions » de l&#x27;équipement) ou dans l&#x27;application, et changement de session depuis le menu ou le bouton « Sessions » de la barre du haut (<a href="/jc-doc/docs/documentation/app/multiJeedom#les-sessions">documentation</a>)</li>
 <li>Sessions : choix de la session à l&#x27;ouverture de l&#x27;application, et sessions protégées par l&#x27;empreinte ou le code du téléphone (ou le mot de passe de l&#x27;équipement), dans les Préférences</li>
-<li><strong>Plusieurs Jeedom</strong> : l&#x27;application se connecte à plusieurs Jeedom et passe de l&#x27;un à l&#x27;autre, avec les notifications de chacun. Le Jeedom qui reçoit la géolocalisation et les infos du téléphone, et celui affiché dans la voiture, se choisissent (<a href="/jc-doc/docs/documentation/app/multiJeedom#plusieurs-jeedom">documentation</a>)</li>
+<li><strong>Multi Jeedom</strong> : l&#x27;application se connecte à plusieurs Jeedom et passe de l&#x27;un à l&#x27;autre, avec les notifications de chacun. Le Jeedom qui reçoit la géolocalisation et les infos du téléphone, et celui affiché dans la voiture, se choisissent (<a href="/jc-doc/docs/documentation/app/multiJeedom#multi-jeedom">documentation</a>)</li>
 <li>Widgets d&#x27;un autre Jeedom dans une page, avec leur état en temps réel : un Jeedom injoignable ne bloque pas les autres, ses widgets sont grisés (<a href="/jc-doc/docs/documentation/app/multiJeedom#widgets-dun-autre-jeedom-dans-une-page">documentation</a>)</li>
 <li>Conditions de visibilité, badges et fonds d&#x27;écran : ils peuvent tester une commande d&#x27;un autre Jeedom (<a href="/jc-doc/docs/documentation/app/multiJeedom#conditions-sur-les-commandes-dun-autre-jeedom">documentation</a>)</li>
 <li>Android : tuiles de réglages rapides et raccourcis gardent leur Jeedom, les contrôles d&#x27;appareils listent les widgets de tous les Jeedom</li>
@@ -29,6 +29,7 @@
 <li><strong>Nouveau</strong> : vos widgets favoris sur l&#x27;écran de la voiture, avec leur état en temps réel et leurs icônes, rangés par pièce, par type ou selon les menus de l&#x27;application (<a href="/jc-doc/docs/documentation/integration/car">plus d&#x27;infos</a>)</li>
 <li>Apple CarPlay sur iPhone</li>
 <li>Android Auto sur les téléphones Android ; les réglages fins (consigne, intensité, volume, position des volets, curseurs) n&#x27;y sont accessibles qu&#x27;à l&#x27;arrêt</li>
+<li>Voitures avec Android intégré (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone, sera proposée dans une prochaine version</li>
 <li>Lumières (marche / arrêt et intensité), prises, portail, volets, scénarios, modes, listes de choix, alarme, thermostat, climatiseur, curseurs, lecteur multimédia et groupes de widgets se pilotent depuis l&#x27;écran de la voiture ; les actions protégées par un code n&#x27;y sont pas disponibles</li>
 <li>Réglages dans « Préférences → Voiture » de l&#x27;application, ou dans le plugin sur la page de l&#x27;équipement (« Voiture → Configurer »)</li>
 <li>Notifications : nouvelle option « Dans la voiture », dans l&#x27;application ou dans le plugin, pour afficher aussi une notification sur l&#x27;écran de la voiture</li>
@@ -53,10 +54,13 @@
 <ul>
 <li>Nouvel écran de connexion : QR code mis en avant, adresse, compte et équipement en trois étapes, code de double authentification dans l&#x27;écran, progression de la connexion. Un équipement attaché à un autre appareil est détaché directement pour un administrateur</li>
 <li>Préférences : nouvelle option « Garder l&#x27;écran allumé » (Thème et interface), qui empêche la mise en veille tant que l&#x27;application est au premier plan</li>
+<li>Version APK (GitHub) : un APK par type de processeur, bien plus léger (environ 70 Mo au lieu de 440 Mo, l&#x27;APK universel reste disponible), et mise à jour depuis l&#x27;application : elle signale les nouvelles versions et les installe après vérification (<code>Préférences</code> → <code>Mises à jour</code>, recherche automatique désactivable)</li>
+<li>Version APK (GitHub) : nouvelle option du service « Nombre de pas », qui remonte les pas du jour (lus dans Health Connect) dans une nouvelle commande de l&#x27;équipement. Elle sera proposée plus tard dans la version Play Store (<a href="/jc-doc/docs/documentation/integration/service#steps">plus d&#x27;infos</a>)</li>
 <li>Notifications iOS : l&#x27;appui long sur un Ask (et l&#x27;Apple Watch) propose toujours les réponses de cette notification, et une réponse ne peut plus partir vers un autre Ask</li>
 <li>Notifications iOS : le nombre de notifications non lues s&#x27;affiche sur l&#x27;icône de l&#x27;application</li>
 <li>Performances : application plus fluide et moins gourmande (enregistrement des données, affichage des widgets, page Scénarios plus rapide à ouvrir, mémoire), historiques téléchargés une seule fois puis seulement complétés, historiques en arrière-plan des widgets allégés</li>
 <li>Websocket ou polling activé / désactivé dans le plugin : l&#x27;application s&#x27;en aperçoit et se reconnecte avec le bon type de connexion</li>
+<li>Erreurs de l&#x27;application envoyées dans le log du plugin : elles indiquent maintenant la page affichée, la version de l&#x27;application et l&#x27;endroit de l&#x27;erreur, pour pouvoir les corriger</li>
 <li>Plugin : les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d&#x27;une commande, confirmation de suppression d&#x27;un équipement, graphe des liens), pour les commandes, scénarios et équipements qu&#x27;ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat (<a href="/jc-doc/docs/documentation/plugin/types/widgets#utilise-par">plus d&#x27;infos</a>)</li>
 <li>Plugin : nouvel outil « Remplacer des commandes » (Plus d&#x27;options) qui remplace un équipement ou des commandes dans tous les widgets et leurs personnalisations, ce que l&#x27;outil « Remplacer » de Jeedom ne fait pas. Il retrouve aussi les commandes supprimées encore utilisées par des widgets (<a href="/jc-doc/docs/documentation/plugin/types/widgets#remplacer">documentation</a>)</li>
 <li>Widget Webview : le tirer pour rafraîchir (Android) ne recharge plus la page quand on remonte dans une page qui défile dans un bloc interne (designs Jeedom, Home Assistant, Grafana...)</li>
@@ -83,6 +87,7 @@
 <li>Fix plantage du composant Bouton et de la carte de géolocalisation avec des positions invalides dans l&#x27;historique</li>
 <li>Fix erreur à l&#x27;ouverture des accordéons</li>
 <li>Fix textes incomplets dans les traductions catalane et espagnole</li>
+<li>Fix boutons des fenêtres de dialogue coupés sur les petits écrans (iPhone SE)</li>
 <li>Passage à React Native 0.88 et mise à jour des dépendances</li>
 </ul>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="version-1300-12102026">Version 1.30.0 (12/10/2026)<a href="#version-1300-12102026" class="hash-link" aria-label="Lien direct vers Version 1.30.0 (12/10/2026)" title="Lien direct vers Version 1.30.0 (12/10/2026)">​</a></h2>
