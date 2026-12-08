@@ -10,7 +10,7 @@ Trois cas sont possibles :
 
 - **Android Auto** : votre téléphone Android est relié à la voiture (câble ou sans fil) et s'affiche sur son écran. C'est l'application Jeedom Connect du téléphone qui fonctionne.
 - **Apple CarPlay** : votre iPhone est relié à la voiture (câble ou sans fil) et s'affiche sur son écran. C'est l'application Jeedom Connect de l'iPhone qui fonctionne.
-- **Voitures avec Android intégré** (*Android Automotive*, « Google intégré » : Volvo, Polestar, Renault, Ford, GM...) : la voiture a son propre système Android et son propre Play Store. Elle installe sa propre application Jeedom Connect, qui fonctionne même sans téléphone.
+- **Voitures avec Android intégré** (*Android Automotive*, « Google intégré » : Volvo, Polestar, Renault, Ford, GM...) : la voiture a son propre système Android et son propre Play Store. Elle installe sa propre application Jeedom Connect, qui fonctionne même sans téléphone. *Bientôt disponible* ([voir plus bas](#voitures-avec-android-intégré)).
 
 Dans tous les cas, les réglages et les commandes disponibles sont les mêmes. Android affiche les favoris en tuiles, CarPlay en listes.
 
@@ -63,7 +63,7 @@ La configuration est commune à toutes les voitures de l'équipement. Elle se fa
 
 Les deux modifient les mêmes réglages, et chaque changement est pris en compte dans la voiture en quelques secondes.
 
-:::note Sessions et plusieurs Jeedom
+:::note Sessions et multi Jeedom
 La voiture utilise toujours la **session principale** de l'équipement. Avec plusieurs Jeedom connectés sur le téléphone, Android Auto et CarPlay affichent celui choisi dans `Préférences` → `Voiture` → **Jeedom de la voiture** (par défaut le Jeedom de l'appareil) : les favoris se règlent alors pour ce Jeedom. [Plus d'infos](/docs/documentation/app/multiJeedom#le-rôle-de-chaque-jeedom)
 :::
 
@@ -105,6 +105,10 @@ Aucune connexion n'est à faire dans la voiture : elle utilise l'équipement de 
 Après un appui, « Commande envoyée » s'affiche quelques secondes sous la ligne, et un message s'affiche si la commande a échoué. CarPlay limite le nombre d'écrans enchaînés : dans un groupe, l'écran d'un élément remplace celui du groupe, et le retour ramène à l'accueil.
 
 ## Voitures avec Android intégré
+
+:::note Bientôt disponible
+L'application Jeedom Connect pour les voitures avec Android intégré (Android Automotive OS) n'est pas encore sur le Play Store des voitures : elle sera proposée dans une prochaine version. En attendant, seuls Android Auto et Apple CarPlay sont disponibles.
+:::
 
 1. Dans la voiture, installez **Jeedom Connect** depuis son Play Store et ouvrez-le.
 2. Appuyez sur **Se connecter** : un QR code s'affiche.

@@ -1,9 +1,9 @@
 ---
-title: Sessions et plusieurs Jeedom
+title: Sessions et multi Jeedom
 sidebar_position: 5
 ---
 
-# Sessions et plusieurs Jeedom
+# Sessions et multi Jeedom
 
 Jeedom Connect sait :
 
@@ -117,7 +117,7 @@ Le réglage n'apparaît que s'il y a un choix (plusieurs sessions ou plusieurs J
 - Elle protège l'ouverture de la session dans l'application, pas les notifications, raccourcis Android, tuiles de réglages rapides ni l'affichage en voiture qui viendraient de cette session.
 :::
 
-## Plusieurs Jeedom
+## Multi Jeedom
 
 ### Ajouter un Jeedom
 

@@ -14,11 +14,11 @@ Plugin et application : mettez à jour les deux.
 
 Plus de version bêta : toutes les nouveautés arrivent désormais directement dans la version publiée, la même pour tout le monde. Bêta-testeurs, voir [que faire](/docs/documentation/faq#qBeta).
 
-**Sessions et plusieurs Jeedom**
+**Sessions et multi Jeedom**
 
 - **Sessions** : plusieurs mises en page (menus, pages, widgets) pour un même appareil, créées dans le plugin (ligne « Sessions » de l'équipement) ou dans l'application, et changement de session depuis le menu ou le bouton « Sessions » de la barre du haut ([documentation](/docs/documentation/app/multiJeedom#les-sessions))
 - Sessions : choix de la session à l'ouverture de l'application, et sessions protégées par l'empreinte ou le code du téléphone (ou le mot de passe de l'équipement), dans les Préférences
-- **Plusieurs Jeedom** : l'application se connecte à plusieurs Jeedom et passe de l'un à l'autre, avec les notifications de chacun. Le Jeedom qui reçoit la géolocalisation et les infos du téléphone, et celui affiché dans la voiture, se choisissent ([documentation](/docs/documentation/app/multiJeedom#plusieurs-jeedom))
+- **Multi Jeedom** : l'application se connecte à plusieurs Jeedom et passe de l'un à l'autre, avec les notifications de chacun. Le Jeedom qui reçoit la géolocalisation et les infos du téléphone, et celui affiché dans la voiture, se choisissent ([documentation](/docs/documentation/app/multiJeedom#multi-jeedom))
 - Widgets d'un autre Jeedom dans une page, avec leur état en temps réel : un Jeedom injoignable ne bloque pas les autres, ses widgets sont grisés ([documentation](/docs/documentation/app/multiJeedom#widgets-dun-autre-jeedom-dans-une-page))
 - Conditions de visibilité, badges et fonds d'écran : ils peuvent tester une commande d'un autre Jeedom ([documentation](/docs/documentation/app/multiJeedom#conditions-sur-les-commandes-dun-autre-jeedom))
 - Android : tuiles de réglages rapides et raccourcis gardent leur Jeedom, les contrôles d'appareils listent les widgets de tous les Jeedom
@@ -30,6 +30,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - **Nouveau** : vos widgets favoris sur l'écran de la voiture, avec leur état en temps réel et leurs icônes, rangés par pièce, par type ou selon les menus de l'application ([plus d'infos](/docs/documentation/integration/car))
 - Apple CarPlay sur iPhone
 - Android Auto sur les téléphones Android ; les réglages fins (consigne, intensité, volume, position des volets, curseurs) n'y sont accessibles qu'à l'arrêt
+- Voitures avec Android intégré (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone, sera proposée dans une prochaine version
 - Lumières (marche / arrêt et intensité), prises, portail, volets, scénarios, modes, listes de choix, alarme, thermostat, climatiseur, curseurs, lecteur multimédia et groupes de widgets se pilotent depuis l'écran de la voiture ; les actions protégées par un code n'y sont pas disponibles
 - Réglages dans « Préférences → Voiture » de l'application, ou dans le plugin sur la page de l'équipement (« Voiture → Configurer »)
 - Notifications : nouvelle option « Dans la voiture », dans l'application ou dans le plugin, pour afficher aussi une notification sur l'écran de la voiture
@@ -54,10 +55,13 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 
 - Nouvel écran de connexion : QR code mis en avant, adresse, compte et équipement en trois étapes, code de double authentification dans l'écran, progression de la connexion. Un équipement attaché à un autre appareil est détaché directement pour un administrateur
 - Préférences : nouvelle option « Garder l'écran allumé » (Thème et interface), qui empêche la mise en veille tant que l'application est au premier plan
+- Version APK (GitHub) : un APK par type de processeur, bien plus léger (environ 70 Mo au lieu de 440 Mo, l'APK universel reste disponible), et mise à jour depuis l'application : elle signale les nouvelles versions et les installe après vérification (`Préférences` → `Mises à jour`, recherche automatique désactivable)
+- Version APK (GitHub) : nouvelle option du service « Nombre de pas », qui remonte les pas du jour (lus dans Health Connect) dans une nouvelle commande de l'équipement. Elle sera proposée plus tard dans la version Play Store ([plus d'infos](/docs/documentation/integration/service#steps))
 - Notifications iOS : l'appui long sur un Ask (et l'Apple Watch) propose toujours les réponses de cette notification, et une réponse ne peut plus partir vers un autre Ask
 - Notifications iOS : le nombre de notifications non lues s'affiche sur l'icône de l'application
 - Performances : application plus fluide et moins gourmande (enregistrement des données, affichage des widgets, page Scénarios plus rapide à ouvrir, mémoire), historiques téléchargés une seule fois puis seulement complétés, historiques en arrière-plan des widgets allégés
 - Websocket ou polling activé / désactivé dans le plugin : l'application s'en aperçoit et se reconnecte avec le bon type de connexion
+- Erreurs de l'application envoyées dans le log du plugin : elles indiquent maintenant la page affichée, la version de l'application et l'endroit de l'erreur, pour pouvoir les corriger
 - Plugin : les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d'une commande, confirmation de suppression d'un équipement, graphe des liens), pour les commandes, scénarios et équipements qu'ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat ([plus d'infos](/docs/documentation/plugin/types/widgets/#utilise-par))
 - Plugin : nouvel outil « Remplacer des commandes » (Plus d'options) qui remplace un équipement ou des commandes dans tous les widgets et leurs personnalisations, ce que l'outil « Remplacer » de Jeedom ne fait pas. Il retrouve aussi les commandes supprimées encore utilisées par des widgets ([documentation](/docs/documentation/plugin/types/widgets/#remplacer))
 - Widget Webview : le tirer pour rafraîchir (Android) ne recharge plus la page quand on remonte dans une page qui défile dans un bloc interne (designs Jeedom, Home Assistant, Grafana...)
@@ -84,6 +88,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - Fix plantage du composant Bouton et de la carte de géolocalisation avec des positions invalides dans l'historique
 - Fix erreur à l'ouverture des accordéons
 - Fix textes incomplets dans les traductions catalane et espagnole
+- Fix boutons des fenêtres de dialogue coupés sur les petits écrans (iPhone SE)
 - Passage à React Native 0.88 et mise à jour des dépendances
 
 ## Version 1.30.0 (12/10/2026)

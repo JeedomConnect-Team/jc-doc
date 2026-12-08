@@ -6,7 +6,7 @@ sidebar_position: 2
 
 La configuration du contenu de l'application se passe dans l'assistant.
 
-L'assistant modifie la session choisie dans la liste **Sessions** de la page de l'équipement (la session principale si l'équipement n'en a qu'une). Voir [Sessions et plusieurs Jeedom](/docs/documentation/app/multiJeedom#configurer-une-session).
+L'assistant modifie la session choisie dans la liste **Sessions** de la page de l'équipement (la session principale si l'équipement n'en a qu'une). Voir [Sessions et multi Jeedom](/docs/documentation/app/multiJeedom#configurer-une-session).
 
 Le changement de configuration a lieu à chaque click sur le bouton `Sauvegarder`. Si l'application est démarrée, elle est automatiquement transférée. Vous pouvez recharger la configuration dans l'appli en appuyant sur le logo du 'menu hamburger'.  
 Si vous pensez avoir une erreur avant d'avoir sauvegardé (par exemple supprimé un élément par erreur), actualisez simplement la page.

@@ -68,8 +68,8 @@ La version de l’application doit correspondre à celle du plugin (stable ou b�
 
 Sans QR code, **Saisir l'adresse** vous guide en trois étapes : l'adresse de Jeedom, votre utilisateur et mot de passe, puis le choix de l'équipement.
 
-:::tip Plusieurs Jeedom, plusieurs mises en page
-Une fois connecté, vous pouvez ajouter d'autres Jeedom et créer plusieurs sessions (mises en page) pour le même téléphone : voir [Sessions et plusieurs Jeedom](/docs/documentation/app/multiJeedom).
+:::tip Multi Jeedom, plusieurs mises en page
+Une fois connecté, vous pouvez ajouter d'autres Jeedom et créer plusieurs sessions (mises en page) pour le même téléphone : voir [Sessions et multi Jeedom](/docs/documentation/app/multiJeedom).
 :::
 
 :::note

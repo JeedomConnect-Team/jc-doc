@@ -3,7 +3,7 @@ title: Paramètres de connexion
 sidebar_position: 1
 ---
 
-Cette page s'ouvre depuis `Préférences` → `Connexions et sessions`, en appuyant sur le Jeedom affiché. L'écran `Connexions et sessions` lui-même (plusieurs Jeedom, sessions, état des connexions) est décrit dans [Sessions et plusieurs Jeedom](/docs/documentation/app/multiJeedom#préférences--connexions-et-sessions).
+Cette page s'ouvre depuis `Préférences` → `Connexions et sessions`, en appuyant sur le Jeedom affiché. L'écran `Connexions et sessions` lui-même (plusieurs Jeedom, sessions, état des connexions) est décrit dans [Sessions et multi Jeedom](/docs/documentation/app/multiJeedom#préférences--connexions-et-sessions).
 
 
 ## Informations sur la connexion
