@@ -10,7 +10,7 @@ Trois cas sont possibles :
 
 - **Android Auto** : votre téléphone Android est relié à la voiture (câble ou sans fil) et s'affiche sur son écran. C'est l'application Jeedom Connect du téléphone qui fonctionne.
 - **Apple CarPlay** : votre iPhone est relié à la voiture (câble ou sans fil) et s'affiche sur son écran. C'est l'application Jeedom Connect de l'iPhone qui fonctionne.
-- **Voitures avec Android intégré** (*Android Automotive*, « Google intégré » : Volvo, Polestar, Renault, Ford, GM...) : la voiture a son propre système Android et son propre Play Store. Elle installe sa propre application Jeedom Connect, qui fonctionne même sans téléphone. *Bientôt disponible* ([voir plus bas](#voitures-avec-android-intégré)).
+- **Voitures avec Android intégré** (*Android Automotive*, « Google intégré » : Volvo, Polestar, Renault, Ford, GM...) : la voiture a son propre système Android et son propre Play Store. Elle installe sa propre application Jeedom Connect, qui fonctionne même sans téléphone ([voir plus bas](#voitures-avec-android-intégré)).
 
 Dans tous les cas, les réglages et les commandes disponibles sont les mêmes. Android affiche les favoris en tuiles, CarPlay en listes.
 
@@ -106,8 +106,8 @@ Après un appui, « Commande envoyée » s'affiche quelques secondes sous la lig
 
 ## Voitures avec Android intégré
 
-:::note Bientôt disponible
-L'application Jeedom Connect pour les voitures avec Android intégré (Android Automotive OS) n'est pas encore sur le Play Store des voitures : elle sera proposée dans une prochaine version. En attendant, seuls Android Auto et Apple CarPlay sont disponibles.
+:::note
+L'application n'est proposée que par le Play Store des voitures qui acceptent ce type d'application (selon le constructeur et la version du système de la voiture). Si Jeedom Connect n'y apparaît pas, la voiture ne la prend pas encore en charge : utilisez Android Auto si elle le permet.
 :::
 
 1. Dans la voiture, installez **Jeedom Connect** depuis son Play Store et ouvrez-le.

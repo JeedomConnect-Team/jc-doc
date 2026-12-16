@@ -30,7 +30,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - **Nouveau** : vos widgets favoris sur l'écran de la voiture, avec leur état en temps réel et leurs icônes, rangés par pièce, par type ou selon les menus de l'application ([plus d'infos](/docs/documentation/integration/car))
 - Apple CarPlay sur iPhone
 - Android Auto sur les téléphones Android ; les réglages fins (consigne, intensité, volume, position des volets, curseurs) n'y sont accessibles qu'à l'arrêt
-- Voitures avec Android intégré (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone, sera proposée dans une prochaine version
+- **Voitures avec Android intégré** (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone. Connexion en scannant un QR code avec le téléphone (ou manuellement, à l'arrêt), notifications reçues directement par la voiture ([plus d'infos](/docs/documentation/integration/car#voitures-avec-android-intégré))
 - Lumières (marche / arrêt et intensité), prises, portail, volets, scénarios, modes, listes de choix, alarme, thermostat, climatiseur, curseurs, lecteur multimédia et groupes de widgets se pilotent depuis l'écran de la voiture ; les actions protégées par un code n'y sont pas disponibles
 - Réglages dans « Préférences → Voiture » de l'application, ou dans le plugin sur la page de l'équipement (« Voiture → Configurer »)
 - Notifications : nouvelle option « Dans la voiture », dans l'application ou dans le plugin, pour afficher aussi une notification sur l'écran de la voiture
