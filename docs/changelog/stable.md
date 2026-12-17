@@ -8,7 +8,7 @@ title: Stable
 Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
 :::
 
-## Version 1.31.0 (07/12/2026)
+## Version 1.31.0 (17/12/2026)
 
 Plugin et application : mettez à jour les deux.
 
