@@ -48,7 +48,8 @@ Il a aussi un équipement sur le Jeedom du chalet, et a ajouté le widget de la 
 - le bouton **+** ajoute une session : **vide**, ou **copie** d'une session existante (menus, widgets et personnalisations) ;
 - le **crayon** la renomme ;
 - la **corbeille** la supprime (la session principale ne peut pas l'être) ;
-- avec plusieurs sessions, le texte « Affichée dans l'application » indique celle que le téléphone affiche en ce moment.
+- avec plusieurs sessions, le texte « Affichée dans l'application » indique celle que le téléphone affiche en ce moment ;
+- le bouton **Afficher** (téléphone) fait afficher la session choisie par l'appareil, sans le toucher : voir [Changer de session depuis le plugin](#changer-de-session-depuis-le-plugin).
 
 **Dans l'application** : `Préférences` → `Connexions et sessions`, carte **Sessions** :
 
@@ -79,6 +80,17 @@ Le **sélecteur de sessions** liste les sessions de chaque Jeedom connecté. Il 
 - depuis `Préférences` → `Connexions et sessions`, en appuyant sur une session.
 
 Après le changement, l'application revient à la première page de la session choisie.
+
+#### Changer de session depuis le plugin
+
+Sur la page de l'équipement, choisissez la session dans la liste **Sessions**, puis appuyez sur **Afficher**. Le bouton n'apparaît que si l'équipement a plusieurs sessions et que la session choisie n'est pas déjà affichée.
+
+- Application ouverte : elle passe sur cette session en quelques secondes, revient à sa première page et l'indique par un message « Session « ... » affichée depuis Jeedom ».
+- Application fermée ou en arrière-plan : elle s'ouvrira sur cette session.
+- Une [session protégée](#sessions-protégées) reste verrouillée : l'application demande de la déverrouiller.
+- Une [session au démarrage](#session-au-démarrage) choisie dans l'application reste prioritaire au lancement suivant.
+
+Pour changer de session automatiquement (par exemple une tablette qui passe sur la session « Nuit » le soir), utilisez dans un scénario la commande action **Session** de l'équipement. La commande info **Session affichée** donne le nom de la session affichée. Voir [Commandes](/docs/documentation/plugin/equipment/commands).
 
 ### Ce qui change avec la session
 

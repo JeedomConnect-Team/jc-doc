@@ -22,6 +22,7 @@ Par défaut les commandes suivantes sont disponibles dans chaque équipement.
 | Package Prochaine Alarme | Permet de savoir quel est le package qui déclenchera la prochaine alarme sur votre téléphone. | ✅ <br/>*Service activé*| ❌ |
 | Position | Lorsque la géolocalisation est activée, donne les coordonnées GPS de l'appareil sous la forme `latitude,longitude`. Il est aussi possible d'ajouter l'altitude, l'activité et la batterie en cochant la case correspondante dans les paramètres de l'équipement. | ✅ |✅|
 | Prochaine alarme | Permet de récupérer (au format timestamp) l'heure de la prochaine alarme.| ✅ <br/>*Service activé*| ❌ |
+| Session affichée | Nom de la [session](/docs/documentation/app/multiJeedom#les-sessions) que l'application affiche. Mise à jour à chaque changement de session (depuis l'application, le plugin ou la commande `Session`). | ✅ | ✅ |
 | Réseau Wi-Fi (SSID)| Lorsque l'appareil est relié au réseau Wi-Fi, indique le nom du point d'accès.| ✅ <br/>*Service activé, Localisation autorisée et activée* |❌ |
 | Visage présent | Indique si un visage est détecté devant l'écran de l'équipement. | ✅| ❌ |
 | Volume actuel| Permet de connaître les 6 différents volumes de son appareil (en fonction des OS et surcouches). La commande est valorisée par défaut avec l'ensemble des volumes disponibles, selon le format suivant : `Alarme;Appel;Musique;Notification;Sonnerie;Système;`. | ✅ <br/>*Service activé*| ❌ |
@@ -45,6 +46,7 @@ Par défaut les commandes suivantes sont disponibles dans chaque équipement.
 | Notifier les appareils JC| Permet d'envoyer un même message à plusieurs appareils.| ✅|✅ |
 | Obtenir infos | Rafraichis les informations enregistré sur l'équipement.|✅ <br/>*Service activé*|❌|
 | Pop-up | Affiche un pop-up sur l'appareil. Si l'application est ouverte, il s'affiche dans l'application, sinon en pop-up système.|✅|❌|
+| Session | Fait afficher une [session](/docs/documentation/app/multiJeedom#les-sessions) par l'application (commande liste). La liste suit les sessions de l'équipement. Dans un scénario, le nom de la session est aussi accepté (majuscules et espaces ignorés). L'application change de session tout de suite si elle est ouverte, sinon à sa prochaine ouverture. | ✅ | ✅ |
 | Supprimer la personnalisation | Retire la personnalisation faite sur un widget. L'information `widgetId`, attendue comme paramétre de la fonction, est visible dans la configuration du widget sur l'équipement | ✅| ✅|
 | TTS| Utilise la fonction `Text to Speech` pour lire un texte. | ✅|✅ <br/>L'application doit être ouverte.|
 | Visibilité Menu | Permet d'afficher ou de masquer un menu en indiquant son `id`. (propre à l'équipement) | ✅| ✅|
