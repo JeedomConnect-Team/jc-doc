@@ -31,6 +31,7 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Lumière à variation / de couleurs | ON / OFF et luminosité (« ON · 60 % ») | Allume ou éteint |
 | Scénario, Générique actions (une action) | – | Lance le scénario / l'action |
 | Générique actions (plusieurs actions) | – | Liste des actions |
+| Composant Bouton | Texte du bouton | Lance ses commandes et scénarios (s'il en a plusieurs, une ligne les lance tous). Ses autres actions (message, changement de page...) ne se font que dans l'application |
 | Portail | Ouvert / Fermé | Ouvre ou ferme si l'état est connu, sinon choix Ouvrir / Partiel / Fermer |
 | Volet | Position (« 45 % ») ou Ouvert / Fermé | Monter / Stop / Descendre, et 0 / 50 / 100 % si le volet a une commande de position |
 | Mode, Liste de choix | Mode / choix actif | Liste des modes / choix, l'actif coché |
@@ -41,13 +42,13 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Lecteur multimédia | Titre – Artiste | Lecture / Pause, Précédent / Suivant, Volume − / +, Muet, Marche / Arrêt |
 | Groupes (lumières, prises, volets, portes, fenêtres...) | Nombre allumés / ouverts (« 2/5 ») | Ouvre le groupe : Tout allumer / Tout éteindre (ou Tout monter / Tout descendre), puis chaque élément |
 | Résumé, Favoris | Nombre d'éléments | Ouvre la liste de ses widgets |
-| Porte, Fenêtre, PIR, Générique binaire, Température, Humidité, Luminosité, Puissance, Générique numérique / texte, Événement | Valeur / état | Affichage seul |
+| Porte, Fenêtre, PIR, Générique binaire, Température, Humidité, Luminosité, Puissance, Générique numérique / texte, Événement, composants Texte et Jauge | Valeur / état | Affichage seul |
 
 L'icône de la tuile est celle du widget dans l'application, y compris les images conditionnelles et vos images personnalisées.
 
 Sur CarPlay, chaque favori est une ligne de liste, avec la même icône et le même état. L'appui fait la même chose ; les choix (actions, modes, consigne...) s'ouvrent dans une seconde liste.
 
-**Non affichables en voiture** : Caméra, Caméra Frigate, Image, Web View, Historique (pas de vidéo, de page web ni de graphique en voiture), Générique message (il faudrait taper du texte), Lanceur d'application, JC, Géolocalisation, Résumé de pièce.
+**Non affichables en voiture** : Caméra, Caméra Frigate, Image, Web View, Historique (pas de vidéo, de page web ni de graphique en voiture), Générique message (il faudrait taper du texte), Lanceur d'application, JC, Géolocalisation, Résumé de pièce, composants Image et Séparateur.
 
 ### Confirmation et code
 

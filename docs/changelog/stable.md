@@ -8,6 +8,21 @@ title: Stable
 Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
 :::
 
+## Version 1.31.1 (20/12/2026)
+
+Plugin uniquement : l'application reste en 1.31.0.
+
+**Jeedom Connect dans la voiture**
+
+- Les widgets Composant de type bouton (commandes et scénarios, avec la confirmation du bouton si elle est demandée) et jauge (affichage de la valeur) peuvent être ajoutés aux favoris de la voiture. Avec la navigation par type, les composants sont rangés avec les actions, les capteurs ou les switchs ([plus d'infos](/docs/documentation/integration/car))
+- Un widget dont le nom contient une expression impossible à calculer (par exemple avec un « + ») ou auquel il manque une commande n'empêche plus d'ouvrir les réglages de la voiture : la page « Voiture → Configurer » du plugin ne fait plus d'erreur 500, et « Préférences → Voiture » de l'application ne charge plus sans fin. Ce widget est seulement laissé de côté. Même correction pour les contrôles d'appareils Android
+
+**Corrections**
+
+- Connexion WebSocket : une erreur du plugin s'affiche dans l'application au lieu d'un chargement sans fin
+- Accès aux widgets Web View depuis l'extérieur : le tunnel ne s'arrête plus après une mise à jour automatique de son programme (erreur Cloudflare 1033), et il est relancé automatiquement s'il s'est arrêté
+- Configuration du plugin, Localisation : une latitude ou une longitude négative garde son signe « - » à l'enregistrement
+
 ## Version 1.31.0 (17/12/2026)
 
 Plugin et application : mettez à jour les deux.
