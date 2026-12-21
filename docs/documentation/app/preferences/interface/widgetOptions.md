@@ -3,6 +3,8 @@ title: Options des widgets
 sidebar_position: 5
 ---
 
+<img src="../../../../../img/app/widgetOptions1.png"  width="400" />
+
 Ces paramètres se trouvent dans **Préférences → Options des widgets**. Ils sont propres au téléphone (ou à la tablette) et s'appliquent à tous les widgets affichés.
 
 ## Apparence
@@ -15,8 +17,14 @@ Centre horizontalement les widgets dans la page.
 
 Nombre de widgets affichés en **carte** (vue « widget ») côte à côte sur une ligne, réglé séparément pour l'écran en portrait et en paysage. Les vignettes ne sont pas concernées : il y en a toujours autant que la largeur de l'écran le permet.
 
+<img src="../../../../../img/app/widgetOptions3.png"  width="400" />
+
 - **Automatique** (par défaut) : jusqu'à 2 cartes par ligne, seulement si chaque carte garde une largeur suffisante. Sur un téléphone en portrait, cela donne une carte par ligne ; en paysage ou sur une tablette, deux.
 - **1 à 4 cartes** : ce nombre de cartes par ligne, quelle que soit la largeur de l'écran. Par exemple, 2 cartes en portrait sur un téléphone donne une page plus dense, mais des cartes plus étroites : les titres longs et les valeurs des capteurs peuvent être raccourcis.
+
+Le même téléphone en portrait, affichage en liste, avec « Automatique » (à gauche) et « 2 cartes » (à droite) :
+
+<img src="../../../../../img/app/cardsPerRowAuto.png"  width="300" /> <img src="../../../../../img/app/cardsPerRow2.png"  width="300" />
 
 Le réglage s'applique aux pages, aux pages des pièces et aux groupes. Avec la grille avancée, il ne donne que la largeur d'une carte au moment où elle est placée (ou après une réinitialisation de la grille) : une carte déjà placée garde la taille que vous lui avez donnée.
 
@@ -37,6 +45,8 @@ Hauteur de l'ombre portée sous les widgets, de 0 (pas d'ombre) à 13.
 Couleur par défaut des titres, sous-titres et statuts des widgets. Une couleur différente peut être choisie pour le mode clair et le mode sombre : le réglage modifié est celui du mode actuellement affiché.
 
 ## Contenu
+
+<img src="../../../../../img/app/widgetOptions2.png"  width="400" />
 
 ### Style des widgets
 
