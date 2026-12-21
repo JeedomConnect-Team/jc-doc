@@ -45,6 +45,7 @@ Il a aussi un équipement sur le Jeedom du chalet, et a ajouté le widget de la 
 **Dans le plugin** : page de l'équipement, partie *Paramètres*, ligne **Sessions** :
 
 - la liste déroulante choisit la session sur laquelle agissent les boutons qui suivent (voir [Configurer une session](#configurer-une-session)) ;
+- chaque session y est suivie de son nombre de widgets, comme dans le sélecteur de sessions de l'application et dans `Préférences` → `Connexions et sessions` ;
 - le bouton **+** ajoute une session : **vide**, ou **copie** d'une session existante (menus, widgets et personnalisations) ;
 - le **crayon** la renomme ;
 - la **corbeille** la supprime (la session principale ne peut pas l'être) ;
