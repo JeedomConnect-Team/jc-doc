@@ -8,6 +8,15 @@ title: Stable
 Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
 :::
 
+## Version 1.31.2 (21/12/2026)
+
+Plugin uniquement : l'application reste en 1.31.0.
+
+**Jeedom Connect dans la voiture**
+
+- Thermostat et climatiseur : les boutons consigne − / + changent la consigne du pas du widget (0,5 °C par défaut). Pour un widget sans minimum ni maximum, la plage est celle de l'application (15 à 30 °C) au lieu de 0 à 100. Avant, la consigne pouvait sauter de 10 °C à chaque appui
+- Page « Voiture → Configurer » du plugin : un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, pratique quand plusieurs widgets portent le même nom dans l'application. Au survol d'une ligne s'affichent l'ID du widget et son nom dans l'application ; la recherche trouve aussi un widget par son ID ou par son nom dans l'application. Le nom affiché dans la voiture ne change pas
+
 ## Version 1.31.1 (20/12/2026)
 
 Plugin uniquement : l'application reste en 1.31.0.
