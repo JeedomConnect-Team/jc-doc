@@ -8,6 +8,16 @@ title: Stable
 Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
 :::
 
+## Version 1.31.3 (à venir)
+
+**Affichage**
+
+- Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))
+
+**Jeedom Connect dans la voiture**
+
+- Préférences → Voiture : comme sur la page du plugin depuis la 1.31.2, un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, et la recherche trouve aussi un widget par son ID
+
 ## Version 1.31.2 (21/12/2026)
 
 Plugin uniquement : l'application reste en 1.31.0.
