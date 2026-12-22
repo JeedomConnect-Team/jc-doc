@@ -24,6 +24,10 @@ Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf men
 - Aussi disponibles dans la voiture, les contrôles d'appareils Android et les tuiles des réglages rapides
 - Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur ou un portail
 
+**Volet : store à lamelles**
+
+- Le widget [Volet](/docs/documentation/plugin/types/widgets/shutter#store-à-lamelles) peut aussi régler l'inclinaison des lamelles d'un store : au curseur, ou avec deux boutons ouvrir / fermer
+
 **Affichage**
 
 - Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))

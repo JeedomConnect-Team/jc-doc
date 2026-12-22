@@ -103,7 +103,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/groupDoor.webp').default} alt="Groupe de portes" width="32" zoom="false" /> | [Groupe de portes](./group-door.md) | Gère un groupe de plusieurs widgets portes |
 | <img src={require('@site/static/img/widgets/windowClosed.webp').default} alt="Fenêtre" width="32" zoom="false" /> | [Fenêtre](./window.md) | Donne l'état ouvert/fermé d'une fenêtre |
 | <img src={require('@site/static/img/widgets/groupWindows.webp').default} alt="Groupe de fenêtres" width="32" zoom="false" /> | [Groupe de fenêtres](./group-window.md) | Gère un groupe de plusieurs widgets fenêtres |
-| <img src={require('@site/static/img/widgets/shutter50.webp').default} alt="Volet" width="32" zoom="false" /> | [Volet](./shutter.md) | Gère un volet roulant |
+| <img src={require('@site/static/img/widgets/shutter50.webp').default} alt="Volet" width="32" zoom="false" /> | [Volet](./shutter.md) | Gère un volet roulant ou un store à lamelles |
 | <img src={require('@site/static/img/widgets/groupShutter.webp').default} alt="Groupe de volets" width="32" zoom="false" /> | [Groupe de volets](./group-shutter.md) | Gère un groupe de plusieurs widgets volets |
 | <img src={require('@site/static/img/widgets/gateOpen.webp').default} alt="Portail coulissant" width="32" zoom="false" /> | [Portail coulissant](./frontgate.md) | Gère un portail coulissant |
 | <img src={require('@site/static/img/widgets/garageOpen.webp').default} alt="Porte de garage" width="32" zoom="false" /> | [Porte de garage](./garage.md) | Gère une porte de garage (une commande par sens, ou une seule commande à impulsion) |
