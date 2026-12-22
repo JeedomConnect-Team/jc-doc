@@ -65,6 +65,17 @@ Vous pouvez créer plusieurs notification de type `Notifier tous`, il faut :
 
 <img src='../../../img/JeedomConnect_notifyAll.png' width='70%' />  
 
+## Depuis l'application {#app}
+
+`Préférences` → `Notifications` → **Gestion des notifications** permet de gérer les canaux et les notifications de cet appareil sans passer par le plugin : les deux modifient la même configuration.
+
+<img src='../../../img/app/prefNotifications.png' width='400' />
+
+- **Suppression auto** : efface de l'application les notifications de plus d'un jour, d'une semaine ou d'un mois.
+- **Centrer le contenu** : centre le texte des notifications dans la page `Notifications` de l'application.
+- **Canaux** *(Android)* : **+** en ajoute un, un appui le renomme, un glissement sur le côté le supprime, après confirmation. La roue dentée ouvre les réglages du téléphone, où se choisissent le son et l'importance. Le canal `Défaut` ne peut être ni renommé ni supprimé.
+- **Notifications** : **+** en ajoute une, un appui ouvre ses réglages, un glissement sur le côté la supprime, après confirmation (sauf la première, créée automatiquement). Le bouton **lecture** envoie une notification de test.
+
 ## Options d'envoi
 
 Une commande de notification a deux champs : `Titre` et `Message`. Le `Message` est le texte de la notification. Le `Titre` sert soit de titre simple, soit à passer des **options** (titre, page à ouvrir, images...).

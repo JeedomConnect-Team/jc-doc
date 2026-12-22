@@ -100,6 +100,22 @@ Pour **limiter la consommation**, vous pouvez n'activer le tracking que lorsqu'i
 - Sur Android, l'option `Précision geofencing élevée` (`Géolocalisation / Paramètres avancés`) améliore la réactivité pendant un déplacement, mais reste **moins fiable que le tracking** pour une consommation comparable pendant les déplacements : préférez le tracking.
 - Vérifiez les autorisations : localisation sur `Toujours autoriser`, position exacte activée et, sur Android, économie de batterie désactivée pour Jeedom Connect. Si l'accès à la position est réduit, un avertissement s'affiche dans la partie `Géolocalisation` des Préférences de l'application ; appuyez dessus pour ouvrir les réglages du téléphone.
 
+### Paramètres avancés {#advanced}
+
+Ces réglages se trouvent dans `Préférences` → `Géolocalisation` → `Paramètres avancés`, accessibles une fois le geofencing activé. Les valeurs par défaut conviennent dans la plupart des cas.
+
+| Réglage | Effet | Par défaut |
+| --- | --- | --- |
+| **Précision** | Précision demandée au téléphone : haute, moyenne, faible ou très faible. Plus elle est haute, plus la batterie est sollicitée | Haute |
+| **Distance** | Distance à parcourir, en mètres, entre deux positions | 10 |
+| **Désactiver l'élasticité** | Par défaut, la distance entre deux positions augmente avec la vitesse. Cette option la garde fixe | Non |
+| **Multiplicateur d'élasticité** | Règle cette augmentation : plus il est élevé, moins il y a de positions à grande vitesse | 1 |
+| **Intervalle de mise à jour** *(Android)* | Temps entre deux positions, en millisecondes. Utilisé seulement si la distance est à 0 | 1000 |
+| **Points d'enregistrements** | Positions gardées sans réseau ([détails](#maxRecords)) | Illimité |
+| **Précision geofencing élevée** *(Android)* | Zones plus réactives, au prix de la batterie ([détails](#geofencingTips)) | Non |
+| **Debug** | Émet un son à chaque changement d'état, pour vérifier le fonctionnement | Non |
+| **Accès aux logs** | Affiche le journal de la géolocalisation, utile pour une demande d'aide | |
+
 ## Positions reçues par Jeedom {#positions}
 
 Le téléphone n'envoie pas toujours sa position du moment : il peut renvoyer une position gardée en cache par le système (par exemple quand l'application est relancée en arrière-plan), des positions enregistrées sans réseau, ou une position peu précise. Le plugin trie donc ce qu'il reçoit :

@@ -7,8 +7,15 @@ sidebar_position: 4
 L'application utilise le moteur principal configuré sur votre appareil pour la reconnaissance vocale. Si aucun moteur n'est installé sur votre appareil Android, vous pouvez [installer celui de Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=en).
 Il existe deux méthodes pour activer la reconnaissance :
 
-- A l'aide du bouton de la barre du haut (Accessible depuis le menu Préférences/Reconnaissance vocale)
+- A l'aide du bouton micro de la barre du haut : activez `Afficher l'icône` dans `Préférences` → `Reconnaissance vocale`
 - A l'aide d'un mot clé (hotword) à prononcer
+
+<img src="../../../img/app/prefVoice.png"  width="400" />
+
+La carte `Configuration par défaut` décide de ce que devient la phrase reconnue :
+
+- `Envoyer vers` : vers les Interactions, une Commande ou un Scénario
+- `Réponse` (si la destination est `Interactions`) : sous forme de popup, de synthèse vocale, ou en déclenchant une commande
 
 ## Détection de mot clé (hotword)
 
@@ -25,17 +32,16 @@ Rendez-vous dans `Préférences` puis `Reconnaissance vocale`. Dans la carte `Ho
 
 Sur l'écran `Configuration du mot clé` :
 
-- Un curseur permet de régler la **sensibilité** : plus elle est élevée, plus la détection est facile à déclencher, au prix d'un risque plus élevé de faux positifs.
+<img src="../../../img/app/prefHotword.png"  width="400" />
+
+- Un curseur permet de régler la **sensibilité** (50 % par défaut) : plus elle est élevée, plus la détection est facile à déclencher, au prix d'un risque plus élevé de faux positifs.
 - Trois mots clés sont proposés par défaut : `Hey Jarvis`, `Alexa` et `Computer`.
 
-Vous pouvez également importer votre **propre mot clé personnalisé**, à condition de disposer d'un fichier `.tflite` entraîné avec openWakeWord (via son [notebook d'entraînement](https://github.com/dscripka/openWakeWord/blob/main/notebooks/automatic_model_training.ipynb), qui prend en charge plusieurs langues dont le français). Utilisez le bouton `+` en haut de la carte `Mot clé` pour sélectionner votre fichier : il est copié sur l'appareil et apparait immédiatement dans la liste, sélectionnable comme n'importe quel mot clé natif. Un glissement (swipe) sur un mot clé personnalisé permet de le supprimer.
+Vous pouvez également importer votre **propre mot clé personnalisé**, à condition de disposer d'un fichier `.tflite` entraîné avec openWakeWord (via son [notebook d'entraînement](https://github.com/dscripka/openWakeWord/blob/main/notebooks/automatic_model_training.ipynb), qui prend en charge plusieurs langues dont le français). Utilisez le bouton `+` en haut de la carte `Mot clé` pour sélectionner votre fichier : il est copié sur l'appareil et apparait immédiatement dans la liste, sélectionnable comme n'importe quel mot clé natif. Un glissement (swipe) sur un mot clé personnalisé permet de le supprimer ; un bandeau permet d'annuler pendant quelques secondes.
 
 ### Que se passe-t-il après la détection ?
 
-Une fois le mot clé détecté, l'application se met à écouter votre phrase puis la transmet à Jeedom selon la configuration définie dans `Configuration par défaut` (carte au-dessus) :
-
-- `Envoyer vers` : vers les Interactions, une Commande ou un Scénario
-- `Réponse` (si la destination est `Interactions`) : sous forme de popup, de synthèse vocale, ou en déclenchant une commande
+Une fois le mot clé détecté, l'application se met à écouter votre phrase puis la transmet à Jeedom selon la `Configuration par défaut` décrite plus haut.
 
 Cette configuration s'applique à tous les mots clés (natifs comme personnalisés) : il n'est plus possible de définir une destination différente par mot clé.
 
