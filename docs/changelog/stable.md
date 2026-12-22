@@ -1,8 +1,8 @@
 ---
-title: Stable
+title: Changelog
 ---
 
-# Changelog STABLE
+# Changelog
 
 :::note
 Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
