@@ -1,7 +1,7 @@
 ---
 title: "Porte de garage"
 sidebar_label: "Porte de garage"
-sidebar_position: 40
+sidebar_position: 41
 description: "Gère une porte de garage (une commande par sens, ou une seule commande à impulsion)"
 ---
 

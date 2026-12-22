@@ -1,7 +1,7 @@
 ---
 title: "Volet"
 sidebar_label: "Volet"
-sidebar_position: 50
+sidebar_position: 51
 description: "Gère un volet roulant ou un store à lamelles"
 ---
 

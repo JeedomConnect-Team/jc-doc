@@ -17,13 +17,14 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
-**Nouveaux widgets : Serrure, Porte de garage et Sirène**
+**Nouveaux widgets : Serrure, Porte de garage, Sirène et Météo**
 
 - [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
 - [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
 - [Sirène](/docs/documentation/plugin/types/widgets/siren) : déclencher, arrêter, tester, avec la batterie. Toucher son icône l'arrête, mais ne la déclenche jamais
-- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
-- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène) ou un portail (porte de garage)
+- [Météo](/docs/documentation/plugin/types/widgets/weather) : température, conditions, humidité, vent, pluie, soleil et prévisions des 4 prochains jours. Dans le plugin, « Création automatique » remplit le widget depuis votre équipement météo grâce aux types génériques
+- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
+- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage) ou une température (météo)
 
 **Volet : store à lamelles**
 

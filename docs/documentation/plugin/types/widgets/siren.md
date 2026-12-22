@@ -1,7 +1,7 @@
 ---
 title: "Sirène"
 sidebar_label: "Sirène"
-sidebar_position: 47
+sidebar_position: 48
 description: "Gère une sirène"
 ---
 

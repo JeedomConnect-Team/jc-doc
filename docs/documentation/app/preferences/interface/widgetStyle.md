@@ -111,9 +111,9 @@ Le style Dynamique ajoute des options dans **appui long → Personnaliser ce wid
 | Onglet | Option | Effet |
 |---|---|---|
 | **Général** | Couleur | Couleur propre à ce widget |
-| **Carte** | Eléments à masquer | Courbe 24 h, tendance, modes, actions |
+| **Carte** | Eléments à masquer | Courbe 24 h, tendance, modes, actions, prévisions météo |
 | **Carte** | Centrer le contenu | Centre ce qui est affiché sous le titre et le sous-titre : boutons des modes et des actions, résumé d'une pièce... |
-| **Grand widget** | Eléments à masquer | Temps écoulé, historique, membres du groupe, préréglages, boutons, consigne, modes, volume... |
+| **Grand widget** | Eléments à masquer | Temps écoulé, historique, membres du groupe, préréglages, boutons, consigne, modes, volume, prévisions météo... |
 
 Les éléments masqués dans **Grand widget** le sont pour un widget affiché en grand sur une page et pour la page de détails. La grande vue ouverte en touchant un widget montre toujours tout.
 

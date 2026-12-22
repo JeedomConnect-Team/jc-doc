@@ -114,6 +114,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 |:---:|---|---|
 | <img src={require('@site/static/img/widgets/temperature.webp').default} alt="Température" width="32" zoom="false" /> | [Température](./temperature.md) | Affiche la température en °C |
 | <img src={require('@site/static/img/widgets/humidity.webp').default} alt="Humidité" width="32" zoom="false" /> | [Humidité](./humidity.md) | Donne l'humidité en % |
+| <img src={require('@site/static/img/widgets/weather.webp').default} alt="Météo" width="32" zoom="false" /> | [Météo](./weather.md) | Affiche la météo actuelle et les prévisions des 4 prochains jours |
 | <img src={require('@site/static/img/widgets/brightness.webp').default} alt="Luminosité" width="32" zoom="false" /> | [Luminosité](./brightness.md) | Donne la luminosité en Lux |
 | <img src={require('@site/static/img/widgets/power.webp').default} alt="Puissance" width="32" zoom="false" /> | [Puissance](./power.md) | Donne la puissance consomée en W |
 | <img src={require('@site/static/img/widgets/pirOff.webp').default} alt="PIR" width="32" zoom="false" /> | [PIR](./pir.md) | Donne l'état d'un capteur de mouvements |
