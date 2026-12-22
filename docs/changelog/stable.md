@@ -38,6 +38,7 @@ Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf men
 **Jeedom Connect dans la voiture**
 
 - Préférences → Voiture : comme sur la page du plugin depuis la 1.31.2, un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, et la recherche trouve aussi un widget par son ID
+- Voiture et contrôles d'appareils Android : le widget Générique Switch affiche ses textes « Texte 0 » / « Texte 1 » au lieu de ON / OFF
 
 ## Version 1.31.2 (21/12/2026)
 
