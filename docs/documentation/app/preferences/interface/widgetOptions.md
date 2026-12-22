@@ -34,7 +34,7 @@ Le même téléphone en portrait, affichage en liste, avec « Automatique » (à
 Le réglage s'applique aux pages, aux pages des pièces et aux groupes. Avec la grille avancée, il ne donne que la largeur d'une carte au moment où elle est placée (ou après une réinitialisation de la grille) : une carte déjà placée garde la taille que vous lui avez donnée.
 
 :::note
-Ces deux réglages remplacent « Nombre max vignettes par colonne » depuis la version 1.31.2. Si vous l'aviez réglé sur 1, les deux nouveaux réglages sont à 1 carte. Sur 3, le paysage est à 3 cartes et le portrait en automatique.
+Ces deux réglages remplacent « Nombre max vignettes par colonne » depuis la version 1.31.3. Si vous l'aviez réglé sur 1, les deux nouveaux réglages sont à 1 carte. Sur 3, le paysage est à 3 cartes et le portrait en automatique.
 :::
 
 ### Transparence des widgets

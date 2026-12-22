@@ -17,7 +17,9 @@ Pour utiliser Jeedom Connect vous aurez besoin :
 
 - Une installation fonctionnelle de Jeedom
 - Le plugin Jeedom Connect disponible sur le Market Jeedom <a href="https://market.jeedom.com/index.php?v=d&p=market_display&id=4077" target="_blank"><img src='../../img/logo-MARKET.svg' width='10%' zoom="false" /></a>
-- L'application Jeedom Connect sur le Play Store <a href="https://play.google.com/store/apps/details?id=com.jeedomconnect.app" target="_blank"><img src="../../img/applestore.png" width="10%" zoom="false"/></a>  
+- L'application Jeedom Connect :
+  - **Android**, sur le Play Store <a href="https://play.google.com/store/apps/details?id=com.jeedomconnect.app" target="_blank"><img src="../../img/playstore.png" alt="Disponible sur Google Play" width="10%" zoom="false"/></a>
+  - **iPhone / iPad**, sur l'App Store <a href="https://apps.apple.com/fr/app/jeeconnect/id1566533727" target="_blank"><img src="../../img/applestore.png" alt="Disponible sur l'App Store" width="10%" zoom="false"/></a>
 
 #### {#version-table}
 
@@ -29,9 +31,9 @@ Il n'y a plus de version bêta depuis la 1.31.0 : une seule version, la même po
 Le système Android dispose de deux versions différentes :
 
 - La version du Play Store
-- La version APK qui dispose de [Fonctionnalités](#features) supplémentaires
+- La version APK, à télécharger sur <a href="https://github.com/JeedomConnect-Team/JeedomConnect/releases" target="_blank">GitHub</a>, qui dispose de [fonctionnalités](#features) supplémentaires
 
-**Ces deux versions ne peuvent pas cohabiter sur un même appareil.**
+Ce sont deux applications distinctes : elles peuvent être installées ensemble sur un même appareil. Dans ce cas, connectez chacune à son propre équipement Jeedom Connect.
 :::
 
 ### Pré-requis
@@ -39,8 +41,8 @@ Le système Android dispose de deux versions différentes :
 | **Installation** | **Version**                     |
 |-------------------|---------------------------------|
 | Jeedom           | &ge; 4.2                        |
-| ![Android](/img/android.svg) Android | &ge; 6 (Services Google requis) |
-| ![iOS](/img/apple.svg) iOS         | &ge; 13                        |
+| ![Android](/img/android.svg) Android | &ge; 7 (Services Google requis) |
+| ![iOS](/img/apple.svg) iOS         | &ge; 16                        |
 
 ## Fonctionnalités {#features}
 
@@ -52,6 +54,8 @@ Le système Android dispose de deux versions différentes :
 | Sécuriser les actions avec données biométriques | ✅ | ✅ | ✅ |
 | Personnalisation poussée de l'interface | ✅ | ✅ | ✅ |
 | Communication en WebSocket | ✅ | ✅ | ✅ |
+| [Sessions](/docs/documentation/app/multiJeedom#les-sessions) : plusieurs mises en page pour un même appareil | ✅ | ✅ | ✅ |
+| [Multi Jeedom](/docs/documentation/app/multiJeedom#multi-jeedom) : plusieurs Jeedom dans la même application | ✅ | ✅ | ✅ |
 
 | **Intégration** | Android (Store) | Android (APK) | iOS |
 |------------------|------------------|---------------|-----|
@@ -60,14 +64,21 @@ Le système Android dispose de deux versions différentes :
 | [Service d'arrière-plan](/docs/documentation/integration/service) | ✅ | ✅ |     |
 | Alertes critiques iOS |     |     | ✅ |
 | Réception/Envoi de SMS |     | ✅ |     |
+| [Nombre de pas](/docs/documentation/integration/service#steps) (Health Connect) |     | ✅ |     |
 | [Reconnaissance vocale](/docs/documentation/integration/speechRecognition) | ✅ | ✅ | ✅ |
-| Reconnaissance faciale | ✅ | ✅ |     |
-| Stream vidéo de la caméra | ✅ | ✅ |     |
+| [Écoute du mot clé en arrière-plan](/docs/documentation/integration/speechRecognition#fonctionnement-en-arrière-plan) |     | ✅ |     |
+| [Détection de visage](/docs/documentation/integration/service#streaming) par la caméra de l'appareil |     | ✅ |     |
+| [Diffusion de la caméra de l'appareil](/docs/documentation/integration/service#streaming) (RTSP) |     | ✅ |     |
 | Écran d'accueil (Launcher) | ✅ | ✅ |     |
 | Deep Links | ✅ | ✅ | ✅ |
 | Raccourcis d'application | ✅ | ✅ | ✅ |
 | Raccourcis de paramètres rapides | ✅ | ✅ |     |
 | Contrôles d'appareils par le système | ✅ | ✅ |     |
+| [Android Auto](/docs/documentation/integration/car#android-auto) | ✅ |     |     |
+| [Apple CarPlay](/docs/documentation/integration/car#apple-carplay) |     |     | ✅ |
+| Mise à jour depuis l'application, sans passer par un Store |     | ✅ |     |
+
+Les [voitures avec Android intégré](/docs/documentation/integration/car#voitures-avec-android-intégré) (*Android Automotive*, « Google intégré ») ont leur propre application Jeedom Connect, à installer depuis le Play Store de la voiture : elle fonctionne sans téléphone.
 
 ## Point fort / Point faible
 

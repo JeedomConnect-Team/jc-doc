@@ -54,10 +54,10 @@ Par défaut, vous ne devriez rien avoir à modifier dans la partie **Configurati
 ### Étape 1 : Installer l’application
 
 - **Android** : [JeedomConnect sur Google Play](https://play.google.com/store/apps/details?id=com.jeedomconnect.app)
-- **iOS** : [JeeConnect sur l'App Store](https://apps.apple.com/fr/app/jeeconnect/id1608704579)
+- **iOS** : [JeeConnect sur l'App Store](https://apps.apple.com/fr/app/jeeconnect/id1566533727)
 
-:::warning[Versions IDENTIQUES]
-La version de l’application doit correspondre à celle du plugin (stable ou bêta), [voir ici](intro#version-table).
+:::warning[Plugin et application à jour]
+Le plugin et l’application sortent ensemble, avec le même numéro de version : mettez-les à jour tous les deux, [voir ici](intro#version-table).
 :::
 
 ### Étape 2 : Ajouter une connexion dans l’application

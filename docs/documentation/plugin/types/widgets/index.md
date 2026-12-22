@@ -15,7 +15,7 @@ Quelques éléments sont standard et seront demandés pour l'ensemble des widget
 - **Nom** : Nom du widget, affiché sur le widget
 - **Nom d'affichage** : Nom affiché sur les pages de configuration. Si vide, alors le nom est utilisé.
 - **Sous-titre** Information complémentaire affichée dans l'application. Le mode personalisé permet de mettre une phrase quelconque, ou un texte dynamique
-- **Affichage forcé** : De façon standard, chaque widget (sauf exception) possède 3 types d'affichage : carte, vignette et détail. Les affichages carte et vignettes peuvent être choisis via l'icône en haut à droite dans l'application. L'affichage détail est une page entière affichée quand on clique sur le widget. Vous pouvez ici forcer un widget à s'afficher d'une de ces 3 façons.  
+- **Affichage forcé** : De façon standard, chaque widget (sauf exception) possède 4 types d'affichage : carte, vignette, grand widget et détail. Les affichages carte et vignettes peuvent être choisis via l'icône en haut à droite dans l'application. L'affichage détail est une page entière affichée quand on clique sur le widget. Vous pouvez ici forcer un widget à s'afficher d'une de ces 4 façons.  
    Attention pour le mode détail, le widget doit être seul sur sa page.
 - **Sécuriser les actions** : Toutes les commandes de type action peuvent être sécurisées à l'aide de ces trois boutons :  
      ![](/img/screen-secureBtn.png)

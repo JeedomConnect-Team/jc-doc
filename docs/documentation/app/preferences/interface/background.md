@@ -8,6 +8,10 @@ Les paramètres de cette page font parti de la [configuration de l'appareil](/do
 
 <img src="../../../../../img/app/background.png"  width="400" />
 
+## Animations de l'arrière plan
+
+Affiche de petites animations par-dessus l'arrière-plan pendant les fêtes : des flocons de neige à Noël, des cloches à Pâques.
+
 ## Fond d'écran
 
 Choix de l'arrière-plan par défaut de l'application via un [sélecteur d'arrière-plan](/docs/documentation/app/interface/backgroundPicker).
@@ -33,6 +37,8 @@ Les conditions peuvent contenir :
     8 : Page Santé  
     9 : Page MaJ Plugins  
     10 : Page détails  
+    11 : Page Messages  
+    12 : Page Timeline  
   - `#roomId#` : id de la pièce en cours lorsqu'on est dans la page Pièces. Utilisez 0 pour le premier onglet Pièces
 
 :::note

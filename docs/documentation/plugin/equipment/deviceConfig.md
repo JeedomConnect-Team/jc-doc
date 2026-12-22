@@ -76,3 +76,19 @@ Deux variables sont disponibles : `#value#` et `#total#` :
  ![](/img/plugin/assistantBackground.png)
 
  Dans cette section, vous pouvez configurer l'arrière plan général de l'application. Plus d'options sont disponibles dans [l'application](/docs/documentation/app/preferences/interface/pref-background).
+
+## Météo
+
+Choisissez ici l'équipement météo de votre Jeedom : la météo s'affiche alors à côté de l'[horloge de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#afficher-lhorloge). Seul le plugin officiel **Météo** est compatible.
+
+## Batteries
+
+Cette partie permet de choisir l'image des équipements de la page `Batteries` de l'application, selon des conditions.
+
+Trois variables sont disponibles :
+
+- `#plugin#` : identifiant du plugin de l'équipement
+- `#battery#` : niveau de la batterie, en %
+- `#level#` : état de la batterie, `good`, `warning` ou `critical`
+
+Les conditions acceptent les opérateurs `==`, `!=`, `<`, `>`, `<=`, `>=`, `&&` (et), `||` (ou).

@@ -16,8 +16,12 @@ Permet de recharger les données de l'installation Jeedom : Objets, équipements
 
 ### Rechargement auto
 
-Permet de recharger automatiquement les données de façon périodiques.  
+Permet de recharger automatiquement les données de façon périodique, tous les X jours, semaines ou mois (ou jamais).  
 Le rechargement s'effectue uniquement au démarrage de l'application, lorsque la condition de périodicité est valide.
+
+### Gestion des images
+
+Affiche vos images perso, celles que vous pouvez choisir pour les widgets et les fonds d'écran. Le bouton **+** en ajoute une depuis votre appareil, la corbeille supprime celles que vous sélectionnez.
 
 ### Vider le cache
 

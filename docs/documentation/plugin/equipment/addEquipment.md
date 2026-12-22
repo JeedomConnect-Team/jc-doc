@@ -42,12 +42,14 @@ Cette partie est propre à JC et c'est ici que nous pouvons indiquer les premier
 - Mot de passe : définit le mot de passe à demander pour toutes les actions sur les commandes verrouillées par mot de passe
 - Sessions : les différentes mises en page de cet appareil (session principale et autres sessions). La liste choisit la session sur laquelle agissent l'assistant, l'export, l'import et la copie ; les boutons ajoutent, renomment ou suppriment une session. [Plus de détails](/docs/documentation/app/multiJeedom#les-sessions)
 - Assistant : c'est via ce bouton que l'on configure les pages, widgets, composants, ..., à ajouter sur l'équipement (dans la session choisie au-dessus). [Plus de détails](deviceConfig)
-- Configuration de l'équipement : permet d'exporter importer ou recopier une configuration existante
+- Configuration de l'équipement : permet d'exporter ou d'importer une configuration, ou de la recopier vers d'autres équipements (`Copier vers`)
 - Appareil enregistré : indique le nom de l'appareil (mobile, tablette, ... ) lié à cet équipement
 - Notification : c'est via ce bouton que l'on configure les notifications de cet équipement : les canaux, les criticités, ...
+- Voiture : choix des favoris et de la navigation affichés dans Android Auto, Apple CarPlay et les voitures avec Android intégré. [Plus de détails](/docs/documentation/integration/car#configuration)
 - Accès scénarios : active le menu `Scénario` sur l'application
-- Accès à la time : active le menu `Timeline` sur l'application
-- Accès interface we : active le menu `Interface web` sur l'application
+- Accès à la timeline : active le menu `Timeline` sur l'application
+- Accès Interface web : active le menu `Interface web` sur l'application
+- Accès Programmations : active le menu `Programmations` sur l'application ; `Voir` affiche les programmations existantes. [Plus de détails](/docs/documentation/integration/programmation)
 - Masquer la batterie sur page Equipement Jeedom : désactive l'affichage du niveau de la batterie de cet équipement sur la page Jeedom dédiée à la surveillance des équipements sur batterie
 - Commande info Volume : précise quelle(s) informations de volume doi(ven)t être conservée(s) dans la commande correspondante
 
@@ -63,9 +65,9 @@ Cette partie est propre à tout ce qui a trait à la géolocalisation.
 ### La partie Informations
 
 - Clé API : identifiant uniquement de l'équipement, utilisé dans les échanges application `<=>` plugin
-- QR Code : vous permet de vous authentifier sur l'application sans avoir besoin de saisir la moindre info !
+- QR Code : vous permet de vous authentifier sur l'application sans avoir besoin de saisir la moindre info ! `Regénérer QR Code` le met à jour, par exemple après un changement d'adresse ou d'utilisateur
 
-:::tips
+:::tip
 Sauvegardez l'image sur votre téléphone, afin de pouvoir vous en servir à n'importe quel moment !
 :::
 

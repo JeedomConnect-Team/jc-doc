@@ -8,6 +8,8 @@ Les widgets caméra utilisant l'option **"Flux vidéo optimisé (go2rtc)"** peuv
 
 Cette configuration se trouve sur la page `Gestion` du plugin JeedomConnect, bouton **Services de streaming** (section TURN), et peut aussi être gérée directement depuis l'application mobile : **Préférences &gt; Caméras hors LAN**.
 
+![Services de streaming, section TURN](/img/plugin/streamingTurn.png)
+
 :::info
 Cette configuration est **entièrement facultative**. Sans elle, vos caméras hors LAN continuent de fonctionner normalement, simplement avec un flux vidéo un peu moins réactif (mode MSE, sans relais).
 :::

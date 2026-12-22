@@ -8,19 +8,20 @@ sidebar_position: 1
 
 Jeedom Connect dispose d'une fonction de Geofencing : définissez des lieux géographiques sur une carte et des commandes binaires seront créées dans votre équipement vous indiquant si l'appareil est dans ce lieu ou pas.
 
-Commencez par ouvrir l'application et rendez-vous dans les Préférences puis activez la géolocalisation.  
+Commencez par ouvrir l'application et rendez-vous dans les Préférences, partie `Géolocalisation`, puis cochez `Activer le geofencing`.  
+<img src='../../../img/app/geolocation.png' width='300px' />
 <img src='../../../img/screen-geo1.png' width='200px' />
-<img src='../../../img/screen-geo2.png' width='200px' />
 <img src='../../../img/screen-geo3.png' width='200px' />
 
 Pour le bon fonctionnement du service, il est impératif d'accepter toutes les autorisations, en particulier la `Localisation` doit être sur `Toujours autoriser` (Android 10+)
 
-Vous pouvez ensuite aller sur `Gestion des lieux`.
+Vous pouvez ensuite aller sur `Gestions des lieux`.
 
 - Pour **définir une zone**, faites un appui long sur la carte puis donner un nom et un rayon (en mètres). Le binaire est immédiatement créé côté Jeedom.
 - Pour **supprimer ou éditer une zone**, appuyez sur le marqueur puis sur le nom qui apparait.
 - Pour **déplacer une zone**, faites un appui long sur le marqueur puis glisser.
-Jeedom Connect possède aussi une fonction de Tracking qui vous permet de connaitre à tout moment la position de votre appareil. Les coordonnées GPS (latitude,longitude) sont accessibles dans la commande `Position` de votre équipement.  
+
+Jeedom Connect possède aussi une fonction de Tracking (`Activer le tracking`) qui vous permet de connaitre à tout moment la position de votre appareil. Les coordonnées GPS (latitude,longitude) sont accessibles dans la commande `Position` de votre équipement.  
 
 :::info Vos zones se mettent à jour en retard ?
 C'est le fonctionnement normal du geofencing seul. Si vous avez besoin d'une réaction rapide, activez le tracking : [geofencing ou tracking, lequel choisir ?](#geofencingTracking)

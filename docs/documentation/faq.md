@@ -14,7 +14,7 @@ L'application est disponible sur vos Store :
 
 ## Quelle est la différence entre connexion HTTP, Websocket et Polling ? {#qConnexion}  
 
-Avec Jeedom Connect, il est possible d'établir la connexion entre votre appareil et le plugin de deux façons différentes :
+Avec Jeedom Connect, il est possible d'établir la connexion entre votre appareil et le plugin de trois façons différentes :
 
 - **Http** : Au lancement de l'application, une connexion Http de type Source Event Server est établie avec le plugin. Cette connexion est persistente mais uni-directionnelle : de Jeedom **vers** votre appareil. Les actions de votre appareil vers Jeedom sont des requêtes Http uniques utilisant le protocole JSON RPC.
 Ce mode de connexion ne necéssite aucune configuration particulière.
@@ -30,42 +30,6 @@ Le Websocket offre une connexion **plus stable et plus performante** que la conn
 La migration était une étape nécessaire lors de l'utilisation de la version 0.18.0, elle n'est donc plus à utiliser.  
 Si vous voyez cette erreur, c'est que le fichier de configuration de votre équipement est corrompu (mauvaise manip, mauvais import, .. ). Récupérez une ancienne sauvegarde de Jeedom et dézipper-là pour restaurer le fichier de configuration en question (disponible dans `plugins/JeedomConnect/data/configs/<apiKey de l'équipement>.json` )
 
-<details>
-<summary>Ancienne méthode</summary>
-
-<img src='../../img/JC_changement_format.jpg' width='20%' />  
-
-La mise à jour que vous venez de réaliser nécessite une mise à jour au niveau du fichier de configuration utilisé pour définir vos widgets.  
-Que va faire cette opération ? Elle va lire votre(vos) fichier(s) de configuration et créér automatiquement tous les widgets correspondant.  
-:warning: si vous avez plusieurs équipements (téléphone/tablette/...) de configurés, il y a de forte chance que l'opération créé des widgets en doublon (ou plus).  
-Deux choix s'offrent à vous :  
-
-  1. migrer UN seul de vos équipements (appareils), exporter sa configuration puis l'importer sur tous vos autres équipements :  
-      - le + : pas de widgets créés en doublon, pas de longue suppression manuelle à réaliser
-      - le - : si certains de vos appareils ont des widgets bien à eux, il faudra alors les recréer manuellement  
-  2. migrer l'ensemble de vos équipements :  
-      - le + : tous les widgets seront créés automatiquement
-      - le - : chaque équipement étant migré comme s'il était seul, certains widgets seront créés en doublon. Vous aurez donc besoin de faire un peu de ménage en modifiant les configurations de certains équipements puis en supprimant les widgets inutiles en doublon.
-
-Nous préconisons la solution #1 ! Voici comment nous vous proposons de faire :
-
-- commencer par mettre le niveau de log en `DEBUG` sur l'application (page `configuration` du plugin, pensez à sauvegarder !)
-- désactiver l'ensemble de vos équipements sous le plugin JeedomConnect, et n'en laisser qu'<b>UN SEUL actif</b> (le plus utilisé, ou celui qui contient le plus de widgets)
-<img src='../../img/JC_disableEq.gif' width='50%' />  
-
-- rendez-vous sur la page `configuration` de votre plugin (Menu `Plugins/Gestion des plugins/Jeedom Connect`)  
-<img src='../../img/JeedomConnect_configuration.png' width='600px' />  
-
-L'option `Migration des configurations` va vous aider à réaliser cette mise à jour.  
-
-- sélectionnez le choix `uniquement les équipements actifs`  
-- cliquez sur le bouton `Migrer`  
-Un message de confirmation vous indique que tout s'est bien passé !  
-Vous pouvez retourner sur votre page principale du plugin JeedomConnect et vous devriez voir quelques changements : l'ensemble de vos widgets sont maintenant disponibles directement sur cette page.  
-- vous pouvez maintenant ouvrir la configuration de votre appareil, faire un `export` de la configuration, puis sur chacun de vos autres équipements `importer` cette configuration, puis réactiver vos équipements.
-
-</details>
-
 <br/>
 
 ## J'ai l'erreur suivante "Cette application requiert une version plus récente du plugin" {#qVersion}
@@ -75,10 +39,8 @@ Le plugin installé sur Jeedom est plus ancien que ce que demande l'application 
 La version du plugin est disponible sur la page de `configuration` du plugin :  
 <img src='../../img/JC_pluginVersion.gif' width='30%' />  
 <br/>
-La version de l'application est disponible sur la page de connexion :  
-<img src='../../img/JeedomConnect_VersionApk.jpeg' width='30%' />  
-ainsi qu'en bas de la page `Préférences` (dans la menu de l'application) :  
-<img src='../../img/JC_getAplVersion.gif' width='30%' />  
+La version de l'application est affichée dans le menu principal, `A propos` (avec celle du plugin) :  
+<img src='../../img/app/about.png' width='30%' />  
 
 <br/>
 
@@ -145,6 +107,10 @@ Si vous souhaitez retirer le mode launcher de votre téléphone, il vous suffit 
 <img src='../../img/reset_launcher.png' width='20%' />  
 
 ## Comment configurer le widget Caméra ? {#qCamera}  
+
+Le plus simple est d'activer l'option **Flux vidéo optimisé (go2rtc)** du widget : le flux est fluide sur votre réseau local et s'affiche aussi depuis l'extérieur, sans redirection de port vers la caméra (un [relais TURN](/docs/documentation/integration/cameraTurn), facultatif, le rend alors plus réactif). Toutes les options sont décrites sur la page du [widget Caméra](/docs/documentation/plugin/types/widgets/camera).
+
+Sans cette option, l'application lit directement le flux ou les photos de la caméra, avec les champs suivants :
 
 <img src='../../img/widget_camera.png' width='50%' />  
 

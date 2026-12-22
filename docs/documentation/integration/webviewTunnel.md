@@ -45,6 +45,8 @@ En revanche, si un widget était déjà tunnelé avec succès puis a été désa
 
 Rendez-vous sur la page `Gestion` du plugin JeedomConnect, puis cliquez sur **Services de streaming**, section **Webview - Accès hors LAN**. Vous y trouverez :
 
+![Services de streaming, section Webview](/img/plugin/streamingWebview.png)
+
 - Le statut du démon `cloudflared` et un bouton pour le redémarrer si besoin
 - Votre quota actuel (nombre de widgets tunnelés / quota total)
 - La liste des widgets actuellement tunnelés, avec leur nom et leur nom d'hôte public

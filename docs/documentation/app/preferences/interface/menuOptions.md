@@ -15,7 +15,7 @@ Si coché, les éléments du menu haut seront centrés à l'écran et dans des b
 
 ### Taille du menu haut
 
-Configure la taille de la police des titres du menu haut.
+Configure la taille de la police des titres du menu haut (petit, moyen ou grand).
 
 ## Menus du bas
 
@@ -23,10 +23,20 @@ Configure la taille de la police des titres du menu haut.
 
 Permet de déplacer le menu bas à gauche de l'écran (utile en mode paysage).
 
+### Cacher le titre des menus bas
+
+N'affiche que les icônes des menus du bas.
+
 ### Taille du menu bas
 
-Configure la hauteur du menu bas.
+Configure la hauteur du menu bas (petit, moyen ou grand).
 
 ### Transparence du menu
 
 Configure la transparence du menu bas.
+
+## Pastilles
+
+### Couleur par défaut
+
+Couleur par défaut des pastilles affichées sur les menus.

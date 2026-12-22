@@ -35,3 +35,5 @@ Deux styles d'horloge sont disponibles. Ils s'adaptent automatiquement aux mode 
 <img src="../../../../../img/app/headerBar3.png"  width="400" />
 
 Liste de boutons pour ajouter / trier les raccourcis de la barre du haut.
+
+Les boutons cochés sont affichés dans la barre du haut : notifications, affichage en cartes ou en vignettes, pièces, scénarios, batteries, santé, plugins, logs, messages, timeline, programmations... Faites glisser une ligne par sa poignée, à droite, pour changer l'ordre.

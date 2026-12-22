@@ -19,7 +19,7 @@ En usage normal, il est fortement conseillé de rester sur le niveau **Defaut**.
 
 Jeedom Connect est équipé d'un démon qui permet d'établir la connexion en **Websocket** avec l'application.
 :::note 
-Le démon est automatiquement désactivé si aucun de vos équipement n'utilise le protocole **Websocket**.
+Vous pouvez désactiver le démon si aucun de vos équipements n'utilise le protocole **Websocket**.
 :::
 
 ## Configurer l'accès à votre jeedom
@@ -30,12 +30,24 @@ Il y a plusieurs champs  pré-remplis que vous pouvez modifier. Des placeholder 
 
 - **Adresse http externe** : Indiquez ici votre adresse d'accès à Jeedom depuis l'extérieur de votre domicile.
 - **Adresse http interne** : Adresse de Jeedom sur votre réseau local.
-- **Activer la connexion par Websocket** : Indiquera à l'application si vous préférez utiliser le protocole Websocket pour la communication avec vos appareils. Notez tout de même que l'adresse HTTP est nécessaire au bon fonctionement de certains services (images persos, géolocalisation, actions sur notifications)
-- **Port d'écoute du websocket** : Sauf si vous avez une application qui utilise ce port, vous n'avez pas besoin de le modifier. En cas de modification, n'oubliez pas de redémarrer le démon.
-- **Adresse externe websocket** : Adresse websocket accessible depuis l'extérieur (nécessite une configuration de votre réseau)
-- **Adresse interne websocket** : Adresse websocket sur votre réseau local
 
-Si vous modifiez un de ces champs, il faudra bien sûr sauvegarder, puis re-générer les QR Code des équipements. En cas d'utilisation du HTTP, il faudra aussi redémarrer l'appli.
+Les champs suivants ne servent que si au moins un équipement utilise le **Websocket** :
+
+- **Connexion IPV6** : à cocher pour utiliser le protocole IPv6.
+- **Port Websocket JC** : port utilisé par l'application pour se connecter (`8090` par défaut). Ne le modifiez que s'il est déjà pris par une autre application, puis redémarrez le démon.
+- **Port Socket Démon** : port utilisé pour les échanges entre le démon et Jeedom (`58090` par défaut). Ne le modifiez que s'il est déjà pris par une autre application.
+- **Adresse websocket externe** : adresse websocket accessible depuis l'extérieur (nécessite une [configuration de votre réseau](/docs/tutorials/connection)).
+- **Adresse websocket interne** : adresse websocket sur votre réseau local.
+
+:::info
+Le websocket s'active ensuite **équipement par équipement**, avec la case `Activer la connexion par Websocket` de la [page de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres). Il n'est pas compatible avec les DNS Jeedom.
+:::
+
+Pour les caméras qui utilisent le flux vidéo optimisé :
+
+- **Port go2rtc** : `1984` par défaut. Ne le modifiez que si un autre programme utilise déjà ce port (Frigate, par exemple). go2rtc redémarre à la sauvegarde, et l'application prend en compte le nouveau port à sa prochaine connexion.
+
+Si vous modifiez une adresse, il faudra bien sûr sauvegarder, puis re-générer les QR Code des équipements. En cas d'utilisation du HTTP, il faudra aussi redémarrer l'appli.
 
 :::warning Attention
 Pour le bon fonctionnement de l'application, il est essentiel que les adresses **http** soient correctement renseignées.
@@ -88,14 +100,22 @@ A n'utiliser qu'en cas de demande par un développeur
 Vous pouvez choisir un autre niveau de log pour le démon.
 
 ### Sauvegardes
-Nombre de copies de sauvegarde de vos préférences applicatives que vous souhaitez conserver.
+Nombre de copies de sauvegarde de vos préférences applicatives que vous souhaitez conserver (de 1 à 30, ou toutes).
 
 
 
 ## Localisation
 
 ![Localisation](/img/plugin/plugin-localization.png)
-## la Zone des Dangers
+
+**Latitude** et **Longitude** du point de référence. Il sert à :
+
+- calculer la distance qui sépare chaque équipement de ce point (commande `Distance`) ;
+- centrer les cartes à leur ouverture.
+
+Sans valeur, le plugin prend les coordonnées de votre Jeedom, sinon celles de Paris.
+
+## La Zone des Dangers
 
 ![Danger](/img/plugin/plugin-danger.png)
 
@@ -107,5 +127,4 @@ Les actions disponibles dans cette partie sont à utiliser avec précaution. Vou
   - non-utilisés : existant mais rattaché à aucun équipement
   - non-existants : présent dans le fichier de configuration d'un équipement, mais non créé sur le plugin (mauvaise migration par exemple)
   - tous : liste le nombre de fois où un wigdet est utilisé (format => "widget ID" : "nombre d'utilisation")  
-- **Exporter**/**Importer** : permet d'extraire l'ensemble de la configuration des widgets, et les réimporter sur une autre instance jeedom  
-- **Migrer** : transforme les fichiers de configuration dans le nouveau format attendu du plugin  
+- **Exporter**/**Importer** : permet d'extraire l'ensemble de la configuration des widgets, ou les personnalisations, et de les réimporter sur une autre instance jeedom  
