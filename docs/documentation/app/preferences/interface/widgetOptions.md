@@ -13,10 +13,10 @@ Ces paramètres se trouvent dans **Préférences → Options des widgets**. Ils 
 
 Place au milieu de l'écran les widgets d'une ligne incomplète, au lieu de les aligner à gauche. Par exemple, avec trois vignettes par ligne, deux vignettes seules sur la dernière ligne sont centrées. Option désactivée par défaut.
 
-- **Pages de menu, pages des pièces et page Batteries** : chaque ligne incomplète est centrée.
+- **Pages de menu, pages des pièces, page Batteries et page Scénarios (style Dynamique)** : chaque ligne incomplète est centrée.
 - **Groupes, et widgets Favoris et Résumé en « Affichage bloc »** : les éléments sont répartis à intervalles réguliers sur la largeur.
 
-Les lignes déjà pleines ne changent pas, notamment en liste avec une seule carte par ligne. L'option n'a pas d'effet avec la grille avancée, où vous placez vous-même les widgets, et elle ne centre pas le contenu des widgets (titre, icône, état).
+Les lignes déjà pleines ne changent pas, notamment en liste avec une seule carte par ligne. L'option n'a pas d'effet avec la grille avancée, où vous placez vous-même les widgets, et elle ne centre pas le contenu des widgets (titre, icône, état). En style Dynamique, l'option [Centrer le contenu](/docs/documentation/app/preferences/interface/widgetStyle#personnaliser) d'un widget centre ce qui est affiché sous son titre.
 
 ### Cartes par ligne (portrait) / Cartes par ligne (paysage)
 
@@ -55,7 +55,7 @@ Couleur par défaut des titres, sous-titres et statuts des widgets. Une couleur 
 
 ### Style des widgets
 
-Style des widgets en mode vignette (Style 1 ou Style 2).
+Style des widgets en mode vignette (Style 1 ou Style 2). Cette option n'est affichée qu'avec le style Classique ([Apparence des widgets](/docs/documentation/app/preferences/interface/widgetStyle)).
 
 ### Taille des boutons
 

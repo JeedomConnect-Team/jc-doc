@@ -152,6 +152,10 @@ Certaines options sont visibles uniquement dans l'application.
    - Format d’affichage, disposition
 4. Cliquez sur **Sauvegarder**.
 
+:::tip
+Pour changer l'apparence de tous les widgets en une fois (style, couleurs), voir [Apparence des widgets](/docs/documentation/app/preferences/interface/widgetStyle).
+:::
+
 :::warning[Personnalisation = 1 équipement !]
 Ces personnalisations sont **spécifiques à l’équipement mobile** sur lequel vous faites ces modifications.  
 L'ensemble de vos autres équipements JC ne sera pas touché par cette personnalisation.

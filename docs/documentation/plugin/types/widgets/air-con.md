@@ -30,9 +30,9 @@ Options communes à tous les widgets (voir [Gestion des widgets](./index.md#gest
 | **Info Ventilation** | Commande info |  | Info (numérique ou texte) qui donne la vitesse de ventilation<br/>Type générique : `AC_FAN_MODE` |
 | **Ventilation** | Commande action |  | Action de type slider si info numérique ou texte si info select<br/>Type générique : `AC_SET_FAN_MODE` |
 | **Info Oscillation** | Commande info texte |  | Info texte qui donne l'oscillation verticale |
-| **Oscillation** | Commande action liste |  | Action de type select spour l'oscillation verticale |
+| **Oscillation** | Commande action liste |  | Action de type select pour l'oscillation verticale |
 | **Info Oscillation horizontale** | Commande info texte |  | Info texte qui donne l'oscillation horizontale |
-| **Oscillation horizontale** | Commande action liste |  | Action de type select spour l'oscillation horizontale |
+| **Oscillation horizontale** | Commande action liste |  | Action de type select pour l'oscillation horizontale |
 | **Modes dans la carte** | Case à cocher |  | Afficher les modes dans le widget |
 | **Afficher historique** | Case à cocher |  | Affiche l'historique de la température en arrière-plan du widget |
 | **Widgets supplémentaires** | Liste de widgets |  | Widgets supplémentaires affichés dans la vue détails |

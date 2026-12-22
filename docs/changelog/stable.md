@@ -10,6 +10,13 @@ Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf men
 
 ## Version 1.31.3 (à venir)
 
+**Nouveau : widgets dynamiques**
+
+- Un nouveau style de widgets : toucher un widget ouvre une grande vue avec toutes ses commandes, glisser dessus règle l'intensité d'une lampe ou la position d'un volet, toucher son icône allume ou éteint. Si vous utilisez déjà l'application, le style Classique est conservé : à vous de choisir dans Préférences → Thème et interface → Apparence des widgets, avec un aperçu de vos propres widgets ([plus d'infos](/docs/documentation/app/preferences/interface/widgetStyle))
+- Couleurs par famille de widgets (éclairage, chauffage, ouvrants...) : trois palettes, ou votre propre couleur pour une famille ou un seul widget
+- Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
+- Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
+
 **Affichage**
 
 - Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))

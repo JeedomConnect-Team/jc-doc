@@ -19,5 +19,6 @@ Options communes à tous les widgets (voir [Gestion des widgets](./index.md#gest
 | Option | Type | Obligatoire | Description |
 |---|---|:---:|---|
 | **Affichage bloc** | Case à cocher |  | Affichage du résumé sur plusieurs lignes |
+| **Présentation (style dynamique)** | Liste de choix |  | Affichage des résumés avec l'apparence dynamique des widgets<br/>Choix : Puces (par défaut), Cases |
 
 <!-- AUTO:CONFIG:END -->

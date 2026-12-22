@@ -1,0 +1,124 @@
+---
+title: Apparence des widgets
+sidebar_position: 6
+---
+
+Deux styles de widgets sont disponibles, à choisir dans **Préférences → Thème et interface → Apparence des widgets** :
+
+- **Dynamique** : la couleur et le remplissage du widget montrent l'état de l'appareil, et vous le commandez directement en glissant le doigt dessus.
+- **Classique** : l'affichage habituel de Jeedom Connect.
+
+<img src="../../../../../img/app/widgetStyleDynamic.png"  width="300" /> <img src="../../../../../img/app/widgetStyleClassic.png"  width="300" />
+
+*Les mêmes widgets en style Dynamique (à gauche) et Classique (à droite).*
+
+:::info
+Le style Dynamique est disponible à partir de la version 1.31.3. Il est actif d'office sur une nouvelle installation. Si vous utilisiez déjà l'application, vous gardez le style Classique : une fenêtre vous propose une seule fois d'essayer le nouveau.
+:::
+
+## Choisir le style
+
+<img src="../../../../../img/app/widgetStyle1.png"  width="400" />
+
+Le choix s'applique immédiatement. Il est propre au téléphone (ou à la tablette) : vos autres appareils ne changent pas. Vos widgets, vos menus et vos personnalisations sont conservés, et vous pouvez revenir à l'autre style à tout moment.
+
+En dessous, **Aperçu avec vos widgets** montre quelques-uns de vos widgets dans les deux styles. Ils ne réagissent pas au toucher : aucune commande n'est envoyée.
+
+## Utiliser les widgets dynamiques {#gestes}
+
+<img src="../../../../../img/app/widgetStyleCards.png"  width="300" /> <img src="../../../../../img/app/widgetStyleVignettes.png"  width="300" />
+
+*La même page en cartes et en vignettes.*
+
+| Geste | Effet |
+|---|---|
+| **Toucher le widget** | Ouvre sa [grande vue](#grande-vue) |
+| **Toucher l'icône** | Action principale : allumer ou éteindre, ouvrir ou fermer, lancer un scénario... S'il y a plusieurs choix possibles (modes, actions), la grande vue s'ouvre |
+| **Glisser vers la gauche ou la droite** | Règle l'intensité d'une lampe, un curseur ou le volume |
+| **Glisser vers le haut ou le bas sur un volet** | Règle sa position |
+| **Toucher deux fois** | Ouvre la page de détails |
+| **Appui long** | Ouvre le menu du widget (éditer, personnaliser...) |
+
+- La commande part quand vous levez le doigt. Si vous revenez au point de départ, rien n'est envoyé.
+- Pour faire défiler la page à partir d'un volet, posez le doigt sur le haut du widget.
+- Le nouvel état s'affiche tout de suite. Si Jeedom ne le confirme pas dans les 5 secondes, le widget revient à l'état réel.
+
+:::note
+Les widgets de contenu (caméra, image, historique, carte, page web, résumé, favoris...) reçoivent la même présentation, mais les toucher ouvre toujours leur page de détails.
+:::
+
+Avec l'option **Bloquer vue Détails** d'un widget, toucher deux fois ne fait rien et, en vignette, toucher le widget exécute directement l'action de son icône.
+
+:::tip
+Ce que fait un appui sur un widget peut être changé : appui long → **Personnaliser ce widget** → **Action sur widget**. Par exemple `Page détails` pour l'ouvrir directement, comme en style Classique.
+:::
+
+### Grande vue
+
+La grande vue s'ouvre par-dessus la page, avec des commandes adaptées à l'appareil : intensité et couleur d'une lampe, position d'un volet, consigne et modes d'un thermostat, historique d'un capteur, membres d'un groupe...
+
+<img src="../../../../../img/app/widgetStyleLight.png"  width="240" /> <img src="../../../../../img/app/widgetStyleShutter.png"  width="240" /> <img src="../../../../../img/app/widgetStyleThermostat.png"  width="240" />
+
+En haut à droite, un bouton ouvre la page de détails et la croix ferme la vue.
+
+### Glisser pour confirmer
+
+Quand une commande demande une confirmation, un curseur remplace la fenêtre OK / Annuler. Glissez-le jusqu'au bout pour envoyer la commande. Relâché avant la fin, il revient en place et rien n'est envoyé.
+
+<img src="../../../../../img/app/widgetStyleSlide.png"  width="400" />
+
+Les commandes protégées par un mot de passe ou par la biométrie le demandent comme avant.
+
+### Capteurs
+
+En carte, un capteur numérique **historisé dans Jeedom** (température, humidité, puissance, luminosité...) affiche en plus :
+
+- la courbe des dernières 24 heures ;
+- le minimum et le maximum du jour, sauf si vous avez choisi un sous-titre pour ce widget : il les remplace ;
+- une flèche quand la valeur monte ou descend nettement par rapport à l'heure précédente.
+
+## Couleurs
+
+Un widget prend la couleur de sa famille quand l'appareil est actif (allumé, ouvert, armé...) et reste neutre sinon. La carte **Couleurs**, affichée quand le style Dynamique est choisi, permet de changer ces couleurs.
+
+<img src="../../../../../img/app/widgetStyleColors.png"  width="400" />
+
+- **Une palette pour tout changer** : `Défaut`, `Douce` (couleurs atténuées) ou `Monochrome` (la couleur principale du thème partout, sauf les alertes qui restent rouges).
+- **Une famille à la fois** : touchez une ligne pour choisir sa couleur. Un bouton permet ensuite de revenir à celle de la palette.
+
+:::caution
+Choisir une palette efface les couleurs changées famille par famille.
+:::
+
+Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce widget** → **Général** → **Couleur**. Elle passe avant celle de sa famille, sauf pour une lampe couleur, qui garde la couleur de la lampe, et pour une alarme déclenchée, qui reste affichée en alerte.
+
+## Pièces et scénarios
+
+En style Dynamique, ces pages changent aussi :
+
+- **Pièces** : une carte par pièce avec sa température, son humidité et son résumé. Touchez-la pour ouvrir la pièce : ses widgets y sont rangés par famille, avec des boutons pour éteindre toutes les lumières ou fermer tous les volets.
+- **Scénarios** : les scénarios s'affichent comme des widgets, dans des groupes à ouvrir.
+- **Page de détails** : la grande vue en haut, puis les informations, les réglages et l'historique.
+
+<img src="../../../../../img/app/widgetStyleRooms.png"  width="240" /> <img src="../../../../../img/app/widgetStyleRoom.png"  width="240" /> <img src="../../../../../img/app/widgetStyleScenarios.png"  width="240" />
+
+## Personnaliser les widgets dynamiques {#personnaliser}
+
+Vos réglages existants continuent de s'appliquer : titres, sous-titres, images, images sous conditions, tailles, arrière-plans... Une image que vous avez choisie remplace toujours l'icône ronde du style Dynamique.
+
+Le style Dynamique ajoute des options dans **appui long → Personnaliser ce widget**, selon le type de widget :
+
+| Onglet | Option | Effet |
+|---|---|---|
+| **Général** | Couleur | Couleur propre à ce widget |
+| **Carte** | Eléments à masquer | Courbe 24 h, tendance, modes, actions |
+| **Carte** | Centrer le contenu | Centre ce qui est affiché sous le titre et le sous-titre : boutons des modes et des actions, résumé d'une pièce... |
+| **Grand widget** | Eléments à masquer | Temps écoulé, historique, membres du groupe, préréglages, boutons, consigne, modes, volume... |
+
+Les éléments masqués dans **Grand widget** le sont pour un widget affiché en grand sur une page et pour la page de détails. La grande vue ouverte en touchant un widget montre toujours tout.
+
+Le widget [Résumé de pièce](/docs/documentation/plugin/types/widgets/room) a aussi une option **Présentation (style dynamique)** : des `Puces` compactes ou des `Cases` plus grandes.
+
+:::note
+À l'inverse, quelques options ne concernent que le style Classique et n'apparaissent pas en style Dynamique : `Slider`, `Jauge`, `Slider Intensité`, `Slider Temp. blanc`, et `Style des widgets` (Style 1 ou 2) dans les [options des widgets](/docs/documentation/app/preferences/interface/widgetOptions#style-des-widgets). Leurs réglages sont conservés si vous revenez au style Classique.
+:::
