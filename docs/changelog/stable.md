@@ -4,8 +4,8 @@ title: Changelog
 
 # Changelog
 
-:::note
-Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf mentions contraire)  
+:::tip En cas de souci
+Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux dans leur dernière version.
 :::
 
 ## Version 1.31.3 (à venir)
