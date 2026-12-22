@@ -133,6 +133,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/alarm_red.webp').default} alt="Alarme" width="32" zoom="false" /> | [Alarme](./alarm.md) | Gère une alarme |
 | <img src={require('@site/static/img/widgets/groupAlarm.webp').default} alt="Groupe d'alarmes" width="32" zoom="false" /> | [Groupe d'alarmes](./group-alarm.md) | Gère un groupe d'alarmes |
 | <img src={require('@site/static/img/widgets/lockOn.webp').default} alt="Serrure" width="32" zoom="false" /> | [Serrure](./lock.md) | Gère une serrure connectée |
+| <img src={require('@site/static/img/widgets/alarm_grey.webp').default} alt="Sirène" width="32" zoom="false" /> | [Sirène](./siren.md) | Gère une sirène |
 
 ### Caméras et multimédia
 

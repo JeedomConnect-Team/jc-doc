@@ -1,7 +1,7 @@
 ---
 title: "Thermostat"
 sidebar_label: "Thermostat"
-sidebar_position: 48
+sidebar_position: 49
 description: "Gère un thermostat. Compatible avec le plugin officiel"
 ---
 

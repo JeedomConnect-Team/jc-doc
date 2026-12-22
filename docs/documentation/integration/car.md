@@ -33,6 +33,9 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Générique actions (plusieurs actions) | – | Liste des actions |
 | Composant Bouton | Texte du bouton | Lance ses commandes et scénarios (s'il en a plusieurs, une ligne les lance tous). Ses autres actions (message, changement de page...) ne se font que dans l'application |
 | Portail | Ouvert / Fermé | Ouvre ou ferme si l'état est connu, sinon choix Ouvrir / Partiel / Fermer |
+| Porte de garage | Ouvert / Fermé | Ouvre ou ferme si l'état est connu, sinon choix Ouvrir / Fermer |
+| Serrure | Verrouillée / Déverrouillée | Verrouille ou déverrouille |
+| Sirène | Prête / En marche | Arrête la sirène si elle est en marche ; elle ne peut pas être déclenchée depuis la voiture |
 | Volet | Position (« 45 % ») ou Ouvert / Fermé | Monter / Stop / Descendre, et 0 / 50 / 100 % si le volet a une commande de position |
 | Mode, Liste de choix | Mode / choix actif | Liste des modes / choix, l'actif coché |
 | Alarme | Armée / Désarmée ou mode actif | Armer / désarmer, ou liste des modes + Désarmer |

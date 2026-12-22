@@ -34,7 +34,7 @@ const FAMILIES = [
   ['Ouvrants', ['door', 'group-door', 'window', 'group-window', 'shutter', 'group-shutter', 'frontgate', 'garage']],
   ['Capteurs', ['temperature', 'humidity', 'brightness', 'power', 'pir', 'group-pir']],
   ['Chauffage et climatisation', ['thermostat', 'air-con']],
-  ['Sécurité', ['alarm', 'group-alarm', 'lock']],
+  ['Sécurité', ['alarm', 'group-alarm', 'lock', 'siren']],
   ['Caméras et multimédia', ['camera', 'frigate', 'media-player', 'image', 'webview']],
   ['Génériques', ['generic-info-binary', 'group-generic-info-binary', 'generic-info-numeric', 'generic-info-string',
     'generic-switch', 'generic-slider', 'generic-action-other', 'generic-message', 'choices-list', 'mode', 'event']],

@@ -17,12 +17,13 @@ Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf men
 - Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
-**Nouveaux widgets : Serrure et Porte de garage**
+**Nouveaux widgets : Serrure, Porte de garage et Sirène**
 
 - [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
 - [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
-- Aussi disponibles dans la voiture, les contrôles d'appareils Android et les tuiles des réglages rapides
-- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur ou un portail
+- [Sirène](/docs/documentation/plugin/types/widgets/siren) : déclencher, arrêter, tester, avec la batterie. Toucher son icône l'arrête, mais ne la déclenche jamais
+- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
+- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène) ou un portail (porte de garage)
 
 **Volet : store à lamelles**
 

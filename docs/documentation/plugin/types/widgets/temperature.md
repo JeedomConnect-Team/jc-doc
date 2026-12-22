@@ -1,7 +1,7 @@
 ---
 title: "Température"
 sidebar_label: "Température"
-sidebar_position: 47
+sidebar_position: 48
 description: "Affiche la température en °C"
 ---
 
