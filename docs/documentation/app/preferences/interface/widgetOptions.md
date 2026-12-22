@@ -11,7 +11,12 @@ Ces paramètres se trouvent dans **Préférences → Options des widgets**. Ils 
 
 ### Centrer widgets
 
-Centre horizontalement les widgets dans la page.
+Place au milieu de l'écran les widgets d'une ligne incomplète, au lieu de les aligner à gauche. Par exemple, avec trois vignettes par ligne, deux vignettes seules sur la dernière ligne sont centrées. Option désactivée par défaut.
+
+- **Pages de menu, pages des pièces et page Batteries** : chaque ligne incomplète est centrée.
+- **Groupes, et widgets Favoris et Résumé en « Affichage bloc »** : les éléments sont répartis à intervalles réguliers sur la largeur.
+
+Les lignes déjà pleines ne changent pas, notamment en liste avec une seule carte par ligne. L'option n'a pas d'effet avec la grille avancée, où vous placez vous-même les widgets, et elle ne centre pas le contenu des widgets (titre, icône, état).
 
 ### Cartes par ligne (portrait) / Cartes par ligne (paysage)
 
