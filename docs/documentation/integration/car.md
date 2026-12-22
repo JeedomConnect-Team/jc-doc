@@ -47,6 +47,7 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Résumé, Favoris | Nombre d'éléments | Ouvre la liste de ses widgets |
 | Météo | Température · conditions actuelles | Affichage seul |
 | Énergie | Consommation de la maison · production solaire · échange avec le réseau | Affichage seul |
+| Tarif Tempo | Couleur du jour · heures creuses ou pleines · couleur de demain | Affichage seul |
 | Porte, Fenêtre, PIR, Générique binaire, Température, Humidité, Luminosité, Puissance, Générique numérique / texte, Événement, composants Texte et Jauge | Valeur / état | Affichage seul |
 
 L'icône de la tuile est celle du widget dans l'application, y compris les images conditionnelles et vos images personnalisées.

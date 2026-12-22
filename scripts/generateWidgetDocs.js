@@ -32,7 +32,7 @@ const COMMON_OPTIONS = ['name', 'nameDisplayed', 'subtitle', 'image', 'statusIma
 const FAMILIES = [
   ['Éclairage et prises', ['single-light-switch', 'single-light-dim', 'single-light-color', 'group-light', 'plug', 'group-plug']],
   ['Ouvrants', ['door', 'group-door', 'window', 'group-window', 'shutter', 'group-shutter', 'frontgate', 'garage']],
-  ['Capteurs', ['temperature', 'humidity', 'weather', 'brightness', 'power', 'energy', 'pir', 'group-pir']],
+  ['Capteurs', ['temperature', 'humidity', 'weather', 'brightness', 'power', 'energy', 'tempo', 'pir', 'group-pir']],
   ['Chauffage et climatisation', ['thermostat', 'air-con']],
   ['Sécurité', ['alarm', 'group-alarm', 'lock', 'siren']],
   ['Caméras et multimédia', ['camera', 'frigate', 'media-player', 'image', 'webview']],

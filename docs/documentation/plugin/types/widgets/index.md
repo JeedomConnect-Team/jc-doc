@@ -118,6 +118,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/brightness.webp').default} alt="Luminosité" width="32" zoom="false" /> | [Luminosité](./brightness.md) | Donne la luminosité en Lux |
 | <img src={require('@site/static/img/widgets/power.webp').default} alt="Puissance" width="32" zoom="false" /> | [Puissance](./power.md) | Donne la puissance consomée en W |
 | <img src={require('@site/static/img/widgets/energy.webp').default} alt="Énergie" width="32" zoom="false" /> | [Énergie](./energy.md) | Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison |
+| <img src={require('@site/static/img/widgets/tempo.webp').default} alt="Tarif Tempo" width="32" zoom="false" /> | [Tarif Tempo](./tempo.md) | Couleur du jour et du lendemain du tarif Tempo d'EDF, heures creuses et jours restants |
 | <img src={require('@site/static/img/widgets/pirOff.webp').default} alt="PIR" width="32" zoom="false" /> | [PIR](./pir.md) | Donne l'état d'un capteur de mouvements |
 | <img src={require('@site/static/img/widgets/groupPIR.webp').default} alt="Groupe de PIR" width="32" zoom="false" /> | [Groupe de PIR](./group-pir.md) | Gère un groupe de plusieurs capteurs de mouvements |
 
