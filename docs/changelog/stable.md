@@ -17,10 +17,18 @@ Chaque mise à jour est à faire sur l app ET le plugin en même temps (sauf men
 - Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
+**Nouveaux widgets : Serrure et Porte de garage**
+
+- [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
+- [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
+- Aussi disponibles dans la voiture, les contrôles d'appareils Android et les tuiles des réglages rapides
+- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur ou un portail
+
 **Affichage**
 
 - Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))
 - Fix composant Bouton : avec un arrière-plan « Aucun » ou transparent, un rectangle de la couleur du thème (noir en mode sombre) restait affiché derrière le bouton
+- Fix grille avancée : un menu en mode de grille « Automatique » enregistré depuis le plugin ne suivait pas le réglage général « Grille avancée ». Si ce réglage est déjà activé chez vous, ces pages passent en grille avancée après la mise à jour ; pour en garder une en grille standard, choisissez « Standard » dans le mode de grille de son menu ([plus d'infos](/docs/documentation/app/preferences/menusWidgets/advancedGrid))
 
 **Jeedom Connect dans la voiture**
 

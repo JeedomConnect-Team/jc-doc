@@ -1,7 +1,7 @@
 ---
 title: "Volet"
 sidebar_label: "Volet"
-sidebar_position: 47
+sidebar_position: 49
 description: "Gère un volet roulant"
 ---
 

@@ -31,10 +31,10 @@ const COMMON_OPTIONS = ['name', 'nameDisplayed', 'subtitle', 'image', 'statusIma
 // Regroupement des widgets sur la page d'index. Un widget absent d'ici tombe dans "Autres".
 const FAMILIES = [
   ['Éclairage et prises', ['single-light-switch', 'single-light-dim', 'single-light-color', 'group-light', 'plug', 'group-plug']],
-  ['Ouvrants', ['door', 'group-door', 'window', 'group-window', 'shutter', 'group-shutter', 'frontgate']],
+  ['Ouvrants', ['door', 'group-door', 'window', 'group-window', 'shutter', 'group-shutter', 'frontgate', 'garage']],
   ['Capteurs', ['temperature', 'humidity', 'brightness', 'power', 'pir', 'group-pir']],
   ['Chauffage et climatisation', ['thermostat', 'air-con']],
-  ['Sécurité', ['alarm', 'group-alarm']],
+  ['Sécurité', ['alarm', 'group-alarm', 'lock']],
   ['Caméras et multimédia', ['camera', 'frigate', 'media-player', 'image', 'webview']],
   ['Génériques', ['generic-info-binary', 'group-generic-info-binary', 'generic-info-numeric', 'generic-info-string',
     'generic-switch', 'generic-slider', 'generic-action-other', 'generic-message', 'choices-list', 'mode', 'event']],

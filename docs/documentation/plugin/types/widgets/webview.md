@@ -1,7 +1,7 @@
 ---
 title: "Web View"
 sidebar_label: "Web View"
-sidebar_position: 48
+sidebar_position: 50
 description: "Permet d'afficher un design, le dashboard ou n'importe quelle page Web. Astuce : Pour un affichage direct dans un menu, configurez l'affichage forcé sur Détail (ce widget doit être unique dans le menu)"
 ---
 

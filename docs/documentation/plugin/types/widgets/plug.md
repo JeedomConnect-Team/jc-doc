@@ -1,7 +1,7 @@
 ---
 title: "Prise"
 sidebar_label: "Prise"
-sidebar_position: 40
+sidebar_position: 41
 description: "Widget pour gérer une prise électrique"
 ---
 
