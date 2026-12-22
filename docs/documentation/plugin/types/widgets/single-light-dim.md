@@ -1,7 +1,7 @@
 ---
 title: "Lumière à variation"
 sidebar_label: "Lumière à variation"
-sidebar_position: 32
+sidebar_position: 33
 description: "Gère une lumière à intensité variable"
 ---
 

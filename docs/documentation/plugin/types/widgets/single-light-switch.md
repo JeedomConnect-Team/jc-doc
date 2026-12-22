@@ -1,7 +1,7 @@
 ---
 title: "Lumière On/Off"
 sidebar_label: "Lumière On/Off"
-sidebar_position: 34
+sidebar_position: 35
 description: "Gère une lumière simple à deux états allumé/éteint"
 ---
 

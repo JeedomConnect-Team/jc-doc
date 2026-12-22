@@ -15,7 +15,7 @@ Quelques éléments sont standard et seront demandés pour l'ensemble des widget
 - **Nom** : Nom du widget, affiché sur le widget
 - **Nom d'affichage** : Nom affiché sur les pages de configuration. Si vide, alors le nom est utilisé.
 - **Sous-titre** Information complémentaire affichée dans l'application. Le mode personalisé permet de mettre une phrase quelconque, ou un texte dynamique
-- **Affichage forcé** : De façon standard, chaque widget (sauf exception) possède 4 types d'affichage : carte, vignette, grand widget et détail. Les affichages carte et vignettes peuvent être choisis via l'icône en haut à droite dans l'application. L'affichage détail est une page entière affichée quand on clique sur le widget. Vous pouvez ici forcer un widget à s'afficher d'une de ces 4 façons.  
+- **Affichage forcé** : De façon standard, chaque widget (sauf exception) possède 4 types d'affichage : carte, vignette, grand widget et détail. Les affichages carte et vignettes peuvent être choisis via l'icône en haut à droite dans l'application. L'affichage détail est une page entière affichée quand on clique sur le widget. Vous pouvez ici forcer un widget à s'afficher d'une de ces 4 façons. Un cinquième choix, **Pleine largeur**, affiche une carte sur toute la ligne, quel que soit le nombre de cartes par ligne : utile en paysage ou sur une tablette. Le widget [Énergie](./energy.md) y montre son schéma complet.  
    Attention pour le mode détail, le widget doit être seul sur sa page.
 - **Sécuriser les actions** : Toutes les commandes de type action peuvent être sécurisées à l'aide de ces trois boutons :  
      ![](/img/screen-secureBtn.png)
@@ -117,6 +117,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/weather.webp').default} alt="Météo" width="32" zoom="false" /> | [Météo](./weather.md) | Affiche la météo actuelle et les prévisions des 4 prochains jours |
 | <img src={require('@site/static/img/widgets/brightness.webp').default} alt="Luminosité" width="32" zoom="false" /> | [Luminosité](./brightness.md) | Donne la luminosité en Lux |
 | <img src={require('@site/static/img/widgets/power.webp').default} alt="Puissance" width="32" zoom="false" /> | [Puissance](./power.md) | Donne la puissance consomée en W |
+| <img src={require('@site/static/img/widgets/energy.webp').default} alt="Énergie" width="32" zoom="false" /> | [Énergie](./energy.md) | Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison |
 | <img src={require('@site/static/img/widgets/pirOff.webp').default} alt="PIR" width="32" zoom="false" /> | [PIR](./pir.md) | Donne l'état d'un capteur de mouvements |
 | <img src={require('@site/static/img/widgets/groupPIR.webp').default} alt="Groupe de PIR" width="32" zoom="false" /> | [Groupe de PIR](./group-pir.md) | Gère un groupe de plusieurs capteurs de mouvements |
 

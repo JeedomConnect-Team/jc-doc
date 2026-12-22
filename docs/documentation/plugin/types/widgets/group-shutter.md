@@ -1,7 +1,7 @@
 ---
 title: "Groupe de volets"
 sidebar_label: "Groupe de volets"
-sidebar_position: 25
+sidebar_position: 26
 description: "Gère un groupe de plusieurs widgets volets"
 ---
 

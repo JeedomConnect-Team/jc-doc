@@ -17,14 +17,15 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
-**Nouveaux widgets : Serrure, Porte de garage, Sirène et Météo**
+**Nouveaux widgets : Serrure, Porte de garage, Sirène, Météo et Énergie**
 
 - [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
 - [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
 - [Sirène](/docs/documentation/plugin/types/widgets/siren) : déclencher, arrêter, tester, avec la batterie. Toucher son icône l'arrête, mais ne la déclenche jamais
 - [Météo](/docs/documentation/plugin/types/widgets/weather) : température, conditions, humidité, vent, pluie, soleil et prévisions des 4 prochains jours. Dans le plugin, « Création automatique » remplit le widget depuis votre équipement météo grâce aux types génériques
-- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
-- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage) ou une température (météo)
+- [Énergie](/docs/documentation/plugin/types/widgets/energy) : d'où vient et où va l'électricité entre les panneaux solaires, la batterie, le réseau et la maison, avec le bilan du jour (production, soutirage, injection, autoconsommation, autonomie). Fonctionne aussi avec un compteur seul
+- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles ; pour l'énergie : les puissances du moment). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
+- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage), une température (météo) ou une puissance (énergie)
 
 **Volet : store à lamelles**
 
@@ -32,6 +33,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 **Affichage**
 
+- Option « Affichage forcé » d'un widget : nouveau choix « Pleine largeur », une carte sur toute la ligne quel que soit le nombre de cartes par ligne
 - Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))
 - Fix composant Bouton : avec un arrière-plan « Aucun » ou transparent, un rectangle de la couleur du thème (noir en mode sombre) restait affiché derrière le bouton
 - Fix grille avancée : un menu en mode de grille « Automatique » enregistré depuis le plugin ne suivait pas le réglage général « Grille avancée ». Si ce réglage est déjà activé chez vous, ces pages passent en grille avancée après la mise à jour ; pour en garder une en grille standard, choisissez « Standard » dans le mode de grille de son menu ([plus d'infos](/docs/documentation/app/preferences/menusWidgets/advancedGrid))

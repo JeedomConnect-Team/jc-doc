@@ -1,7 +1,7 @@
 ---
 title: "Générique binaire"
 sidebar_label: "Générique binaire"
-sidebar_position: 9
+sidebar_position: 10
 description: "Widget générique pour afficher les infos d'une commande binaire"
 ---
 

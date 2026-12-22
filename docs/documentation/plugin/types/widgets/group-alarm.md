@@ -1,7 +1,7 @@
 ---
 title: "Groupe d'alarmes"
 sidebar_label: "Groupe d'alarmes"
-sidebar_position: 16
+sidebar_position: 17
 description: "Gère un groupe d'alarmes"
 ---
 

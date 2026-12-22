@@ -1,7 +1,7 @@
 ---
 title: "Groupe d'historiques"
 sidebar_label: "Groupe d'historiques"
-sidebar_position: 17
+sidebar_position: 18
 description: "Permet d'afficher des historiques de commandes"
 ---
 

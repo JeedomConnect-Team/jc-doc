@@ -1,7 +1,7 @@
 ---
 title: "Générique message"
 sidebar_label: "Générique message"
-sidebar_position: 10
+sidebar_position: 11
 description: "Permet l'utilisation d'une commande de type message"
 ---
 

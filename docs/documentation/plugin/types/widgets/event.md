@@ -1,7 +1,7 @@
 ---
 title: "Evénement"
 sidebar_label: "Evénement"
-sidebar_position: 5
+sidebar_position: 6
 description: "Permet de réaliser la mise à jour d'une commande info"
 ---
 

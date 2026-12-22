@@ -1,7 +1,7 @@
 ---
 title: "Groupe de PIR"
 sidebar_label: "Groupe de PIR"
-sidebar_position: 22
+sidebar_position: 23
 description: "Gère un groupe de plusieurs capteurs de mouvements"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Historique"
 sidebar_label: "Historique"
-sidebar_position: 26
+sidebar_position: 27
 description: "Permet d'afficher un historique de commande"
 ---
 

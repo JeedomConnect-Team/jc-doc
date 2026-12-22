@@ -1,7 +1,7 @@
 ---
 title: "PIR"
 sidebar_label: "PIR"
-sidebar_position: 38
+sidebar_position: 39
 description: "Donne l'état d'un capteur de mouvements"
 ---
 

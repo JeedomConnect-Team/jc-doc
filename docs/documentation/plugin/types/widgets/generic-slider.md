@@ -1,7 +1,7 @@
 ---
 title: "Générique slider"
 sidebar_label: "Générique slider"
-sidebar_position: 12
+sidebar_position: 13
 description: "Gère un slider"
 ---
 

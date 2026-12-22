@@ -46,6 +46,7 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Groupes (lumières, prises, volets, portes, fenêtres...) | Nombre allumés / ouverts (« 2/5 ») | Ouvre le groupe : Tout allumer / Tout éteindre (ou Tout monter / Tout descendre), puis chaque élément |
 | Résumé, Favoris | Nombre d'éléments | Ouvre la liste de ses widgets |
 | Météo | Température · conditions actuelles | Affichage seul |
+| Énergie | Consommation de la maison · production solaire · échange avec le réseau | Affichage seul |
 | Porte, Fenêtre, PIR, Générique binaire, Température, Humidité, Luminosité, Puissance, Générique numérique / texte, Événement, composants Texte et Jauge | Valeur / état | Affichage seul |
 
 L'icône de la tuile est celle du widget dans l'application, y compris les images conditionnelles et vos images personnalisées.

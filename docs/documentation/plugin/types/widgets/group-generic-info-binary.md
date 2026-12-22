@@ -1,7 +1,7 @@
 ---
 title: "Groupe de génériques binaires"
 sidebar_label: "Groupe de génériques binaires"
-sidebar_position: 19
+sidebar_position: 20
 description: "Gère un groupe de plusieurs widgets générique info binaire"
 ---
 

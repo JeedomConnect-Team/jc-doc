@@ -1,7 +1,7 @@
 ---
 title: "Lecteur multimedia"
 sidebar_label: "Lecteur multimedia"
-sidebar_position: 30
+sidebar_position: 31
 description: "Gère un équipement multimedia"
 ---
 
