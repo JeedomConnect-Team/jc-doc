@@ -24,11 +24,24 @@ Des couleurs séparées pour le mode sombre et clairs peuvent être définis.
 ## Afficher l'horloge
 
 Permet d'afficher une horloge au centre de la barre du haut.  
-Celle-ci contiendra la météo si elle est configurée dans la [configuration de l'appareil](/docs/documentation/plugin/equipment/deviceConfig).
+Elle affiche aussi la date, et la météo si vous en avez [choisi une](#météo-de-lhorloge).
+
+Les boutons se répartissent de chaque côté de l'horloge, sur deux lignes s'ils sont nombreux.
 
 ## Style de l'horloge
 
-Deux styles d'horloge sont disponibles. Ils s'adaptent automatiquement aux mode sombre et clair.
+Deux styles d'horloge sont disponibles. Ils s'adaptent automatiquement aux modes sombre et clair.
+
+- **Sense** : les heures et les minutes sur deux volets, avec l'image des conditions météo
+- **Classique** : une carte avec l'heure et la date et, à côté, la météo avec les températures minimale et maximale du jour
+
+## Météo de l'horloge
+
+Choisissez ici un de vos widgets [Météo](/docs/documentation/plugin/types/widgets/weather) : ses conditions et sa température s'affichent avec l'horloge. Le widget n'a pas besoin d'être placé dans un menu. La croix retire la météo de l'horloge.
+
+Ce réglage est enregistré dans Jeedom, il faut donc être connecté pour le changer. Il se fait aussi depuis la [configuration de l'appareil](/docs/documentation/plugin/equipment/deviceConfig#météo) du plugin.
+
+Si vous aviez choisi un équipement du plugin Météo avec une version précédente, il reste affiché tant que vous ne choisissez pas un widget.
 
 ## Boutons de la barre du haut
 

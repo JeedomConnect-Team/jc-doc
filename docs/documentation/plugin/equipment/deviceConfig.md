@@ -79,7 +79,7 @@ Deux variables sont disponibles : `#value#` et `#total#` :
 
 ## Météo
 
-Choisissez ici l'équipement météo de votre Jeedom : la météo s'affiche alors à côté de l'[horloge de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#afficher-lhorloge). Seul le plugin officiel **Météo** est compatible.
+Choisissez ici un de vos widgets [Météo](/docs/documentation/plugin/types/widgets/weather) : la météo s'affiche alors avec l'[horloge de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#afficher-lhorloge). Le widget n'a pas besoin d'être placé dans un menu. Ce choix se fait aussi [dans l'application](/docs/documentation/app/preferences/interface/headerBar#météo-de-lhorloge).
 
 ## Batteries
 

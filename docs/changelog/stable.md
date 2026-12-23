@@ -43,6 +43,8 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 **Affichage**
 
+- Horloge de la barre du haut : les deux styles sont redessinés, avec la date, et ne sont plus coupés. Les boutons ne passent plus sous l'horloge
+- La météo de l'horloge vient maintenant d'un de vos widgets Météo, quel que soit votre plugin météo, au choix dans l'application (Préférences → Barre du haut → Météo de l'horloge) ou dans le plugin. L'équipement choisi auparavant reste affiché tant que vous n'en changez pas ([plus d'infos](/docs/documentation/app/preferences/interface/headerBar#météo-de-lhorloge))
 - Option « Affichage forcé » d'un widget : nouveau choix « Pleine largeur », une carte sur toute la ligne quel que soit le nombre de cartes par ligne
 - Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))
 - Fix composant Bouton : avec un arrière-plan « Aucun » ou transparent, un rectangle de la couleur du thème (noir en mode sombre) restait affiché derrière le bouton
