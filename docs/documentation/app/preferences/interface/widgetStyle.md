@@ -13,8 +13,23 @@ Deux styles de widgets sont disponibles, à choisir dans **Préférences → Th�
 *Les mêmes widgets en style Dynamique (à gauche) et Classique (à droite).*
 
 :::info
-Le style Dynamique est disponible à partir de la version 1.31.3. Il est actif d'office sur une nouvelle installation. Si vous utilisiez déjà l'application, vous gardez le style Classique : une fenêtre vous propose une seule fois d'essayer le nouveau.
+Le style Dynamique arrive avec la version 1.31.3 et devient le style par défaut. Vous préférez l'ancien ? Choisissez **Classique**, dans la présentation affichée après la mise à jour ou plus tard dans les Préférences.
 :::
+
+## Après la mise à jour {#presentation}
+
+Au premier lancement, une présentation en trois étapes s'affiche :
+
+1. vos propres widgets, avant et après ;
+2. une lampe d'essai pour découvrir les gestes (elle n'existe pas : rien n'est envoyé à Jeedom) ;
+3. le choix entre **Dynamique** et **Classique**.
+
+<img src="../../../../../img/app/widgetStyleWelcome1.png"  width="240" /> <img src="../../../../../img/app/widgetStyleWelcome2.png"  width="240" /> <img src="../../../../../img/app/widgetStyleWelcome3.png"  width="240" />
+
+- **Garder le style classique**, en bas des deux premières étapes, revient tout de suite à l'ancien affichage.
+- Sur une nouvelle installation, seule la lampe d'essai est proposée.
+
+Pour l'afficher à nouveau : **Préférences → Thème et interface → Apparence des widgets → Revoir la présentation**.
 
 ## Choisir le style
 

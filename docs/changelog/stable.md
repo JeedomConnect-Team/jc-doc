@@ -12,7 +12,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 **Nouveau : widgets dynamiques**
 
-- Un nouveau style de widgets : toucher un widget ouvre une grande vue avec toutes ses commandes, glisser dessus règle l'intensité d'une lampe ou la position d'un volet, toucher son icône allume ou éteint. Si vous utilisez déjà l'application, le style Classique est conservé : à vous de choisir dans Préférences → Thème et interface → Apparence des widgets, avec un aperçu de vos propres widgets ([plus d'infos](/docs/documentation/app/preferences/interface/widgetStyle))
+- Un nouveau style de widgets : toucher un widget ouvre une grande vue avec toutes ses commandes, glisser dessus règle l'intensité d'une lampe ou la position d'un volet, toucher son icône allume ou éteint. C'est le nouveau style par défaut : une présentation s'affiche après la mise à jour, et vous pouvez garder ou retrouver le style Classique à tout moment dans Préférences → Thème et interface → Apparence des widgets ([plus d'infos](/docs/documentation/app/preferences/interface/widgetStyle))
 - Couleurs par famille de widgets (éclairage, chauffage, ouvrants...) : trois palettes, ou votre propre couleur pour une famille ou un seul widget
 - Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
