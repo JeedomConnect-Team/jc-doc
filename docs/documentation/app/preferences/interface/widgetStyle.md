@@ -90,7 +90,7 @@ Un widget prend la couleur de sa famille quand l'appareil est actif (allumé, ou
 Choisir une palette efface les couleurs changées famille par famille.
 :::
 
-Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce widget** → **Général** → **Couleur**. Elle passe avant celle de sa famille, sauf pour une lampe couleur, qui garde la couleur de la lampe, et pour une alarme déclenchée, qui reste affichée en alerte. Le widget [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) garde toujours les couleurs du tarif.
+Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce widget** → **Général** → **Couleur**. Elle passe avant celle de sa famille, sauf pour une lampe couleur, qui garde la couleur de la lampe, et pour une alarme déclenchée, qui reste affichée en alerte. Le widget [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) garde toujours les couleurs du tarif, et le widget [Qualité de l'air](/docs/documentation/plugin/types/widgets/air-quality) celles de ses niveaux.
 
 ## Pièces et scénarios
 
@@ -111,9 +111,9 @@ Le style Dynamique ajoute des options dans **appui long → Personnaliser ce wid
 | Onglet | Option | Effet |
 |---|---|---|
 | **Général** | Couleur | Couleur propre à ce widget |
-| **Carte** | Eléments à masquer | Courbe 24 h, tendance, modes, actions, prévisions météo, répartition de l'énergie |
+| **Carte** | Eléments à masquer | Courbe 24 h, tendance, modes, actions, prévisions météo, répartition de l'énergie, durées proposées... |
 | **Carte** | Centrer le contenu | Centre ce qui est affiché sous le titre et le sous-titre : boutons des modes et des actions, résumé d'une pièce... |
-| **Grand widget** | Eléments à masquer | Temps écoulé, historique, membres du groupe, préréglages, boutons, consigne, modes, volume, prévisions météo, flux d'énergie, bilan du jour, jours Tempo restants... |
+| **Grand widget** | Eléments à masquer | Temps écoulé, historique, membres du groupe, préréglages, boutons, consigne, modes, volume, prévisions météo, flux d'énergie, bilan du jour, jours Tempo restants, mesures, réservoir, touches de la télécommande... |
 
 Les éléments masqués dans **Grand widget** le sont pour un widget affiché en grand sur une page et pour la page de détails. La grande vue ouverte en touchant un widget montre toujours tout.
 

@@ -1,7 +1,7 @@
 ---
 title: "Résumé de pièce"
 sidebar_label: "Résumé de pièce"
-sidebar_position: 46
+sidebar_position: 52
 description: "Affiche le résumé d'une pièce associée à un objet Jeedom"
 ---
 

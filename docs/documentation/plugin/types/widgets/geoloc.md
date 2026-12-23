@@ -1,7 +1,7 @@
 ---
 title: "Géolocalisation"
 sidebar_label: "Géolocalisation"
-sidebar_position: 16
+sidebar_position: 18
 description: "Permet d'afficher un point de localisation"
 ---
 

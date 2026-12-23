@@ -1,7 +1,7 @@
 ---
 title: "Groupe de lumières"
 sidebar_label: "Groupe de lumières"
-sidebar_position: 22
+sidebar_position: 24
 description: "Gère un groupe de plusieurs widgets lumières"
 ---
 

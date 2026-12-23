@@ -32,16 +32,16 @@ const COMMON_OPTIONS = ['name', 'nameDisplayed', 'subtitle', 'image', 'statusIma
 const FAMILIES = [
   ['Éclairage et prises', ['single-light-switch', 'single-light-dim', 'single-light-color', 'group-light', 'plug', 'group-plug']],
   ['Ouvrants', ['door', 'group-door', 'window', 'group-window', 'shutter', 'group-shutter', 'frontgate', 'garage']],
-  ['Capteurs', ['temperature', 'humidity', 'weather', 'brightness', 'power', 'energy', 'tempo', 'pir', 'group-pir']],
-  ['Chauffage et climatisation', ['thermostat', 'air-con']],
-  ['Sécurité', ['alarm', 'group-alarm', 'lock', 'siren']],
-  ['Caméras et multimédia', ['camera', 'frigate', 'media-player', 'image', 'webview']],
+  ['Capteurs', ['temperature', 'humidity', 'weather', 'air-quality', 'brightness', 'power', 'energy', 'tempo', 'counter', 'pir', 'group-pir']],
+  ['Chauffage, air et eau', ['thermostat', 'air-con', 'fan', 'humidifier', 'water-heater', 'valve']],
+  ['Sécurité', ['alarm', 'group-alarm', 'lock', 'siren', 'presence']],
+  ['Caméras et multimédia', ['camera', 'frigate', 'media-player', 'tv-remote', 'image', 'webview']],
   ['Génériques', ['generic-info-binary', 'group-generic-info-binary', 'generic-info-numeric', 'generic-info-string',
     'generic-switch', 'generic-slider', 'generic-action-other', 'generic-message', 'choices-list', 'mode', 'event']],
   ['Historiques', ['history', 'group-history']],
   ['Localisation', ['geoloc', 'group-geoloc']],
   ['Résumés et favoris', ['widgets-summary', 'room', 'favorites']],
-  ['Autres', ['scenario', 'appLauncher']],
+  ['Autres', ['scenario', 'timer', 'appLauncher']],
 ];
 
 const CATEGORY_LABELS = {

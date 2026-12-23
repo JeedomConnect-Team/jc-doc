@@ -1,7 +1,7 @@
 ---
 title: "Luminosité"
 sidebar_label: "Luminosité"
-sidebar_position: 36
+sidebar_position: 39
 description: "Donne la luminosité en Lux"
 ---
 

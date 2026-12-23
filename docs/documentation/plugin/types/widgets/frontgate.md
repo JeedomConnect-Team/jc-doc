@@ -1,7 +1,7 @@
 ---
 title: "Portail coulissant"
 sidebar_label: "Portail coulissant"
-sidebar_position: 40
+sidebar_position: 44
 description: "Gère un portail coulissant"
 ---
 

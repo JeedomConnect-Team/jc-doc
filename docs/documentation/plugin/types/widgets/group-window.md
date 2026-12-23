@@ -1,7 +1,7 @@
 ---
 title: "Groupe de fenêtres"
 sidebar_label: "Groupe de fenêtres"
-sidebar_position: 19
+sidebar_position: 21
 description: "Gère un groupe de plusieurs widgets fenêtres"
 ---
 

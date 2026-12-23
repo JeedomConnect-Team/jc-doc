@@ -1,7 +1,7 @@
 ---
 title: "Groupe de portes"
 sidebar_label: "Groupe de portes"
-sidebar_position: 24
+sidebar_position: 26
 description: "Gère un groupe de plusieurs widgets portes"
 ---
 

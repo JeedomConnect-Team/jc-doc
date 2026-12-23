@@ -1,7 +1,7 @@
 ---
 title: "Groupe de prises"
 sidebar_label: "Groupe de prises"
-sidebar_position: 25
+sidebar_position: 27
 description: "Gère un groupe de plusieurs widgets prises"
 ---
 

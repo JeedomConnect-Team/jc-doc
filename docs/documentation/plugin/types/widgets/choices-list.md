@@ -1,7 +1,7 @@
 ---
 title: "Liste de choix"
 sidebar_label: "Liste de choix"
-sidebar_position: 32
+sidebar_position: 35
 description: "Gère une liste"
 ---
 

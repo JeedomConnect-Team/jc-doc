@@ -1,7 +1,7 @@
 ---
 title: "Météo"
 sidebar_label: "Météo"
-sidebar_position: 37
+sidebar_position: 40
 description: "Affiche la météo actuelle et les prévisions des 4 prochains jours"
 ---
 

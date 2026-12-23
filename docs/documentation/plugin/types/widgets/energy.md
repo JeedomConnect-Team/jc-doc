@@ -1,7 +1,7 @@
 ---
 title: "Énergie"
 sidebar_label: "Énergie"
-sidebar_position: 5
+sidebar_position: 7
 description: "Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison"
 ---
 

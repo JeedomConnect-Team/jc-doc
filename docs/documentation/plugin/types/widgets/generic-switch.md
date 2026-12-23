@@ -1,7 +1,7 @@
 ---
 title: "Générique switch"
 sidebar_label: "Générique switch"
-sidebar_position: 14
+sidebar_position: 16
 description: "Widget générique pour un switch (commande ON/OFF)"
 ---
 

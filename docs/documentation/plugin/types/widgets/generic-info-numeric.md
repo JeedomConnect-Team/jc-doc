@@ -1,7 +1,7 @@
 ---
 title: "Générique numérique"
 sidebar_label: "Générique numérique"
-sidebar_position: 12
+sidebar_position: 14
 description: "Widget générique pour afficher les infos d'une commande info numérique"
 ---
 

@@ -115,19 +115,25 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/temperature.webp').default} alt="Température" width="32" zoom="false" /> | [Température](./temperature.md) | Affiche la température en °C |
 | <img src={require('@site/static/img/widgets/humidity.webp').default} alt="Humidité" width="32" zoom="false" /> | [Humidité](./humidity.md) | Donne l'humidité en % |
 | <img src={require('@site/static/img/widgets/weather.webp').default} alt="Météo" width="32" zoom="false" /> | [Météo](./weather.md) | Affiche la météo actuelle et les prévisions des 4 prochains jours |
+| <img src={require('@site/static/img/widgets/airQuality.webp').default} alt="Qualité de l'air" width="32" zoom="false" /> | [Qualité de l'air](./air-quality.md) | Qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, indice |
 | <img src={require('@site/static/img/widgets/brightness.webp').default} alt="Luminosité" width="32" zoom="false" /> | [Luminosité](./brightness.md) | Donne la luminosité en Lux |
 | <img src={require('@site/static/img/widgets/power.webp').default} alt="Puissance" width="32" zoom="false" /> | [Puissance](./power.md) | Donne la puissance consomée en W |
 | <img src={require('@site/static/img/widgets/energy.webp').default} alt="Énergie" width="32" zoom="false" /> | [Énergie](./energy.md) | Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison |
 | <img src={require('@site/static/img/widgets/tempo.webp').default} alt="Tarif Tempo" width="32" zoom="false" /> | [Tarif Tempo](./tempo.md) | Couleur du jour et du lendemain du tarif Tempo d'EDF, heures creuses et jours restants |
+| <img src={require('@site/static/img/widgets/counter.webp').default} alt="Compteur" width="32" zoom="false" /> | [Compteur](./counter.md) | Affiche un compteur, avec un objectif et des boutons pour ajouter, enlever ou remettre à zéro |
 | <img src={require('@site/static/img/widgets/pirOff.webp').default} alt="PIR" width="32" zoom="false" /> | [PIR](./pir.md) | Donne l'état d'un capteur de mouvements |
 | <img src={require('@site/static/img/widgets/groupPIR.webp').default} alt="Groupe de PIR" width="32" zoom="false" /> | [Groupe de PIR](./group-pir.md) | Gère un groupe de plusieurs capteurs de mouvements |
 
-### Chauffage et climatisation
+### Chauffage, air et eau
 
 | | Widget | Description |
 |:---:|---|---|
 | <img src={require('@site/static/img/widgets/thermostatOff.webp').default} alt="Thermostat" width="32" zoom="false" /> | [Thermostat](./thermostat.md) | Gère un thermostat. Compatible avec le plugin officiel |
 | <img src={require('@site/static/img/widgets/cold.webp').default} alt="Climatiseur" width="32" zoom="false" /> | [Climatiseur](./air-con.md) | Gère un climatiseur |
+| <img src={require('@site/static/img/widgets/fan.webp').default} alt="Ventilation" width="32" zoom="false" /> | [Ventilation](./fan.md) | Gère un ventilateur ou une VMC : marche, vitesses, oscillation et modes |
+| <img src={require('@site/static/img/widgets/humidifier.webp').default} alt="Humidificateur" width="32" zoom="false" /> | [Humidificateur](./humidifier.md) | Gère un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes |
+| <img src={require('@site/static/img/widgets/waterHeater.webp').default} alt="Chauffe-eau" width="32" zoom="false" /> | [Chauffe-eau](./water-heater.md) | Gère un chauffe-eau ou un ballon d'eau chaude : température, chauffe, modes et consommation |
+| <img src={require('@site/static/img/widgets/valve.webp').default} alt="Vanne / arrosage" width="32" zoom="false" /> | [Vanne / arrosage](./valve.md) | Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol |
 
 ### Sécurité
 
@@ -137,6 +143,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/groupAlarm.webp').default} alt="Groupe d'alarmes" width="32" zoom="false" /> | [Groupe d'alarmes](./group-alarm.md) | Gère un groupe d'alarmes |
 | <img src={require('@site/static/img/widgets/lockOn.webp').default} alt="Serrure" width="32" zoom="false" /> | [Serrure](./lock.md) | Gère une serrure connectée |
 | <img src={require('@site/static/img/widgets/alarm_grey.webp').default} alt="Sirène" width="32" zoom="false" /> | [Sirène](./siren.md) | Gère une sirène |
+| <img src={require('@site/static/img/widgets/presence.webp').default} alt="Présence" width="32" zoom="false" /> | [Présence](./presence.md) | Montre qui est à la maison |
 
 ### Caméras et multimédia
 
@@ -145,6 +152,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | <img src={require('@site/static/img/widgets/camera.webp').default} alt="Caméra" width="32" zoom="false" /> | [Caméra](./camera.md) | Permet d'afficher une caméra |
 | <img src={require('@site/static/img/widgets/frigate.webp').default} alt="Caméra Frigate" width="32" zoom="false" /> | [Caméra Frigate](./frigate.md) | Permet d'afficher le live et l'historique d'une caméra Frigate |
 | <img src={require('@site/static/img/widgets/media.webp').default} alt="Lecteur multimedia" width="32" zoom="false" /> | [Lecteur multimedia](./media-player.md) | Gère un équipement multimedia |
+| <img src={require('@site/static/img/widgets/tvRemote.webp').default} alt="Télécommande" width="32" zoom="false" /> | [Télécommande](./tv-remote.md) | Télécommande d'un téléviseur ou d'un boîtier : navigation, volume, chaînes, lecture et sources |
 | <img src={require('@site/static/img/widgets/image.webp').default} alt="Image" width="32" zoom="false" /> | [Image](./image.md) | Permet d'afficher une image |
 | <img src={require('@site/static/img/widgets/web.webp').default} alt="Web View" width="32" zoom="false" /> | [Web View](./webview.md) | Permet d'afficher un design, le dashboard ou n'importe quelle page Web. Astuce : Pour un affichage direct dans un menu, configurez l'affichage forcé sur Détail (ce widget doit être unique dans le menu) |
 
@@ -191,6 +199,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 | | Widget | Description |
 |:---:|---|---|
 | <img src={require('@site/static/img/widgets/scenario.webp').default} alt="Scénario" width="32" zoom="false" /> | [Scénario](./scenario.md) | Gestion d'un scénario |
+| <img src={require('@site/static/img/widgets/timer.webp').default} alt="Minuteur" width="32" zoom="false" /> | [Minuteur](./timer.md) | Affiche et commande un minuteur ou un compte à rebours |
 | <img src={require('@site/static/img/widgets/droid.webp').default} alt="Lanceur d'application" width="32" zoom="false" /> | [Lanceur d'application](./appLauncher.md) | Permet de lancer une application. !! Uniquement compatible Android !! |
 
 <!-- AUTO:LIST:END -->

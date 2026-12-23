@@ -1,7 +1,7 @@
 ---
 title: "Lumière de couleurs"
 sidebar_label: "Lumière de couleurs"
-sidebar_position: 34
+sidebar_position: 37
 description: "Gère une lumière à couleurs"
 ---
 

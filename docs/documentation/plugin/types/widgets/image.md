@@ -1,7 +1,7 @@
 ---
 title: "Image"
 sidebar_label: "Image"
-sidebar_position: 29
+sidebar_position: 32
 description: "Permet d'afficher une image"
 ---
 

@@ -17,7 +17,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
-**Nouveaux widgets : Serrure, Porte de garage, Sirène, Météo, Énergie et Tarif Tempo**
+**15 nouveaux widgets**
 
 - [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
 - [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
@@ -25,8 +25,17 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - [Météo](/docs/documentation/plugin/types/widgets/weather) : température, conditions, humidité, vent, pluie, soleil et prévisions des 4 prochains jours. Dans le plugin, « Création automatique » remplit le widget depuis votre équipement météo grâce aux types génériques
 - [Énergie](/docs/documentation/plugin/types/widgets/energy) : d'où vient et où va l'électricité entre les panneaux solaires, la batterie, le réseau et la maison, avec le bilan du jour (production, soutirage, injection, autoconsommation, autonomie). Fonctionne aussi avec un compteur seul
 - [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) : la couleur du jour et celle de demain (bleu, blanc, rouge), les heures creuses ou pleines en cours et les jours restants de la saison, à partir des plugins Rte Ecowatt Tempo ou EDF Tempo, ou de votre Linky
-- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles ; pour l'énergie : les puissances du moment ; pour Tempo : les couleurs et la période en cours). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
-- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage), une température (météo), une puissance (énergie) ou un texte (Tempo)
+- [Qualité de l'air](/docs/documentation/plugin/types/widgets/air-quality) : CO2, particules, COV, CO et indice ATMO ou AQI, chacun sur son échelle de couleurs, avec le niveau de la plus mauvaise mesure
+- [Ventilation](/docs/documentation/plugin/types/widgets/fan) : ventilateur ou VMC, avec les vitesses, l'oscillation et les modes
+- [Chauffe-eau](/docs/documentation/plugin/types/widgets/water-heater) : température, consigne, eau chaude disponible, modes et consommation
+- [Humidificateur](/docs/documentation/plugin/types/widgets/humidifier) ou déshumidificateur : humidité, consigne, réservoir à remplir ou à vider, modes
+- [Vanne / arrosage](/docs/documentation/plugin/types/widgets/valve) : ouvrir, fermer, ouvrir pendant une durée, avec le débit, le volume et l'humidité du sol
+- [Présence](/docs/documentation/plugin/types/widgets/presence) : qui est à la maison, avec la photo ou les initiales de chacun et le lieu des absents
+- [Minuteur](/docs/documentation/plugin/types/widgets/timer) : temps restant qui défile, démarrer, mettre en pause, reprendre, annuler
+- [Compteur](/docs/documentation/plugin/types/widgets/counter) : ajouter, enlever, remettre à zéro, avec un objectif
+- [Télécommande](/docs/documentation/plugin/types/widgets/tv-remote) : navigation, volume, chaînes, lecture, clavier numérique et raccourcis
+- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles ; pour l'énergie : les puissances du moment ; pour Tempo : les couleurs et la période en cours ; pour la ventilation, le chauffe-eau, l'humidificateur, la vanne et la télécommande : marche / arrêt seulement ; pour la qualité de l'air, la présence, le minuteur et le compteur : affichage seul). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
+- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage), une température (météo), une puissance (énergie), un texte (Tempo) ou, pour les autres, un interrupteur ou une simple valeur
 
 **Volet : store à lamelles**
 

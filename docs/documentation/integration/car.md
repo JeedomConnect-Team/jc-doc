@@ -36,6 +36,11 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Porte de garage | Ouvert / Fermé | Ouvre ou ferme si l'état est connu, sinon choix Ouvrir / Fermer |
 | Serrure | Verrouillée / Déverrouillée | Verrouille ou déverrouille |
 | Sirène | Prête / En marche | Arrête la sirène si elle est en marche ; elle ne peut pas être déclenchée depuis la voiture |
+| Ventilation | Mode · vitesse, ou Arrêté | Allume ou éteint, si l'état et les deux commandes existent |
+| Chauffe-eau | Température · Chauffe / En veille / Arrêté | Allume ou éteint, dans les mêmes conditions |
+| Humidificateur | Humidité · état, ou réservoir vide / plein | Allume ou éteint, dans les mêmes conditions |
+| Vanne / arrosage | Ouverte / Fermée | Ouvre ou ferme, dans les mêmes conditions |
+| Télécommande | Source · chaîne, ou Eteint | Allume ou éteint, dans les mêmes conditions |
 | Volet | Position (« 45 % ») ou Ouvert / Fermé | Monter / Stop / Descendre, et 0 / 50 / 100 % si le volet a une commande de position |
 | Mode, Liste de choix | Mode / choix actif | Liste des modes / choix, l'actif coché |
 | Alarme | Armée / Désarmée ou mode actif | Armer / désarmer, ou liste des modes + Désarmer |
@@ -48,6 +53,10 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Météo | Température · conditions actuelles | Affichage seul |
 | Énergie | Consommation de la maison · production solaire · échange avec le réseau | Affichage seul |
 | Tarif Tempo | Couleur du jour · heures creuses ou pleines · couleur de demain | Affichage seul |
+| Qualité de l'air | Niveau · mesure la plus mauvaise (« Dégradé · CO₂ 1080 ppm ») | Affichage seul |
+| Présence | Nom des personnes à la maison, « Tout le monde est là » ou « Maison vide » | Affichage seul |
+| Minuteur | En cours / En pause · minutes restantes | Affichage seul |
+| Compteur | Valeur et objectif | Affichage seul |
 | Porte, Fenêtre, PIR, Générique binaire, Température, Humidité, Luminosité, Puissance, Générique numérique / texte, Événement, composants Texte et Jauge | Valeur / état | Affichage seul |
 
 L'icône de la tuile est celle du widget dans l'application, y compris les images conditionnelles et vos images personnalisées.

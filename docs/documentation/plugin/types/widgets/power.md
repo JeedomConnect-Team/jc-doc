@@ -1,7 +1,7 @@
 ---
 title: "Puissance"
 sidebar_label: "Puissance"
-sidebar_position: 44
+sidebar_position: 49
 description: "Donne la puissance consomée en W"
 ---
 
