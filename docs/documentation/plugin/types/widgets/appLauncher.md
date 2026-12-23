@@ -6,7 +6,7 @@ description: "Permet de lancer une application. !! Uniquement compatible Android
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/droid.webp').default} alt="Lanceur d'application" width="80" zoom="false" />
+<WidgetIcon type="appLauncher" name="Lanceur d'application" size={80} />
 
 > Permet de lancer une application. !! Uniquement compatible Android !!
 <!-- AUTO:HEADER:END -->

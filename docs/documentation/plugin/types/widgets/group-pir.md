@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs capteurs de mouvements"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupPIR.webp').default} alt="Groupe de PIR" width="80" zoom="false" />
+<WidgetIcon type="group-pir" name="Groupe de PIR" size={80} />
 
 > Gère un groupe de plusieurs capteurs de mouvements
 <!-- AUTO:HEADER:END -->

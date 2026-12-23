@@ -6,7 +6,7 @@ description: "Gère un chauffe-eau ou un ballon d'eau chaude : température, cha
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/waterHeater.webp').default} alt="Chauffe-eau" width="80" zoom="false" />
+<WidgetIcon type="water-heater" name="Chauffe-eau" size={80} />
 
 > Gère un chauffe-eau ou un ballon d'eau chaude : température, chauffe, modes et consommation
 <!-- AUTO:HEADER:END -->

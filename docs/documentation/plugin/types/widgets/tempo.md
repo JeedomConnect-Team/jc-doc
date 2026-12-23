@@ -6,7 +6,7 @@ description: "Couleur du jour et du lendemain du tarif Tempo d'EDF, heures creus
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/tempo.webp').default} alt="Tarif Tempo" width="80" zoom="false" />
+<WidgetIcon type="tempo" name="Tarif Tempo" size={80} />
 
 > Couleur du jour et du lendemain du tarif Tempo d'EDF, heures creuses et jours restants
 <!-- AUTO:HEADER:END -->

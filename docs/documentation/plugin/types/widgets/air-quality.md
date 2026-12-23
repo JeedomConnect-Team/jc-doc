@@ -6,7 +6,7 @@ description: "Qualité de l'air d'une pièce ou de l'extérieur : CO2, particule
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/airQuality.webp').default} alt="Qualité de l'air" width="80" zoom="false" />
+<WidgetIcon type="air-quality" name="Qualité de l'air" size={80} />
 
 > Qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, indice
 <!-- AUTO:HEADER:END -->

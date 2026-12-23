@@ -6,7 +6,7 @@ description: "Affiche un résumé de plusieurs widgets"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/summary.webp').default} alt="Résumé" width="80" zoom="false" />
+<WidgetIcon type="widgets-summary" name="Résumé" size={80} />
 
 > Affiche un résumé de plusieurs widgets
 <!-- AUTO:HEADER:END -->

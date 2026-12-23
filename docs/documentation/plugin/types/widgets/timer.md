@@ -6,7 +6,7 @@ description: "Affiche et commande un minuteur ou un compte à rebours"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/timer.webp').default} alt="Minuteur" width="80" zoom="false" />
+<WidgetIcon type="timer" name="Minuteur" size={80} />
 
 > Affiche et commande un minuteur ou un compte à rebours
 <!-- AUTO:HEADER:END -->

@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs widgets générique info binaire"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupBinary.webp').default} alt="Groupe de génériques binaires" width="80" zoom="false" />
+<WidgetIcon type="group-generic-info-binary" name="Groupe de génériques binaires" size={80} />
 
 > Gère un groupe de plusieurs widgets générique info binaire
 <!-- AUTO:HEADER:END -->

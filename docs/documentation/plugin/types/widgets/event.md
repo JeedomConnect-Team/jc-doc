@@ -6,7 +6,7 @@ description: "Permet de réaliser la mise à jour d'une commande info"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/events.webp').default} alt="Evénement" width="80" zoom="false" />
+<WidgetIcon type="event" name="Evénement" size={80} />
 
 > Permet de réaliser la mise à jour d'une commande info
 <!-- AUTO:HEADER:END -->

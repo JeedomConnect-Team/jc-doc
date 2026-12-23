@@ -6,7 +6,7 @@ description: "Permet d'afficher un design, le dashboard ou n'importe quelle page
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/web.webp').default} alt="Web View" width="80" zoom="false" />
+<WidgetIcon type="webview" name="Web View" size={80} />
 
 > Permet d'afficher un design, le dashboard ou n'importe quelle page Web. Astuce : Pour un affichage direct dans un menu, configurez l'affichage forcé sur Détail (ce widget doit être unique dans le menu)
 <!-- AUTO:HEADER:END -->

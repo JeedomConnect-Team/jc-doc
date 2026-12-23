@@ -6,7 +6,7 @@ description: "Gère une sirène"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/alarm_grey.webp').default} alt="Sirène" width="80" zoom="false" />
+<WidgetIcon type="siren" name="Sirène" size={80} />
 
 > Gère une sirène
 <!-- AUTO:HEADER:END -->

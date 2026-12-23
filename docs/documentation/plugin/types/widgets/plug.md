@@ -6,7 +6,7 @@ description: "Widget pour gérer une prise électrique"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/plug6.webp').default} alt="Prise" width="80" zoom="false" />
+<WidgetIcon type="plug" name="Prise" size={80} />
 
 > Widget pour gérer une prise électrique
 <!-- AUTO:HEADER:END -->

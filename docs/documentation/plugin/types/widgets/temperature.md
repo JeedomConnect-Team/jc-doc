@@ -6,7 +6,7 @@ description: "Affiche la température en °C"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/temperature.webp').default} alt="Température" width="80" zoom="false" />
+<WidgetIcon type="temperature" name="Température" size={80} />
 
 > Affiche la température en °C
 <!-- AUTO:HEADER:END -->

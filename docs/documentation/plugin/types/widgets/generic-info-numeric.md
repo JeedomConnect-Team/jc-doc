@@ -6,7 +6,7 @@ description: "Widget générique pour afficher les infos d'une commande info num
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/generic-numeric.webp').default} alt="Générique numérique" width="80" zoom="false" />
+<WidgetIcon type="generic-info-numeric" name="Générique numérique" size={80} />
 
 > Widget générique pour afficher les infos d'une commande info numérique
 <!-- AUTO:HEADER:END -->

@@ -6,7 +6,7 @@ description: "Gère un humidificateur ou un déshumidificateur : humidité, cons
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/humidifier.webp').default} alt="Humidificateur" width="80" zoom="false" />
+<WidgetIcon type="humidifier" name="Humidificateur" size={80} />
 
 > Gère un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes
 <!-- AUTO:HEADER:END -->

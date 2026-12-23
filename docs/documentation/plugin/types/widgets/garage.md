@@ -6,7 +6,7 @@ description: "Gère une porte de garage (une commande par sens, ou une seule com
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/garageOpen.webp').default} alt="Porte de garage" width="80" zoom="false" />
+<WidgetIcon type="garage" name="Porte de garage" size={80} />
 
 > Gère une porte de garage (une commande par sens, ou une seule commande à impulsion)
 <!-- AUTO:HEADER:END -->

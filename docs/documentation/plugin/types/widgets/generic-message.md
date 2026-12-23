@@ -6,7 +6,7 @@ description: "Permet l'utilisation d'une commande de type message"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/generic-message.webp').default} alt="Générique message" width="80" zoom="false" />
+<WidgetIcon type="generic-message" name="Générique message" size={80} />
 
 > Permet l'utilisation d'une commande de type message
 <!-- AUTO:HEADER:END -->

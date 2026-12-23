@@ -6,7 +6,7 @@ description: "Gère un volet roulant ou un store à lamelles"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/shutter50.webp').default} alt="Volet" width="80" zoom="false" />
+<WidgetIcon type="shutter" name="Volet" size={80} />
 
 > Gère un volet roulant ou un store à lamelles
 <!-- AUTO:HEADER:END -->

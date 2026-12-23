@@ -6,7 +6,7 @@ description: "Permet d'afficher une image"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/image.webp').default} alt="Image" width="80" zoom="false" />
+<WidgetIcon type="image" name="Image" size={80} />
 
 > Permet d'afficher une image
 <!-- AUTO:HEADER:END -->

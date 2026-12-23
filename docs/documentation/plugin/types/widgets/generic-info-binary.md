@@ -6,7 +6,7 @@ description: "Widget générique pour afficher les infos d'une commande binaire"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/generic-binary.webp').default} alt="Générique binaire" width="80" zoom="false" />
+<WidgetIcon type="generic-info-binary" name="Générique binaire" size={80} />
 
 > Widget générique pour afficher les infos d'une commande binaire
 <!-- AUTO:HEADER:END -->

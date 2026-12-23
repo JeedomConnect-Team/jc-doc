@@ -6,7 +6,7 @@ description: "Gère une lumière à couleurs"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/icon_wheel.webp').default} alt="Lumière de couleurs" width="80" zoom="false" />
+<WidgetIcon type="single-light-color" name="Lumière de couleurs" size={80} />
 
 > Gère une lumière à couleurs
 <!-- AUTO:HEADER:END -->

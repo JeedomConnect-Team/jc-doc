@@ -6,7 +6,7 @@ description: "Gère un ventilateur ou une VMC : marche, vitesses, oscillation et
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/fan.webp').default} alt="Ventilation" width="80" zoom="false" />
+<WidgetIcon type="fan" name="Ventilation" size={80} />
 
 > Gère un ventilateur ou une VMC : marche, vitesses, oscillation et modes
 <!-- AUTO:HEADER:END -->

@@ -6,7 +6,7 @@ description: "Gère une serrure connectée"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/lockOn.webp').default} alt="Serrure" width="80" zoom="false" />
+<WidgetIcon type="lock" name="Serrure" size={80} />
 
 > Gère une serrure connectée
 <!-- AUTO:HEADER:END -->

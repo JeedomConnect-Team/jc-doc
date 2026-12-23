@@ -6,7 +6,7 @@ description: "Widget générique pour afficher les infos d'une commande info tex
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/generic-text.webp').default} alt="Générique texte" width="80" zoom="false" />
+<WidgetIcon type="generic-info-string" name="Générique texte" size={80} />
 
 > Widget générique pour afficher les infos d'une commande info texte (sous-type string)
 <!-- AUTO:HEADER:END -->

@@ -6,7 +6,7 @@ description: "Gère une liste"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/choices-list.webp').default} alt="Liste de choix" width="80" zoom="false" />
+<WidgetIcon type="choices-list" name="Liste de choix" size={80} />
 
 > Gère une liste
 <!-- AUTO:HEADER:END -->

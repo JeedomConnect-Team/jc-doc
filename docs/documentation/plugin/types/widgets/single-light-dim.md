@@ -6,7 +6,7 @@ description: "Gère une lumière à intensité variable"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/light80.webp').default} alt="Lumière à variation" width="80" zoom="false" />
+<WidgetIcon type="single-light-dim" name="Lumière à variation" size={80} />
 
 > Gère une lumière à intensité variable
 <!-- AUTO:HEADER:END -->

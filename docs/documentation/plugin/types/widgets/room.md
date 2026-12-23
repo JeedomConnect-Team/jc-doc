@@ -6,7 +6,7 @@ description: "Affiche le résumé d'une pièce associée à un objet Jeedom"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/room_summary.webp').default} alt="Résumé de pièce" width="80" zoom="false" />
+<WidgetIcon type="room" name="Résumé de pièce" size={80} />
 
 > Affiche le résumé d'une pièce associée à un objet Jeedom
 <!-- AUTO:HEADER:END -->

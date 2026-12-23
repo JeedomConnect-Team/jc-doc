@@ -5,11 +5,14 @@
  * liste des widgets de la page d'index.
  *
  * Usage :
- *   node scripts/generateWidgetDocs.js [chemin/widgetsConfig.json] [dossier/images]
+ *   node scripts/generateWidgetDocs.js [chemin/widgetsConfig.json]
  *
- * Par défaut, lit ../JeedomConnect-App/src/widgets/widgetsConfig.json et
- * ../JeedomConnect-App/src/images (même contenu que core/config/widgetsConfig.json
- * et data/img du plugin).
+ * Par défaut, lit ../JeedomConnect-App/src/widgets/widgetsConfig.json (même contenu
+ * que core/config/widgetsConfig.json du plugin).
+ *
+ * Icônes : static/img/widgets/<type>.svg, dessinées par le dépôt de l'application
+ * (mêmes icônes que le style Dynamique) et affichées par src/components/WidgetIcon :
+ *   python scripts/generateTypeIcons.py . ../jc-doc/static/img/widgets widgets
  *
  * Seules les zones entre les marqueurs AUTO sont réécrites : tout ce qui est
  * rédigé à la main en dehors (présentation, captures, astuces…) est conservé.
@@ -21,7 +24,6 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const configPath = path.resolve(process.argv[2] || path.join(ROOT, '../JeedomConnect-App/src/widgets/widgetsConfig.json'));
-const imgDir = path.resolve(process.argv[3] || path.join(ROOT, '../JeedomConnect-App/src/images'));
 const outDir = path.join(ROOT, 'docs/documentation/plugin/types/widgets');
 const staticImgDir = path.join(ROOT, 'static/img/widgets');
 
@@ -85,9 +87,7 @@ const config = readJson(configPath);
 const widgets = config.widgets.filter((w) => !w.hide);
 const byType = Object.fromEntries(config.widgets.map((w) => [w.type, w]));
 
-const imgTag = (w, size) => w.img
-  ? `<img src={require('@site/static/img/widgets/${w.img}').default} alt="${esc(w.name)}" width="${size}" zoom="false" />`
-  : '';
+const imgTag = (w, size) => `<WidgetIcon type="${w.type}" name="${esc(w.name)}" size={${size}} />`;
 
 const optionType = (o) => {
   let label = CATEGORY_LABELS[o.category] || o.category;
@@ -209,15 +209,8 @@ const renderIndexList = () => {
 
 // --- Exécution ---
 fs.mkdirSync(outDir, { recursive: true });
-fs.mkdirSync(staticImgDir, { recursive: true });
 
-const missingImgs = [];
-for (const w of widgets) {
-  if (!w.img) continue;
-  const src = path.join(imgDir, w.img);
-  if (fs.existsSync(src)) fs.copyFileSync(src, path.join(staticImgDir, w.img));
-  else missingImgs.push(w.img);
-}
+const missingImgs = widgets.map((w) => `${w.type}.svg`).filter((f) => !fs.existsSync(path.join(staticImgDir, f)));
 
 const sorted = [...widgets].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
 sorted.forEach((w, i) => writeWidgetPage(w, i + 1));
@@ -231,4 +224,4 @@ if (fs.existsSync(indexFile)) {
 }
 
 console.log(`${widgets.length} pages de widgets générées dans ${path.relative(ROOT, outDir)}`);
-if (missingImgs.length) console.warn(`Images introuvables : ${missingImgs.join(', ')}`);
+if (missingImgs.length) console.warn(`Icônes absentes de static/img/widgets : ${missingImgs.join(', ')}`);

@@ -6,7 +6,7 @@ description: "Affiche la météo actuelle et les prévisions des 4 prochains jou
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/weather.webp').default} alt="Météo" width="80" zoom="false" />
+<WidgetIcon type="weather" name="Météo" size={80} />
 
 > Affiche la météo actuelle et les prévisions des 4 prochains jours
 <!-- AUTO:HEADER:END -->

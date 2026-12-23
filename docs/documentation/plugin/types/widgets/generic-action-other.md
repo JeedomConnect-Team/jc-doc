@@ -6,7 +6,7 @@ description: "Permet des lancer des commandes action (de tous types)"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/powerButton.webp').default} alt="Générique actions" width="80" zoom="false" />
+<WidgetIcon type="generic-action-other" name="Générique actions" size={80} />
 
 > Permet des lancer des commandes action (de tous types)
 <!-- AUTO:HEADER:END -->

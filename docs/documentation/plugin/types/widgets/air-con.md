@@ -6,7 +6,7 @@ description: "Gère un climatiseur"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/cold.webp').default} alt="Climatiseur" width="80" zoom="false" />
+<WidgetIcon type="air-con" name="Climatiseur" size={80} />
 
 > Gère un climatiseur
 <!-- AUTO:HEADER:END -->

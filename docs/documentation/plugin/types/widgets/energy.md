@@ -6,7 +6,7 @@ description: "Montre d'où vient et où va l'électricité : solaire, batterie, 
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/energy.webp').default} alt="Énergie" width="80" zoom="false" />
+<WidgetIcon type="energy" name="Énergie" size={80} />
 
 > Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison
 <!-- AUTO:HEADER:END -->

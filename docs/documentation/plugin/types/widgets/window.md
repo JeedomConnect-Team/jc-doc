@@ -6,7 +6,7 @@ description: "Donne l'état ouvert/fermé d'une fenêtre"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/windowClosed.webp').default} alt="Fenêtre" width="80" zoom="false" />
+<WidgetIcon type="window" name="Fenêtre" size={80} />
 
 > Donne l'état ouvert/fermé d'une fenêtre
 <!-- AUTO:HEADER:END -->

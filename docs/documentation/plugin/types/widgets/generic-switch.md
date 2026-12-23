@@ -6,7 +6,7 @@ description: "Widget générique pour un switch (commande ON/OFF)"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/switch.webp').default} alt="Générique switch" width="80" zoom="false" />
+<WidgetIcon type="generic-switch" name="Générique switch" size={80} />
 
 > Widget générique pour un switch (commande ON/OFF)
 <!-- AUTO:HEADER:END -->

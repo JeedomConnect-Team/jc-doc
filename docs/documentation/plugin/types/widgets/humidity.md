@@ -6,7 +6,7 @@ description: "Donne l'humidité en %"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/humidity.webp').default} alt="Humidité" width="80" zoom="false" />
+<WidgetIcon type="humidity" name="Humidité" size={80} />
 
 > Donne l'humidité en %
 <!-- AUTO:HEADER:END -->

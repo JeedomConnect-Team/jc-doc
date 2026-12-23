@@ -6,7 +6,7 @@ description: "Montre qui est à la maison"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/presence.webp').default} alt="Présence" width="80" zoom="false" />
+<WidgetIcon type="presence" name="Présence" size={80} />
 
 > Montre qui est à la maison
 <!-- AUTO:HEADER:END -->

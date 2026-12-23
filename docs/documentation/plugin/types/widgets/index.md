@@ -88,118 +88,118 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/light100.webp').default} alt="Lumière On/Off" width="32" zoom="false" /> | [Lumière On/Off](./single-light-switch.md) | Gère une lumière simple à deux états allumé/éteint |
-| <img src={require('@site/static/img/widgets/light80.webp').default} alt="Lumière à variation" width="32" zoom="false" /> | [Lumière à variation](./single-light-dim.md) | Gère une lumière à intensité variable |
-| <img src={require('@site/static/img/widgets/icon_wheel.webp').default} alt="Lumière de couleurs" width="32" zoom="false" /> | [Lumière de couleurs](./single-light-color.md) | Gère une lumière à couleurs |
-| <img src={require('@site/static/img/widgets/groupLight.webp').default} alt="Groupe de lumières" width="32" zoom="false" /> | [Groupe de lumières](./group-light.md) | Gère un groupe de plusieurs widgets lumières |
-| <img src={require('@site/static/img/widgets/plug6.webp').default} alt="Prise" width="32" zoom="false" /> | [Prise](./plug.md) | Widget pour gérer une prise électrique |
-| <img src={require('@site/static/img/widgets/groupPlug.webp').default} alt="Groupe de prises" width="32" zoom="false" /> | [Groupe de prises](./group-plug.md) | Gère un groupe de plusieurs widgets prises |
+| <WidgetIcon type="single-light-switch" name="Lumière On/Off" size={32} /> | [Lumière On/Off](./single-light-switch.md) | Gère une lumière simple à deux états allumé/éteint |
+| <WidgetIcon type="single-light-dim" name="Lumière à variation" size={32} /> | [Lumière à variation](./single-light-dim.md) | Gère une lumière à intensité variable |
+| <WidgetIcon type="single-light-color" name="Lumière de couleurs" size={32} /> | [Lumière de couleurs](./single-light-color.md) | Gère une lumière à couleurs |
+| <WidgetIcon type="group-light" name="Groupe de lumières" size={32} /> | [Groupe de lumières](./group-light.md) | Gère un groupe de plusieurs widgets lumières |
+| <WidgetIcon type="plug" name="Prise" size={32} /> | [Prise](./plug.md) | Widget pour gérer une prise électrique |
+| <WidgetIcon type="group-plug" name="Groupe de prises" size={32} /> | [Groupe de prises](./group-plug.md) | Gère un groupe de plusieurs widgets prises |
 
 ### Ouvrants
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/doorOn.webp').default} alt="Porte" width="32" zoom="false" /> | [Porte](./door.md) | Donne l'état ouvert/fermé d'une porte |
-| <img src={require('@site/static/img/widgets/groupDoor.webp').default} alt="Groupe de portes" width="32" zoom="false" /> | [Groupe de portes](./group-door.md) | Gère un groupe de plusieurs widgets portes |
-| <img src={require('@site/static/img/widgets/windowClosed.webp').default} alt="Fenêtre" width="32" zoom="false" /> | [Fenêtre](./window.md) | Donne l'état ouvert/fermé d'une fenêtre |
-| <img src={require('@site/static/img/widgets/groupWindows.webp').default} alt="Groupe de fenêtres" width="32" zoom="false" /> | [Groupe de fenêtres](./group-window.md) | Gère un groupe de plusieurs widgets fenêtres |
-| <img src={require('@site/static/img/widgets/shutter50.webp').default} alt="Volet" width="32" zoom="false" /> | [Volet](./shutter.md) | Gère un volet roulant ou un store à lamelles |
-| <img src={require('@site/static/img/widgets/groupShutter.webp').default} alt="Groupe de volets" width="32" zoom="false" /> | [Groupe de volets](./group-shutter.md) | Gère un groupe de plusieurs widgets volets |
-| <img src={require('@site/static/img/widgets/gateOpen.webp').default} alt="Portail coulissant" width="32" zoom="false" /> | [Portail coulissant](./frontgate.md) | Gère un portail coulissant |
-| <img src={require('@site/static/img/widgets/garageOpen.webp').default} alt="Porte de garage" width="32" zoom="false" /> | [Porte de garage](./garage.md) | Gère une porte de garage (une commande par sens, ou une seule commande à impulsion) |
+| <WidgetIcon type="door" name="Porte" size={32} /> | [Porte](./door.md) | Donne l'état ouvert/fermé d'une porte |
+| <WidgetIcon type="group-door" name="Groupe de portes" size={32} /> | [Groupe de portes](./group-door.md) | Gère un groupe de plusieurs widgets portes |
+| <WidgetIcon type="window" name="Fenêtre" size={32} /> | [Fenêtre](./window.md) | Donne l'état ouvert/fermé d'une fenêtre |
+| <WidgetIcon type="group-window" name="Groupe de fenêtres" size={32} /> | [Groupe de fenêtres](./group-window.md) | Gère un groupe de plusieurs widgets fenêtres |
+| <WidgetIcon type="shutter" name="Volet" size={32} /> | [Volet](./shutter.md) | Gère un volet roulant ou un store à lamelles |
+| <WidgetIcon type="group-shutter" name="Groupe de volets" size={32} /> | [Groupe de volets](./group-shutter.md) | Gère un groupe de plusieurs widgets volets |
+| <WidgetIcon type="frontgate" name="Portail coulissant" size={32} /> | [Portail coulissant](./frontgate.md) | Gère un portail coulissant |
+| <WidgetIcon type="garage" name="Porte de garage" size={32} /> | [Porte de garage](./garage.md) | Gère une porte de garage (une commande par sens, ou une seule commande à impulsion) |
 
 ### Capteurs
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/temperature.webp').default} alt="Température" width="32" zoom="false" /> | [Température](./temperature.md) | Affiche la température en °C |
-| <img src={require('@site/static/img/widgets/humidity.webp').default} alt="Humidité" width="32" zoom="false" /> | [Humidité](./humidity.md) | Donne l'humidité en % |
-| <img src={require('@site/static/img/widgets/weather.webp').default} alt="Météo" width="32" zoom="false" /> | [Météo](./weather.md) | Affiche la météo actuelle et les prévisions des 4 prochains jours |
-| <img src={require('@site/static/img/widgets/airQuality.webp').default} alt="Qualité de l'air" width="32" zoom="false" /> | [Qualité de l'air](./air-quality.md) | Qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, indice |
-| <img src={require('@site/static/img/widgets/brightness.webp').default} alt="Luminosité" width="32" zoom="false" /> | [Luminosité](./brightness.md) | Donne la luminosité en Lux |
-| <img src={require('@site/static/img/widgets/power.webp').default} alt="Puissance" width="32" zoom="false" /> | [Puissance](./power.md) | Donne la puissance consomée en W |
-| <img src={require('@site/static/img/widgets/energy.webp').default} alt="Énergie" width="32" zoom="false" /> | [Énergie](./energy.md) | Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison |
-| <img src={require('@site/static/img/widgets/tempo.webp').default} alt="Tarif Tempo" width="32" zoom="false" /> | [Tarif Tempo](./tempo.md) | Couleur du jour et du lendemain du tarif Tempo d'EDF, heures creuses et jours restants |
-| <img src={require('@site/static/img/widgets/counter.webp').default} alt="Compteur" width="32" zoom="false" /> | [Compteur](./counter.md) | Affiche un compteur, avec un objectif et des boutons pour ajouter, enlever ou remettre à zéro |
-| <img src={require('@site/static/img/widgets/pirOff.webp').default} alt="PIR" width="32" zoom="false" /> | [PIR](./pir.md) | Donne l'état d'un capteur de mouvements |
-| <img src={require('@site/static/img/widgets/groupPIR.webp').default} alt="Groupe de PIR" width="32" zoom="false" /> | [Groupe de PIR](./group-pir.md) | Gère un groupe de plusieurs capteurs de mouvements |
+| <WidgetIcon type="temperature" name="Température" size={32} /> | [Température](./temperature.md) | Affiche la température en °C |
+| <WidgetIcon type="humidity" name="Humidité" size={32} /> | [Humidité](./humidity.md) | Donne l'humidité en % |
+| <WidgetIcon type="weather" name="Météo" size={32} /> | [Météo](./weather.md) | Affiche la météo actuelle et les prévisions des 4 prochains jours |
+| <WidgetIcon type="air-quality" name="Qualité de l'air" size={32} /> | [Qualité de l'air](./air-quality.md) | Qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, indice |
+| <WidgetIcon type="brightness" name="Luminosité" size={32} /> | [Luminosité](./brightness.md) | Donne la luminosité en Lux |
+| <WidgetIcon type="power" name="Puissance" size={32} /> | [Puissance](./power.md) | Donne la puissance consomée en W |
+| <WidgetIcon type="energy" name="Énergie" size={32} /> | [Énergie](./energy.md) | Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison |
+| <WidgetIcon type="tempo" name="Tarif Tempo" size={32} /> | [Tarif Tempo](./tempo.md) | Couleur du jour et du lendemain du tarif Tempo d'EDF, heures creuses et jours restants |
+| <WidgetIcon type="counter" name="Compteur" size={32} /> | [Compteur](./counter.md) | Affiche un compteur, avec un objectif et des boutons pour ajouter, enlever ou remettre à zéro |
+| <WidgetIcon type="pir" name="PIR" size={32} /> | [PIR](./pir.md) | Donne l'état d'un capteur de mouvements |
+| <WidgetIcon type="group-pir" name="Groupe de PIR" size={32} /> | [Groupe de PIR](./group-pir.md) | Gère un groupe de plusieurs capteurs de mouvements |
 
 ### Chauffage, air et eau
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/thermostatOff.webp').default} alt="Thermostat" width="32" zoom="false" /> | [Thermostat](./thermostat.md) | Gère un thermostat. Compatible avec le plugin officiel |
-| <img src={require('@site/static/img/widgets/cold.webp').default} alt="Climatiseur" width="32" zoom="false" /> | [Climatiseur](./air-con.md) | Gère un climatiseur |
-| <img src={require('@site/static/img/widgets/fan.webp').default} alt="Ventilation" width="32" zoom="false" /> | [Ventilation](./fan.md) | Gère un ventilateur ou une VMC : marche, vitesses, oscillation et modes |
-| <img src={require('@site/static/img/widgets/humidifier.webp').default} alt="Humidificateur" width="32" zoom="false" /> | [Humidificateur](./humidifier.md) | Gère un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes |
-| <img src={require('@site/static/img/widgets/waterHeater.webp').default} alt="Chauffe-eau" width="32" zoom="false" /> | [Chauffe-eau](./water-heater.md) | Gère un chauffe-eau ou un ballon d'eau chaude : température, chauffe, modes et consommation |
-| <img src={require('@site/static/img/widgets/valve.webp').default} alt="Vanne / arrosage" width="32" zoom="false" /> | [Vanne / arrosage](./valve.md) | Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol |
+| <WidgetIcon type="thermostat" name="Thermostat" size={32} /> | [Thermostat](./thermostat.md) | Gère un thermostat. Compatible avec le plugin officiel |
+| <WidgetIcon type="air-con" name="Climatiseur" size={32} /> | [Climatiseur](./air-con.md) | Gère un climatiseur |
+| <WidgetIcon type="fan" name="Ventilation" size={32} /> | [Ventilation](./fan.md) | Gère un ventilateur ou une VMC : marche, vitesses, oscillation et modes |
+| <WidgetIcon type="humidifier" name="Humidificateur" size={32} /> | [Humidificateur](./humidifier.md) | Gère un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes |
+| <WidgetIcon type="water-heater" name="Chauffe-eau" size={32} /> | [Chauffe-eau](./water-heater.md) | Gère un chauffe-eau ou un ballon d'eau chaude : température, chauffe, modes et consommation |
+| <WidgetIcon type="valve" name="Vanne / arrosage" size={32} /> | [Vanne / arrosage](./valve.md) | Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol |
 
 ### Sécurité
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/alarm_red.webp').default} alt="Alarme" width="32" zoom="false" /> | [Alarme](./alarm.md) | Gère une alarme |
-| <img src={require('@site/static/img/widgets/groupAlarm.webp').default} alt="Groupe d'alarmes" width="32" zoom="false" /> | [Groupe d'alarmes](./group-alarm.md) | Gère un groupe d'alarmes |
-| <img src={require('@site/static/img/widgets/lockOn.webp').default} alt="Serrure" width="32" zoom="false" /> | [Serrure](./lock.md) | Gère une serrure connectée |
-| <img src={require('@site/static/img/widgets/alarm_grey.webp').default} alt="Sirène" width="32" zoom="false" /> | [Sirène](./siren.md) | Gère une sirène |
-| <img src={require('@site/static/img/widgets/presence.webp').default} alt="Présence" width="32" zoom="false" /> | [Présence](./presence.md) | Montre qui est à la maison |
+| <WidgetIcon type="alarm" name="Alarme" size={32} /> | [Alarme](./alarm.md) | Gère une alarme |
+| <WidgetIcon type="group-alarm" name="Groupe d'alarmes" size={32} /> | [Groupe d'alarmes](./group-alarm.md) | Gère un groupe d'alarmes |
+| <WidgetIcon type="lock" name="Serrure" size={32} /> | [Serrure](./lock.md) | Gère une serrure connectée |
+| <WidgetIcon type="siren" name="Sirène" size={32} /> | [Sirène](./siren.md) | Gère une sirène |
+| <WidgetIcon type="presence" name="Présence" size={32} /> | [Présence](./presence.md) | Montre qui est à la maison |
 
 ### Caméras et multimédia
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/camera.webp').default} alt="Caméra" width="32" zoom="false" /> | [Caméra](./camera.md) | Permet d'afficher une caméra |
-| <img src={require('@site/static/img/widgets/frigate.webp').default} alt="Caméra Frigate" width="32" zoom="false" /> | [Caméra Frigate](./frigate.md) | Permet d'afficher le live et l'historique d'une caméra Frigate |
-| <img src={require('@site/static/img/widgets/media.webp').default} alt="Lecteur multimedia" width="32" zoom="false" /> | [Lecteur multimedia](./media-player.md) | Gère un équipement multimedia |
-| <img src={require('@site/static/img/widgets/tvRemote.webp').default} alt="Télécommande" width="32" zoom="false" /> | [Télécommande](./tv-remote.md) | Télécommande d'un téléviseur ou d'un boîtier : navigation, volume, chaînes, lecture et sources |
-| <img src={require('@site/static/img/widgets/image.webp').default} alt="Image" width="32" zoom="false" /> | [Image](./image.md) | Permet d'afficher une image |
-| <img src={require('@site/static/img/widgets/web.webp').default} alt="Web View" width="32" zoom="false" /> | [Web View](./webview.md) | Permet d'afficher un design, le dashboard ou n'importe quelle page Web. Astuce : Pour un affichage direct dans un menu, configurez l'affichage forcé sur Détail (ce widget doit être unique dans le menu) |
+| <WidgetIcon type="camera" name="Caméra" size={32} /> | [Caméra](./camera.md) | Permet d'afficher une caméra |
+| <WidgetIcon type="frigate" name="Caméra Frigate" size={32} /> | [Caméra Frigate](./frigate.md) | Permet d'afficher le live et l'historique d'une caméra Frigate |
+| <WidgetIcon type="media-player" name="Lecteur multimedia" size={32} /> | [Lecteur multimedia](./media-player.md) | Gère un équipement multimedia |
+| <WidgetIcon type="tv-remote" name="Télécommande" size={32} /> | [Télécommande](./tv-remote.md) | Télécommande d'un téléviseur ou d'un boîtier : navigation, volume, chaînes, lecture et sources |
+| <WidgetIcon type="image" name="Image" size={32} /> | [Image](./image.md) | Permet d'afficher une image |
+| <WidgetIcon type="webview" name="Web View" size={32} /> | [Web View](./webview.md) | Permet d'afficher un design, le dashboard ou n'importe quelle page Web. Astuce : Pour un affichage direct dans un menu, configurez l'affichage forcé sur Détail (ce widget doit être unique dans le menu) |
 
 ### Génériques
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/generic-binary.webp').default} alt="Générique binaire" width="32" zoom="false" /> | [Générique binaire](./generic-info-binary.md) | Widget générique pour afficher les infos d'une commande binaire |
-| <img src={require('@site/static/img/widgets/groupBinary.webp').default} alt="Groupe de génériques binaires" width="32" zoom="false" /> | [Groupe de génériques binaires](./group-generic-info-binary.md) | Gère un groupe de plusieurs widgets générique info binaire |
-| <img src={require('@site/static/img/widgets/generic-numeric.webp').default} alt="Générique numérique" width="32" zoom="false" /> | [Générique numérique](./generic-info-numeric.md) | Widget générique pour afficher les infos d'une commande info numérique |
-| <img src={require('@site/static/img/widgets/generic-text.webp').default} alt="Générique texte" width="32" zoom="false" /> | [Générique texte](./generic-info-string.md) | Widget générique pour afficher les infos d'une commande info texte (sous-type string) |
-| <img src={require('@site/static/img/widgets/switch.webp').default} alt="Générique switch" width="32" zoom="false" /> | [Générique switch](./generic-switch.md) | Widget générique pour un switch (commande ON/OFF) |
-| <img src={require('@site/static/img/widgets/meter.webp').default} alt="Générique slider" width="32" zoom="false" /> | [Générique slider](./generic-slider.md) | Gère un slider |
-| <img src={require('@site/static/img/widgets/powerButton.webp').default} alt="Générique actions" width="32" zoom="false" /> | [Générique actions](./generic-action-other.md) | Permet des lancer des commandes action (de tous types) |
-| <img src={require('@site/static/img/widgets/generic-message.webp').default} alt="Générique message" width="32" zoom="false" /> | [Générique message](./generic-message.md) | Permet l'utilisation d'une commande de type message |
-| <img src={require('@site/static/img/widgets/choices-list.webp').default} alt="Liste de choix" width="32" zoom="false" /> | [Liste de choix](./choices-list.md) | Gère une liste |
-| <img src={require('@site/static/img/widgets/mode.webp').default} alt="Mode" width="32" zoom="false" /> | [Mode](./mode.md) | Affiche une liste de modes et permet de les sélectionner |
-| <img src={require('@site/static/img/widgets/events.webp').default} alt="Evénement" width="32" zoom="false" /> | [Evénement](./event.md) | Permet de réaliser la mise à jour d'une commande info |
+| <WidgetIcon type="generic-info-binary" name="Générique binaire" size={32} /> | [Générique binaire](./generic-info-binary.md) | Widget générique pour afficher les infos d'une commande binaire |
+| <WidgetIcon type="group-generic-info-binary" name="Groupe de génériques binaires" size={32} /> | [Groupe de génériques binaires](./group-generic-info-binary.md) | Gère un groupe de plusieurs widgets générique info binaire |
+| <WidgetIcon type="generic-info-numeric" name="Générique numérique" size={32} /> | [Générique numérique](./generic-info-numeric.md) | Widget générique pour afficher les infos d'une commande info numérique |
+| <WidgetIcon type="generic-info-string" name="Générique texte" size={32} /> | [Générique texte](./generic-info-string.md) | Widget générique pour afficher les infos d'une commande info texte (sous-type string) |
+| <WidgetIcon type="generic-switch" name="Générique switch" size={32} /> | [Générique switch](./generic-switch.md) | Widget générique pour un switch (commande ON/OFF) |
+| <WidgetIcon type="generic-slider" name="Générique slider" size={32} /> | [Générique slider](./generic-slider.md) | Gère un slider |
+| <WidgetIcon type="generic-action-other" name="Générique actions" size={32} /> | [Générique actions](./generic-action-other.md) | Permet des lancer des commandes action (de tous types) |
+| <WidgetIcon type="generic-message" name="Générique message" size={32} /> | [Générique message](./generic-message.md) | Permet l'utilisation d'une commande de type message |
+| <WidgetIcon type="choices-list" name="Liste de choix" size={32} /> | [Liste de choix](./choices-list.md) | Gère une liste |
+| <WidgetIcon type="mode" name="Mode" size={32} /> | [Mode](./mode.md) | Affiche une liste de modes et permet de les sélectionner |
+| <WidgetIcon type="event" name="Evénement" size={32} /> | [Evénement](./event.md) | Permet de réaliser la mise à jour d'une commande info |
 
 ### Historiques
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/history.webp').default} alt="Historique" width="32" zoom="false" /> | [Historique](./history.md) | Permet d'afficher un historique de commande |
-| <img src={require('@site/static/img/widgets/groupHistory.webp').default} alt="Groupe d'historiques" width="32" zoom="false" /> | [Groupe d'historiques](./group-history.md) | Permet d'afficher des historiques de commandes |
+| <WidgetIcon type="history" name="Historique" size={32} /> | [Historique](./history.md) | Permet d'afficher un historique de commande |
+| <WidgetIcon type="group-history" name="Groupe d'historiques" size={32} /> | [Groupe d'historiques](./group-history.md) | Permet d'afficher des historiques de commandes |
 
 ### Localisation
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/geo.webp').default} alt="Géolocalisation" width="32" zoom="false" /> | [Géolocalisation](./geoloc.md) | Permet d'afficher un point de localisation |
-| <img src={require('@site/static/img/widgets/groupGeo.webp').default} alt="Groupe de géolocalisation" width="32" zoom="false" /> | [Groupe de géolocalisation](./group-geoloc.md) | Permet d'afficher plusieurs géolocalisation sur une seule et même carte |
+| <WidgetIcon type="geoloc" name="Géolocalisation" size={32} /> | [Géolocalisation](./geoloc.md) | Permet d'afficher un point de localisation |
+| <WidgetIcon type="group-geoloc" name="Groupe de géolocalisation" size={32} /> | [Groupe de géolocalisation](./group-geoloc.md) | Permet d'afficher plusieurs géolocalisation sur une seule et même carte |
 
 ### Résumés et favoris
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/summary.webp').default} alt="Résumé" width="32" zoom="false" /> | [Résumé](./widgets-summary.md) | Affiche un résumé de plusieurs widgets |
-| <img src={require('@site/static/img/widgets/room_summary.webp').default} alt="Résumé de pièce" width="32" zoom="false" /> | [Résumé de pièce](./room.md) | Affiche le résumé d'une pièce associée à un objet Jeedom |
-| <img src={require('@site/static/img/widgets/favorites.webp').default} alt="Favoris" width="32" zoom="false" /> | [Favoris](./favorites.md) | Affiche des widgets favoris |
+| <WidgetIcon type="widgets-summary" name="Résumé" size={32} /> | [Résumé](./widgets-summary.md) | Affiche un résumé de plusieurs widgets |
+| <WidgetIcon type="room" name="Résumé de pièce" size={32} /> | [Résumé de pièce](./room.md) | Affiche le résumé d'une pièce associée à un objet Jeedom |
+| <WidgetIcon type="favorites" name="Favoris" size={32} /> | [Favoris](./favorites.md) | Affiche des widgets favoris |
 
 ### Autres
 
 | | Widget | Description |
 |:---:|---|---|
-| <img src={require('@site/static/img/widgets/scenario.webp').default} alt="Scénario" width="32" zoom="false" /> | [Scénario](./scenario.md) | Gestion d'un scénario |
-| <img src={require('@site/static/img/widgets/timer.webp').default} alt="Minuteur" width="32" zoom="false" /> | [Minuteur](./timer.md) | Affiche et commande un minuteur ou un compte à rebours |
-| <img src={require('@site/static/img/widgets/droid.webp').default} alt="Lanceur d'application" width="32" zoom="false" /> | [Lanceur d'application](./appLauncher.md) | Permet de lancer une application. !! Uniquement compatible Android !! |
+| <WidgetIcon type="scenario" name="Scénario" size={32} /> | [Scénario](./scenario.md) | Gestion d'un scénario |
+| <WidgetIcon type="timer" name="Minuteur" size={32} /> | [Minuteur](./timer.md) | Affiche et commande un minuteur ou un compte à rebours |
+| <WidgetIcon type="appLauncher" name="Lanceur d'application" size={32} /> | [Lanceur d'application](./appLauncher.md) | Permet de lancer une application. !! Uniquement compatible Android !! |
 
 <!-- AUTO:LIST:END -->

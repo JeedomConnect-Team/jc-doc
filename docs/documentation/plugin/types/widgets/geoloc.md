@@ -6,7 +6,7 @@ description: "Permet d'afficher un point de localisation"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/geo.webp').default} alt="Géolocalisation" width="80" zoom="false" />
+<WidgetIcon type="geoloc" name="Géolocalisation" size={80} />
 
 > Permet d'afficher un point de localisation
 <!-- AUTO:HEADER:END -->

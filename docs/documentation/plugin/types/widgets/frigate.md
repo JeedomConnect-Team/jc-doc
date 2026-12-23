@@ -6,7 +6,7 @@ description: "Permet d'afficher le live et l'historique d'une caméra Frigate"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/frigate.webp').default} alt="Caméra Frigate" width="80" zoom="false" />
+<WidgetIcon type="frigate" name="Caméra Frigate" size={80} />
 
 > Permet d'afficher le live et l'historique d'une caméra Frigate
 <!-- AUTO:HEADER:END -->

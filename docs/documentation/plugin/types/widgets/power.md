@@ -6,7 +6,7 @@ description: "Donne la puissance consomée en W"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/power.webp').default} alt="Puissance" width="80" zoom="false" />
+<WidgetIcon type="power" name="Puissance" size={80} />
 
 > Donne la puissance consomée en W
 <!-- AUTO:HEADER:END -->

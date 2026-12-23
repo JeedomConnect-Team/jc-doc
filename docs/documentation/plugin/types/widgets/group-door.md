@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs widgets portes"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupDoor.webp').default} alt="Groupe de portes" width="80" zoom="false" />
+<WidgetIcon type="group-door" name="Groupe de portes" size={80} />
 
 > Gère un groupe de plusieurs widgets portes
 <!-- AUTO:HEADER:END -->

@@ -6,7 +6,7 @@ description: "Gère un thermostat. Compatible avec le plugin officiel"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/thermostatOff.webp').default} alt="Thermostat" width="80" zoom="false" />
+<WidgetIcon type="thermostat" name="Thermostat" size={80} />
 
 > Gère un thermostat. Compatible avec le plugin officiel
 <!-- AUTO:HEADER:END -->

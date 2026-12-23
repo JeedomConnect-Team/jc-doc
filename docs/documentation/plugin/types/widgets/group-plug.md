@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs widgets prises"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupPlug.webp').default} alt="Groupe de prises" width="80" zoom="false" />
+<WidgetIcon type="group-plug" name="Groupe de prises" size={80} />
 
 > Gère un groupe de plusieurs widgets prises
 <!-- AUTO:HEADER:END -->

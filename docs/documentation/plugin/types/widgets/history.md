@@ -6,7 +6,7 @@ description: "Permet d'afficher un historique de commande"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/history.webp').default} alt="Historique" width="80" zoom="false" />
+<WidgetIcon type="history" name="Historique" size={80} />
 
 > Permet d'afficher un historique de commande
 <!-- AUTO:HEADER:END -->

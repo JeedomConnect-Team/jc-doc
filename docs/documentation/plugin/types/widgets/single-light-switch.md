@@ -6,7 +6,7 @@ description: "Gère une lumière simple à deux états allumé/éteint"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/light100.webp').default} alt="Lumière On/Off" width="80" zoom="false" />
+<WidgetIcon type="single-light-switch" name="Lumière On/Off" size={80} />
 
 > Gère une lumière simple à deux états allumé/éteint
 <!-- AUTO:HEADER:END -->

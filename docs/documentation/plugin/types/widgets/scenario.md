@@ -6,7 +6,7 @@ description: "Gestion d'un scénario"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/scenario.webp').default} alt="Scénario" width="80" zoom="false" />
+<WidgetIcon type="scenario" name="Scénario" size={80} />
 
 > Gestion d'un scénario
 <!-- AUTO:HEADER:END -->

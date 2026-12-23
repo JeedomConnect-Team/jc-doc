@@ -6,7 +6,7 @@ description: "Gère un groupe d'alarmes"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupAlarm.webp').default} alt="Groupe d'alarmes" width="80" zoom="false" />
+<WidgetIcon type="group-alarm" name="Groupe d'alarmes" size={80} />
 
 > Gère un groupe d'alarmes
 <!-- AUTO:HEADER:END -->

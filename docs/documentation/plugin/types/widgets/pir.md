@@ -6,7 +6,7 @@ description: "Donne l'état d'un capteur de mouvements"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/pirOff.webp').default} alt="PIR" width="80" zoom="false" />
+<WidgetIcon type="pir" name="PIR" size={80} />
 
 > Donne l'état d'un capteur de mouvements
 <!-- AUTO:HEADER:END -->

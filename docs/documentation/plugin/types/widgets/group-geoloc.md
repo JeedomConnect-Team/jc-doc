@@ -6,7 +6,7 @@ description: "Permet d'afficher plusieurs géolocalisation sur une seule et mêm
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupGeo.webp').default} alt="Groupe de géolocalisation" width="80" zoom="false" />
+<WidgetIcon type="group-geoloc" name="Groupe de géolocalisation" size={80} />
 
 > Permet d'afficher plusieurs géolocalisation sur une seule et même carte
 <!-- AUTO:HEADER:END -->

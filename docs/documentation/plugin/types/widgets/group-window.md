@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs widgets fenêtres"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupWindows.webp').default} alt="Groupe de fenêtres" width="80" zoom="false" />
+<WidgetIcon type="group-window" name="Groupe de fenêtres" size={80} />
 
 > Gère un groupe de plusieurs widgets fenêtres
 <!-- AUTO:HEADER:END -->

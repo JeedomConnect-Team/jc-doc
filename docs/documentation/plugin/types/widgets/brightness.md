@@ -6,7 +6,7 @@ description: "Donne la luminosité en Lux"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/brightness.webp').default} alt="Luminosité" width="80" zoom="false" />
+<WidgetIcon type="brightness" name="Luminosité" size={80} />
 
 > Donne la luminosité en Lux
 <!-- AUTO:HEADER:END -->

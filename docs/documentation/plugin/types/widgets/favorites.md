@@ -6,7 +6,7 @@ description: "Affiche des widgets favoris"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/favorites.webp').default} alt="Favoris" width="80" zoom="false" />
+<WidgetIcon type="favorites" name="Favoris" size={80} />
 
 > Affiche des widgets favoris
 <!-- AUTO:HEADER:END -->

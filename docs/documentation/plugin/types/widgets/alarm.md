@@ -6,7 +6,7 @@ description: "Gère une alarme"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/alarm_red.webp').default} alt="Alarme" width="80" zoom="false" />
+<WidgetIcon type="alarm" name="Alarme" size={80} />
 
 > Gère une alarme
 <!-- AUTO:HEADER:END -->

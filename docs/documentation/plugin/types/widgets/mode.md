@@ -6,7 +6,7 @@ description: "Affiche une liste de modes et permet de les sélectionner"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/mode.webp').default} alt="Mode" width="80" zoom="false" />
+<WidgetIcon type="mode" name="Mode" size={80} />
 
 > Affiche une liste de modes et permet de les sélectionner
 <!-- AUTO:HEADER:END -->

@@ -6,7 +6,7 @@ description: "Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, d
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/valve.webp').default} alt="Vanne / arrosage" width="80" zoom="false" />
+<WidgetIcon type="valve" name="Vanne / arrosage" size={80} />
 
 > Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol
 <!-- AUTO:HEADER:END -->

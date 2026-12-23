@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs widgets lumières"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupLight.webp').default} alt="Groupe de lumières" width="80" zoom="false" />
+<WidgetIcon type="group-light" name="Groupe de lumières" size={80} />
 
 > Gère un groupe de plusieurs widgets lumières
 <!-- AUTO:HEADER:END -->

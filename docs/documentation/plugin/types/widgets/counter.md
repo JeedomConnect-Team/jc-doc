@@ -6,7 +6,7 @@ description: "Affiche un compteur, avec un objectif et des boutons pour ajouter,
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/counter.webp').default} alt="Compteur" width="80" zoom="false" />
+<WidgetIcon type="counter" name="Compteur" size={80} />
 
 > Affiche un compteur, avec un objectif et des boutons pour ajouter, enlever ou remettre à zéro
 <!-- AUTO:HEADER:END -->

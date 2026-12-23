@@ -6,7 +6,7 @@ description: "Gère un groupe de plusieurs widgets volets"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupShutter.webp').default} alt="Groupe de volets" width="80" zoom="false" />
+<WidgetIcon type="group-shutter" name="Groupe de volets" size={80} />
 
 > Gère un groupe de plusieurs widgets volets
 <!-- AUTO:HEADER:END -->

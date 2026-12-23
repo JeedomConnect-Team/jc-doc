@@ -6,7 +6,7 @@ description: "Permet d'afficher des historiques de commandes"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/groupHistory.webp').default} alt="Groupe d'historiques" width="80" zoom="false" />
+<WidgetIcon type="group-history" name="Groupe d'historiques" size={80} />
 
 > Permet d'afficher des historiques de commandes
 <!-- AUTO:HEADER:END -->

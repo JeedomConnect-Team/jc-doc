@@ -6,7 +6,7 @@ description: "Gère un slider"
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
-<img src={require('@site/static/img/widgets/meter.webp').default} alt="Générique slider" width="80" zoom="false" />
+<WidgetIcon type="generic-slider" name="Générique slider" size={80} />
 
 > Gère un slider
 <!-- AUTO:HEADER:END -->
