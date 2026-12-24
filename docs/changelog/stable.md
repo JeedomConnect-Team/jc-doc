@@ -14,7 +14,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 - Un nouveau style de widgets : toucher un widget ouvre une grande vue avec toutes ses commandes, glisser dessus règle l'intensité d'une lampe ou la position d'un volet, toucher son icône allume ou éteint. C'est le nouveau style par défaut : une présentation s'affiche après la mise à jour, et vous pouvez garder ou retrouver le style Classique à tout moment dans Préférences → Thème et interface → Apparence des widgets ([plus d'infos](/docs/documentation/app/preferences/interface/widgetStyle))
 - Couleurs par famille de widgets (éclairage, chauffage, ouvrants...) : trois palettes, ou votre propre couleur pour une famille ou un seul widget
-- Pages Pièces, Scénarios et détails d'un widget redessinées pour ce style
+- Pages Pièces, Scénarios, Batteries et détails d'un widget redessinées pour ce style. La page Batteries montre d'abord celles à surveiller ([plus d'infos](/docs/documentation/app/preferences/interface/widgetStyle#batteries))
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
 **15 nouveaux widgets**
@@ -48,6 +48,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Option « Affichage forcé » d'un widget : nouveau choix « Pleine largeur », une carte sur toute la ligne quel que soit le nombre de cartes par ligne
 - Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))
 - Fix composant Bouton : avec un arrière-plan « Aucun » ou transparent, un rectangle de la couleur du thème (noir en mode sombre) restait affiché derrière le bouton
+- Fix pages Pièces, Scénarios et Batteries : en paysage, le bord droit passait sous la barre de navigation ou l'encoche du téléphone
 - Fix grille avancée : un menu en mode de grille « Automatique » enregistré depuis le plugin ne suivait pas le réglage général « Grille avancée ». Si ce réglage est déjà activé chez vous, ces pages passent en grille avancée après la mise à jour ; pour en garder une en grille standard, choisissez « Standard » dans le mode de grille de son menu ([plus d'infos](/docs/documentation/app/preferences/menusWidgets/advancedGrid))
 
 **Jeedom Connect dans la voiture**
