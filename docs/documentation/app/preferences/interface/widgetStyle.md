@@ -107,7 +107,7 @@ Choisir une palette efface les couleurs changées famille par famille.
 
 Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce widget** → **Général** → **Couleur**. Elle passe avant celle de sa famille, sauf pour une lampe couleur, qui garde la couleur de la lampe, et pour une alarme déclenchée, qui reste affichée en alerte. Le widget [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) garde toujours les couleurs du tarif, et le widget [Qualité de l'air](/docs/documentation/plugin/types/widgets/air-quality) celles de ses niveaux.
 
-## Pièces, scénarios, batteries et santé
+## Pièces, scénarios, batteries, santé et plugins
 
 En style Dynamique, ces pages changent aussi :
 
@@ -115,6 +115,7 @@ En style Dynamique, ces pages changent aussi :
 - **Scénarios** : les scénarios s'affichent comme des widgets, dans des groupes à ouvrir.
 - **Batteries** : les équipements à surveiller d'abord, chaque widget rempli selon son niveau ([voir plus bas](#batteries)).
 - **Santé** : ce qui ne va pas d'abord, avec l'explication de Jeedom ([voir plus bas](#santé)).
+- **Plugins** : les mises à jour disponibles d'abord, à lancer une par une ou toutes ensemble ([voir plus bas](#plugins)).
 - **Page de détails** : la grande vue en haut, puis les informations, les réglages et l'historique.
 
 <img src="../../../../../img/app/widgetStyleRooms.png"  width="240" /> <img src="../../../../../img/app/widgetStyleRoom.png"  width="240" /> <img src="../../../../../img/app/widgetStyleScenarios.png"  width="240" />
@@ -138,6 +139,15 @@ En style Dynamique, ces pages changent aussi :
 - Touchez un plugin pour voir l'état de son démon, de ses dépendances et de ses tests. Un administrateur peut y démarrer ou redémarrer le démon, et l'arrêter si sa gestion automatique est désactivée dans Jeedom.
 
 « Démon inutilisé » pour le plugin Jeedom Connect est normal : son démon ne sert que si un équipement utilise le websocket.
+
+### Plugins
+
+<img src="../../../../../img/app/widgetStylePlugins.png"  width="240" /> <img src="../../../../../img/app/widgetStylePlugin.png"  width="240" />
+
+- La carte du haut indique combien de mises à jour sont disponibles. Touchez `mises à jour`, `en bêta` ou `désactivés` pour n'afficher que ces plugins, puis touchez à nouveau pour tout revoir.
+- Un administrateur peut mettre à jour un plugin avec le bouton de sa carte, ou plusieurs avec **Tout mettre à jour**, après un curseur à glisser. Si une mise à jour échoue, le plugin s'affiche en rouge : touchez-le pour lire la raison donnée par Jeedom.
+- La mise à jour de Jeedom lui-même et celle des plugins dont les mises à jour sont bloquées se font depuis Jeedom.
+- Touchez un plugin pour voir ses versions et ouvrir sa documentation, son changelog ou ses logs.
 
 ## Personnaliser les widgets dynamiques {#personnaliser}
 
