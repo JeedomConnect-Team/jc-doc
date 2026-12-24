@@ -107,13 +107,14 @@ Choisir une palette efface les couleurs changées famille par famille.
 
 Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce widget** → **Général** → **Couleur**. Elle passe avant celle de sa famille, sauf pour une lampe couleur, qui garde la couleur de la lampe, et pour une alarme déclenchée, qui reste affichée en alerte. Le widget [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) garde toujours les couleurs du tarif, et le widget [Qualité de l'air](/docs/documentation/plugin/types/widgets/air-quality) celles de ses niveaux.
 
-## Pièces, scénarios et batteries
+## Pièces, scénarios, batteries et santé
 
 En style Dynamique, ces pages changent aussi :
 
 - **Pièces** : une carte par pièce avec sa température, son humidité et son résumé. Touchez-la pour ouvrir la pièce : ses widgets y sont rangés par famille, avec des boutons pour éteindre toutes les lumières ou fermer tous les volets.
 - **Scénarios** : les scénarios s'affichent comme des widgets, dans des groupes à ouvrir.
 - **Batteries** : les équipements à surveiller d'abord, chaque widget rempli selon son niveau ([voir plus bas](#batteries)).
+- **Santé** : ce qui ne va pas d'abord, avec l'explication de Jeedom ([voir plus bas](#santé)).
 - **Page de détails** : la grande vue en haut, puis les informations, les réglages et l'historique.
 
 <img src="../../../../../img/app/widgetStyleRooms.png"  width="240" /> <img src="../../../../../img/app/widgetStyleRoom.png"  width="240" /> <img src="../../../../../img/app/widgetStyleScenarios.png"  width="240" />
@@ -126,6 +127,17 @@ En style Dynamique, ces pages changent aussi :
 - Les niveaux suivent les seuils définis dans Jeedom, ceux de l'équipement ou à défaut les seuils généraux.
 - Le bouton de tri de la barre du haut inverse l'ordre à l'intérieur de chaque niveau.
 - Touchez une batterie pour voir sa pièce, son type, la date de son remplacement et sa dernière mise à jour. **Pile remplacée** (profil administrateur) enregistre le remplacement dans Jeedom, après un curseur à glisser. Le pourcentage, lui, change quand l'équipement envoie sa nouvelle valeur.
+
+### Santé
+
+<img src="../../../../../img/app/widgetStyleHealth.png"  width="240" /> <img src="../../../../../img/app/widgetStyleHealthPlugin.png"  width="240" />
+
+- La carte du haut indique combien de points sont à vérifier, la version de Jeedom et la date de son démarrage. Touchez `Jeedom` ou `Plugins` pour n'afficher que cette partie, ou `mises à jour` pour ouvrir la page des plugins.
+- **À vérifier** regroupe les tests en échec de Jeedom, avec le conseil donné par Jeedom quand il y en a un, et les plugins qui ont un problème : démon arrêté, dépendances manquantes...
+- **Ressources** montre ce qu'il reste d'espace disque, de mémoire et de swap.
+- Touchez un plugin pour voir l'état de son démon, de ses dépendances et de ses tests. Un administrateur peut y démarrer ou redémarrer le démon, et l'arrêter si sa gestion automatique est désactivée dans Jeedom.
+
+« Démon inutilisé » pour le plugin Jeedom Connect est normal : son démon ne sert que si un équipement utilise le websocket.
 
 ## Personnaliser les widgets dynamiques {#personnaliser}
 
