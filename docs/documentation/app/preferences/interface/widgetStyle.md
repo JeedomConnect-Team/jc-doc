@@ -107,7 +107,7 @@ Choisir une palette efface les couleurs changées famille par famille.
 
 Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce widget** → **Général** → **Couleur**. Elle passe avant celle de sa famille, sauf pour une lampe couleur, qui garde la couleur de la lampe, et pour une alarme déclenchée, qui reste affichée en alerte. Le widget [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) garde toujours les couleurs du tarif, et le widget [Qualité de l'air](/docs/documentation/plugin/types/widgets/air-quality) celles de ses niveaux.
 
-## Pièces, scénarios, batteries, santé et plugins
+## Les autres pages
 
 En style Dynamique, ces pages changent aussi :
 
@@ -116,6 +116,7 @@ En style Dynamique, ces pages changent aussi :
 - **Batteries** : les équipements à surveiller d'abord, chaque widget rempli selon son niveau ([voir plus bas](#batteries)).
 - **Santé** : ce qui ne va pas d'abord, avec l'explication de Jeedom ([voir plus bas](#santé)).
 - **Plugins** : les mises à jour disponibles d'abord, à lancer une par une ou toutes ensemble ([voir plus bas](#plugins)).
+- **Messages** : les messages de Jeedom rangés par jour, à filtrer par plugin ([voir plus bas](#messages)).
 - **Page de détails** : la grande vue en haut, puis les informations, les réglages et l'historique.
 
 <img src="../../../../../img/app/widgetStyleRooms.png"  width="240" /> <img src="../../../../../img/app/widgetStyleRoom.png"  width="240" /> <img src="../../../../../img/app/widgetStyleScenarios.png"  width="240" />
@@ -148,6 +149,16 @@ En style Dynamique, ces pages changent aussi :
 - Un administrateur peut mettre à jour un plugin avec le bouton de sa carte, ou plusieurs avec **Tout mettre à jour**, après un curseur à glisser. Si une mise à jour échoue, le plugin s'affiche en rouge : touchez-le pour lire la raison donnée par Jeedom.
 - La mise à jour de Jeedom lui-même et celle des plugins dont les mises à jour sont bloquées se font depuis Jeedom.
 - Touchez un plugin pour voir ses versions et ouvrir sa documentation, son changelog ou ses logs.
+
+### Messages
+
+<img src="../../../../../img/app/widgetStyleMessages.png"  width="240" /> <img src="../../../../../img/app/widgetStyleMessage.png"  width="240" />
+
+- La carte du haut indique combien de messages sont dans Jeedom, dont ceux d'aujourd'hui en orange sur l'anneau. Touchez le nom d'un plugin pour n'afficher que ses messages, puis touchez à nouveau pour tout revoir.
+- `× 3` à côté d'un nom : le même message est arrivé 3 fois. La date est celle de la dernière fois.
+- Touchez un message pour le lire en entier, le copier ou ouvrir les logs du plugin.
+- Un administrateur supprime un message en le glissant vers la gauche ou vers la droite, avec quelques secondes pour annuler. La corbeille de la barre du haut les supprime tous, après un curseur à glisser.
+- Le bouton de filtre de la barre du haut masque durablement les messages de certains plugins.
 
 ## Personnaliser les widgets dynamiques {#personnaliser}
 
