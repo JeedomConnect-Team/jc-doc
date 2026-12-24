@@ -27,9 +27,9 @@ Au premier lancement, une présentation en trois étapes s'affiche :
 <img src="../../../../../img/app/widgetStyleWelcome1.png"  width="240" /> <img src="../../../../../img/app/widgetStyleWelcome2.png"  width="240" /> <img src="../../../../../img/app/widgetStyleWelcome3.png"  width="240" />
 
 - **Garder le style classique**, en bas des deux premières étapes, revient tout de suite à l'ancien affichage.
-- Sur une nouvelle installation, seule la lampe d'essai est proposée.
+- Sur une nouvelle installation, l'appli démarre directement en style Dynamique, sans présentation.
 
-Pour l'afficher à nouveau : **Préférences → Thème et interface → Apparence des widgets → Revoir la présentation**.
+Pour l'afficher quand vous voulez : **Préférences → Thème et interface → Apparence des widgets → Revoir la présentation**.
 
 ## Choisir le style
 
