@@ -117,6 +117,7 @@ En style Dynamique, ces pages changent aussi :
 - **Santé** : ce qui ne va pas d'abord, avec l'explication de Jeedom ([voir plus bas](#santé)).
 - **Plugins** : les mises à jour disponibles d'abord, à lancer une par une ou toutes ensemble ([voir plus bas](#plugins)).
 - **Messages** : les messages de Jeedom rangés par jour, à filtrer par plugin ([voir plus bas](#messages)).
+- **Timeline** : ce qui s'est passé jour par jour, avec l'icône et l'état des widgets ([voir plus bas](#timeline)).
 - **Page de détails** : la grande vue en haut, puis les informations, les réglages et l'historique.
 
 <img src="../../../../../img/app/widgetStyleRooms.png"  width="240" /> <img src="../../../../../img/app/widgetStyleRoom.png"  width="240" /> <img src="../../../../../img/app/widgetStyleScenarios.png"  width="240" />
@@ -159,6 +160,17 @@ En style Dynamique, ces pages changent aussi :
 - Touchez un message pour le lire en entier, le copier ou ouvrir les logs du plugin.
 - Un administrateur supprime un message en le glissant vers la gauche ou vers la droite, avec quelques secondes pour annuler. La corbeille de la barre du haut les supprime tous, après un curseur à glisser.
 - Le bouton de filtre de la barre du haut masque durablement les messages de certains plugins.
+
+### Timeline
+
+<img src="../../../../../img/app/widgetStyleTimeline.png"  width="240" /> <img src="../../../../../img/app/widgetStyleTimelineItem.png"  width="240" />
+
+- La carte du haut montre l'activité des dernières 24 heures, heure par heure. Touchez `Infos`, `Actions` ou `Scénarios`, ou le nom d'un dossier, pour n'afficher que ces événements, puis touchez à nouveau pour tout revoir.
+- Si une commande est utilisée par un de vos widgets, l'événement prend son icône et son état en toutes lettres : `Ouvert` plutôt que `1`. Sinon, la valeur envoyée par Jeedom est affichée telle quelle.
+- `× 9` sous une valeur : 9 événements de suite de la même commande ou du même scénario, regroupés sur une ligne qui montre le plus récent.
+- Touchez un événement pour revoir tout ce que la timeline garde de cette commande ou de ce scénario, et ouvrir son widget, son historique (si la commande est historisée) ou les logs du scénario (profil administrateur).
+
+Les commandes et les scénarios suivis, ainsi que leurs dossiers, se choisissent dans Jeedom, dans la configuration de chaque commande ou scénario. L'accès à la timeline s'active dans l'[équipement Jeedom Connect](/docs/documentation/plugin/equipment/add-equipment).
 
 ## Personnaliser les widgets dynamiques {#personnaliser}
 
