@@ -63,9 +63,39 @@ Toucher la vignette ou le haut de la carte ouvre l'agenda en pleine page. Touche
 
 Toucher un événement montre son horaire, son lieu, ses notes, sa répétition (« Toutes les semaines : mardi ») et ce que Jeedom fait **au début** et **à la fin** : commandes et scénarios.
 
+## Ajouter, modifier ou supprimer un événement {#edit}
+
+<img src="../../../../../img/app/calendarEdit.png"  width="240" />
+
+Ces boutons n'apparaissent que si l'utilisateur Jeedom connecté dans l'application est **administrateur**.
+
+- **Ajouter** : touchez **+** en bas de l'agenda. Dans les vues Jour, 3 jours et Semaine, vous pouvez aussi toucher une heure libre, puis le créneau qui s'affiche
+- **Modifier** : touchez l'événement, puis **Modifier**
+- **Supprimer** : touchez l'événement, puis **Supprimer**, et glissez pour confirmer
+
+Vous pouvez régler le titre, l'agenda, les dates et les heures, la répétition et sa date de fin, le lieu, les notes et la couleur.
+
+Pour un événement qui se répète, l'application demande ce que vous voulez changer :
+
+- **Cet événement** : seulement celui du jour choisi
+- **Celui-ci et les suivants** : les précédents ne changent pas
+- **Tous les événements**
+
+### Les actions de Jeedom
+
+Les commandes et scénarios lancés au début et à la fin d'un événement se règlent dans le plugin Agenda. L'application les montre et les conserve quand vous modifiez l'événement. Un événement créé dans l'application n'en a pas : ajoutez-les ensuite dans Jeedom.
+
+Si vous supprimez entièrement un événement en cours, ses actions de fin ne sont pas lancées.
+
+### Limites
+
+- Un événement qui se répète plusieurs fois par jour (toutes les heures par exemple) ne peut pas être changé pour une seule fois
+- « Le premier lundi du mois » n'est pas possible pour un événement qui se termine le lendemain
+- « Tous les mois » à une date fixe est proposé jusqu'au 28
+- Les dates qu'un événement reprend d'un autre agenda ne se changent que dans le plugin Agenda
+
 ## Bon à savoir
 
-- L'agenda s'affiche en lecture seule : les événements se créent et se modifient dans le plugin Agenda
 - Un événement qui va de 00:00 à 23:59 est affiché comme un événement sur toute la journée
 - Une modification faite dans Jeedom apparaît à l'ouverture de la page ou, sur une page de widgets, au bout de 15 minutes au plus
 - Sans connexion, le widget montre les derniers événements reçus
