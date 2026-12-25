@@ -1,7 +1,7 @@
 ---
 title: "Favoris"
 sidebar_label: "Favoris"
-sidebar_position: 9
+sidebar_position: 10
 description: "Affiche des widgets favoris"
 ---
 

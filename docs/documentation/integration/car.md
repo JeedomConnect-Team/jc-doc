@@ -56,6 +56,7 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Qualité de l'air | Niveau · mesure la plus mauvaise (« Dégradé · CO₂ 1080 ppm ») | Affichage seul |
 | Présence | Nom des personnes à la maison, « Tout le monde est là » ou « Maison vide » | Affichage seul |
 | Minuteur | En cours / En pause · minutes restantes | Affichage seul |
+| Agenda | Événement en cours et son heure de fin, ou le prochain | Affichage seul |
 | Compteur | Valeur et objectif | Affichage seul |
 | Porte, Fenêtre, PIR, Générique binaire, Température, Humidité, Luminosité, Puissance, Générique numérique / texte, Événement, composants Texte et Jauge | Valeur / état | Affichage seul |
 

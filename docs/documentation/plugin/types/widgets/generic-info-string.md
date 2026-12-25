@@ -1,7 +1,7 @@
 ---
 title: "Générique texte"
 sidebar_label: "Générique texte"
-sidebar_position: 17
+sidebar_position: 18
 description: "Widget générique pour afficher les infos d'une commande info texte (sous-type string)"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Fenêtre"
 sidebar_label: "Fenêtre"
-sidebar_position: 10
+sidebar_position: 11
 description: "Donne l'état ouvert/fermé d'une fenêtre"
 ---
 

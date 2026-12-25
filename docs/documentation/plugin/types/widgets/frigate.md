@@ -1,7 +1,7 @@
 ---
 title: "Caméra Frigate"
 sidebar_label: "Caméra Frigate"
-sidebar_position: 3
+sidebar_position: 4
 description: "Permet d'afficher le live et l'historique d'une caméra Frigate"
 ---
 

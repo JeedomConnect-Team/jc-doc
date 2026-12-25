@@ -1,7 +1,7 @@
 ---
 title: "Vanne / arrosage"
 sidebar_label: "Vanne / arrosage"
-sidebar_position: 60
+sidebar_position: 61
 description: "Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol"
 ---
 

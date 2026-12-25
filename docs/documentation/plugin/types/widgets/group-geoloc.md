@@ -1,7 +1,7 @@
 ---
 title: "Groupe de géolocalisation"
 sidebar_label: "Groupe de géolocalisation"
-sidebar_position: 23
+sidebar_position: 24
 description: "Permet d'afficher plusieurs géolocalisation sur une seule et même carte"
 ---
 

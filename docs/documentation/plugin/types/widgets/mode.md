@@ -1,7 +1,7 @@
 ---
 title: "Mode"
 sidebar_label: "Mode"
-sidebar_position: 42
+sidebar_position: 43
 description: "Affiche une liste de modes et permet de les sélectionner"
 ---
 

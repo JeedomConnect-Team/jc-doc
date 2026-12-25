@@ -1,7 +1,7 @@
 ---
 title: "Humidificateur"
 sidebar_label: "Humidificateur"
-sidebar_position: 30
+sidebar_position: 31
 description: "Gère un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes"
 ---
 

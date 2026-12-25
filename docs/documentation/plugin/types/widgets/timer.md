@@ -1,7 +1,7 @@
 ---
 title: "Minuteur"
 sidebar_label: "Minuteur"
-sidebar_position: 41
+sidebar_position: 42
 description: "Affiche et commande un minuteur ou un compte à rebours"
 ---
 

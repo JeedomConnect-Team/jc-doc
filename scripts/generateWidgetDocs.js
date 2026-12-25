@@ -43,7 +43,7 @@ const FAMILIES = [
   ['Historiques', ['history', 'group-history']],
   ['Localisation', ['geoloc', 'group-geoloc']],
   ['Résumés et favoris', ['widgets-summary', 'room', 'favorites']],
-  ['Autres', ['scenario', 'timer', 'appLauncher']],
+  ['Autres', ['scenario', 'calendar', 'timer', 'appLauncher']],
 ];
 
 const CATEGORY_LABELS = {
@@ -90,6 +90,8 @@ const byType = Object.fromEntries(config.widgets.map((w) => [w.type, w]));
 const imgTag = (w, size) => `<WidgetIcon type="${w.type}" name="${esc(w.name)}" size={${size}} />`;
 
 const optionType = (o) => {
+  // calendrier : on choisit des agendas, pas des commandes
+  if (o.options?.source === 'calendar') return "Liste d'agendas";
   let label = CATEGORY_LABELS[o.category] || o.category;
   if (o.category === 'cmd' || o.category === 'cmdList') {
     const parts = [o.type, o.subtype && (o.subtype in SUBTYPE_LABELS ? SUBTYPE_LABELS[o.subtype] : o.subtype)].filter(Boolean);

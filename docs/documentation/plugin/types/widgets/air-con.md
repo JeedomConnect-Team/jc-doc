@@ -1,7 +1,7 @@
 ---
 title: "Climatiseur"
 sidebar_label: "Climatiseur"
-sidebar_position: 5
+sidebar_position: 6
 description: "Gère un climatiseur"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Chauffe-eau"
 sidebar_label: "Chauffe-eau"
-sidebar_position: 4
+sidebar_position: 5
 description: "Gère un chauffe-eau ou un ballon d'eau chaude : température, chauffe, modes et consommation"
 ---
 

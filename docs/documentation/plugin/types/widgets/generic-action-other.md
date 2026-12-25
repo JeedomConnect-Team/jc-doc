@@ -1,7 +1,7 @@
 ---
 title: "Générique actions"
 sidebar_label: "Générique actions"
-sidebar_position: 11
+sidebar_position: 12
 description: "Permet des lancer des commandes action (de tous types)"
 ---
 

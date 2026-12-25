@@ -1,7 +1,7 @@
 ---
 title: "Alarme"
 sidebar_label: "Alarme"
-sidebar_position: 1
+sidebar_position: 2
 description: "Gère une alarme"
 ---
 

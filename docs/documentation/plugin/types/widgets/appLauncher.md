@@ -1,7 +1,7 @@
 ---
 title: "Lanceur d'application"
 sidebar_label: "Lanceur d'application"
-sidebar_position: 33
+sidebar_position: 34
 description: "Permet de lancer une application. !! Uniquement compatible Android !!"
 ---
 

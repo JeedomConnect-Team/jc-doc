@@ -1,7 +1,7 @@
 ---
 title: "Compteur"
 sidebar_label: "Compteur"
-sidebar_position: 6
+sidebar_position: 7
 description: "Affiche un compteur, avec un objectif et des boutons pour ajouter, enlever ou remettre à zéro"
 ---
 

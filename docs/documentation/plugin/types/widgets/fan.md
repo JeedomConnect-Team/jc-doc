@@ -1,7 +1,7 @@
 ---
 title: "Ventilation"
 sidebar_label: "Ventilation"
-sidebar_position: 61
+sidebar_position: 62
 description: "Gère un ventilateur ou une VMC : marche, vitesses, oscillation et modes"
 ---
 

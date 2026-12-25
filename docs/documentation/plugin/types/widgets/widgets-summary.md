@@ -1,7 +1,7 @@
 ---
 title: "Résumé"
 sidebar_label: "Résumé"
-sidebar_position: 51
+sidebar_position: 52
 description: "Affiche un résumé de plusieurs widgets"
 ---
 
