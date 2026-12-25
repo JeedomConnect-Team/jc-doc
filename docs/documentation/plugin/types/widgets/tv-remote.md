@@ -1,7 +1,7 @@
 ---
 title: "Télécommande"
 sidebar_label: "Télécommande"
-sidebar_position: 58
+sidebar_position: 59
 description: "Télécommande d'un téléviseur ou d'un boîtier : navigation, volume, chaînes, lecture et sources"
 ---
 

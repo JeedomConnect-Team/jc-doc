@@ -1,7 +1,7 @@
 ---
 title: "Serrure"
 sidebar_label: "Serrure"
-sidebar_position: 55
+sidebar_position: 56
 description: "Gère une serrure connectée"
 ---
 

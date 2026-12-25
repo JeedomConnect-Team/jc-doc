@@ -200,6 +200,7 @@ Cliquez sur un widget pour accéder à sa page détaillée (options, commandes a
 |:---:|---|---|
 | <WidgetIcon type="scenario" name="Scénario" size={32} /> | [Scénario](./scenario.md) | Gestion d'un scénario |
 | <WidgetIcon type="calendar" name="Agenda" size={32} /> | [Agenda](./calendar.md) | Montre les événements d'un ou plusieurs agendas du plugin Agenda |
+| <WidgetIcon type="robot" name="Robot" size={32} /> | [Robot](./robot.md) | Gère un robot aspirateur ou un robot tondeuse : état, batterie, démarrage, retour à la base, pièces et programmes |
 | <WidgetIcon type="timer" name="Minuteur" size={32} /> | [Minuteur](./timer.md) | Affiche et commande un minuteur ou un compte à rebours |
 | <WidgetIcon type="appLauncher" name="Lanceur d'application" size={32} /> | [Lanceur d'application](./appLauncher.md) | Permet de lancer une application. !! Uniquement compatible Android !! |
 

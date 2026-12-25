@@ -43,7 +43,7 @@ const FAMILIES = [
   ['Historiques', ['history', 'group-history']],
   ['Localisation', ['geoloc', 'group-geoloc']],
   ['Résumés et favoris', ['widgets-summary', 'room', 'favorites']],
-  ['Autres', ['scenario', 'calendar', 'timer', 'appLauncher']],
+  ['Autres', ['scenario', 'calendar', 'robot', 'timer', 'appLauncher']],
 ];
 
 const CATEGORY_LABELS = {

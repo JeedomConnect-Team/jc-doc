@@ -17,7 +17,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Pages Pièces, Scénarios, Batteries, Santé, Plugins, Messages, Timeline et détails d'un widget redessinées pour ce style. Les pages [Batteries](/docs/documentation/app/preferences/interface/widgetStyle#batteries), [Santé](/docs/documentation/app/preferences/interface/widgetStyle#santé) et [Plugins](/docs/documentation/app/preferences/interface/widgetStyle#plugins) montrent d'abord ce qui est à surveiller ou à mettre à jour, et la page [Messages](/docs/documentation/app/preferences/interface/widgetStyle#messages) range les messages par jour, avec un filtre par plugin. La page [Timeline](/docs/documentation/app/preferences/interface/widgetStyle#timeline) montre l'activité des dernières 24 heures et reprend l'icône et l'état de vos widgets
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
 
-**16 nouveaux widgets**
+**17 nouveaux widgets**
 
 - [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
 - [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
@@ -35,8 +35,9 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - [Compteur](/docs/documentation/plugin/types/widgets/counter) : ajouter, enlever, remettre à zéro, avec un objectif
 - [Télécommande](/docs/documentation/plugin/types/widgets/tv-remote) : navigation, volume, chaînes, lecture, clavier numérique et raccourcis
 - [Agenda](/docs/documentation/plugin/types/widgets/calendar) : les événements du plugin Agenda de Jeedom, avec plusieurs agendas dans un même widget, et une page complète : planning, jour, 3 jours, semaine, mois et détail de chaque événement. Les administrateurs peuvent y ajouter, modifier et supprimer des événements
-- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles ; pour l'énergie : les puissances du moment ; pour Tempo : les couleurs et la période en cours ; pour la ventilation, le chauffe-eau, l'humidificateur, la vanne et la télécommande : marche / arrêt seulement ; pour la qualité de l'air, la présence, le minuteur et le compteur : affichage seul ; pour l'agenda : l'événement en cours ou le prochain). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
-- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage), une température (météo), une puissance (énergie), un texte (Tempo, agenda) ou, pour les autres, un interrupteur ou une simple valeur
+- [Robot](/docs/documentation/plugin/types/widgets/robot) aspirateur ou tondeuse : état, batterie, démarrer, mettre en pause, renvoyer à la base, localiser, pièces, programmes et modes, avec le robot qui se déplace dans la grande vue
+- Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles ; pour l'énergie : les puissances du moment ; pour Tempo : les couleurs et la période en cours ; pour la ventilation, le chauffe-eau, l'humidificateur, la vanne et la télécommande : marche / arrêt seulement ; pour le robot : démarrer et retour à la base ; pour la qualité de l'air, la présence, le minuteur et le compteur : affichage seul ; pour l'agenda : l'événement en cours ou le prochain). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
+- Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage), une température (météo), une puissance (énergie), un texte (Tempo, agenda, robot) ou, pour les autres, un interrupteur ou une simple valeur
 
 **Volet : store à lamelles**
 

@@ -40,6 +40,7 @@ Ce que fait un appui sur une tuile dépend du type de widget :
 | Chauffe-eau | Température · Chauffe / En veille / Arrêté | Allume ou éteint, dans les mêmes conditions |
 | Humidificateur | Humidité · état, ou réservoir vide / plein | Allume ou éteint, dans les mêmes conditions |
 | Vanne / arrosage | Ouverte / Fermée | Ouvre ou ferme, dans les mêmes conditions |
+| Robot | Ce qu'il fait et sa batterie (« Nettoie · 74 % ») | Démarre le robot, ou le renvoie à sa base s'il travaille |
 | Télécommande | Source · chaîne, ou Eteint | Allume ou éteint, dans les mêmes conditions |
 | Volet | Position (« 45 % ») ou Ouvert / Fermé | Monter / Stop / Descendre, et 0 / 50 / 100 % si le volet a une commande de position |
 | Mode, Liste de choix | Mode / choix actif | Liste des modes / choix, l'actif coché |
