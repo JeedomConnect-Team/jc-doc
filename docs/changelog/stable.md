@@ -58,6 +58,11 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Préférences → Voiture : comme sur la page du plugin depuis la 1.31.2, un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, et la recherche trouve aussi un widget par son ID
 - Voiture et contrôles d'appareils Android : le widget Générique Switch affiche ses textes « Texte 0 » / « Texte 1 » au lieu de ON / OFF
 
+**Caméras**
+
+- Fix flux vidéo optimisé (go2rtc) : quand le flux ne répondait pas, le chargement pouvait tourner sans fin. Les snapshots s'affichent maintenant au bout d'une trentaine de secondes, si le widget a une URL de snapshot
+- Fix flux sans go2rtc : un nom d'utilisateur ou un mot de passe contenant un caractère spécial (`@`, `#`, `/`, `?`, `:`...) pouvait empêcher la lecture
+
 ## Version 1.31.2 (21/12/2026)
 
 Plugin uniquement : l'application reste en 1.31.0.
