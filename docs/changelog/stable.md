@@ -63,6 +63,12 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix flux vidéo optimisé (go2rtc) : quand le flux ne répondait pas, le chargement pouvait tourner sans fin. Les snapshots s'affichent maintenant au bout d'une trentaine de secondes, si le widget a une URL de snapshot
 - Fix flux sans go2rtc : un nom d'utilisateur ou un mot de passe contenant un caractère spécial (`@`, `#`, `/`, `?`, `:`...) pouvait empêcher la lecture
 
+**Informations et menus**
+
+- Fix valeurs : avec un réseau lent, l'ancienne valeur d'une commande pouvait remplacer la nouvelle et rester affichée jusqu'au changement suivant
+- Fix résumés de pièces : ils pouvaient garder leurs anciennes valeurs quand beaucoup d'informations changeaient en même temps dans Jeedom
+- Fix menus du bas affichés à gauche : leur condition de visibilité n'était pas prise en compte
+
 ## Version 1.31.2 (21/12/2026)
 
 Plugin uniquement : l'application reste en 1.31.0.
