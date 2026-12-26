@@ -68,6 +68,8 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix valeurs : avec un réseau lent, l'ancienne valeur d'une commande pouvait remplacer la nouvelle et rester affichée jusqu'au changement suivant
 - Fix résumés de pièces : ils pouvaient garder leurs anciennes valeurs quand beaucoup d'informations changeaient en même temps dans Jeedom
 - Fix menus du bas affichés à gauche : leur condition de visibilité n'était pas prise en compte
+- Fix boutons de la barre du haut : l'ordre choisi était perdu en rouvrant la page de réglage ou en activant la reconnaissance vocale
+- Fix rechargement automatique des données : le choix « Jamais » n'était pas conservé au redémarrage
 
 **Widgets et éditeur**
 
@@ -79,6 +81,11 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix affichage : historique de l'alarme absent de sa page de détails, « Ouvert (NaN%) » sur un volet sans position, sous-titres du thermostat (température extérieure, temps écoulé) et de la climatisation
 - Fix éditeur de conditions : modifier une condition pouvait en changer une autre qui lui ressemble, et le texte saisi était perdu en revenant du choix d'une commande
 - Fix éditeur : couleur prise d'une commande perdue à la validation, couleur d'une icône impossible à retirer, minimum, maximum et unité d'une commande impossibles à vider, commandes en double supprimées ensemble dans une liste
+- Fix programmations (plugin) : après avoir changé la commande du déclencheur, la programmation se déclenchait encore sur l'ancienne commande
+
+**Sécurité**
+
+- Widget Web View : les identifiants de Jeedom pouvaient être ajoutés à l'adresse d'un autre serveur, si l'adresse de la page contenait `index.php` et commençait comme celle de Jeedom (par exemple `http://192.168.1.30` avec un Jeedom en `http://192.168.1.3`), ou si la page passait par le tunnel. Ils ne sont plus envoyés qu'à Jeedom
 
 **Journal de l'application**
 
