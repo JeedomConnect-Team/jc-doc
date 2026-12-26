@@ -69,6 +69,21 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix résumés de pièces : ils pouvaient garder leurs anciennes valeurs quand beaucoup d'informations changeaient en même temps dans Jeedom
 - Fix menus du bas affichés à gauche : leur condition de visibilité n'était pas prise en compte
 
+**Widgets et éditeur**
+
+- Fix plusieurs Jeedom : les actions d'un composant Bouton ou d'un membre de résumé venant d'un autre Jeedom étaient envoyées au Jeedom affiché
+- Fix fermeture de l'application avec un groupe dont un widget n'a pas de commande d'état, une lumière sans commande d'intensité, une action de type curseur sans valeur prédéfinie, ou le « Choix » d'une commande liste déjà enregistrée
+- Fix curseur dont l'information est inversée : la valeur envoyée n'était pas la bonne
+- Fix message : quand la commande demande une confirmation, le message n'était pas envoyé depuis la fenêtre de saisie
+- Fix groupe de lumières : il pouvait rester affiché allumé juste après l'extinction
+- Fix affichage : historique de l'alarme absent de sa page de détails, « Ouvert (NaN%) » sur un volet sans position, sous-titres du thermostat (température extérieure, temps écoulé) et de la climatisation
+- Fix éditeur de conditions : modifier une condition pouvait en changer une autre qui lui ressemble, et le texte saisi était perdu en revenant du choix d'une commande
+- Fix éditeur : couleur prise d'une commande perdue à la validation, couleur d'une icône impossible à retirer, minimum, maximum et unité d'une commande impossibles à vider, commandes en double supprimées ensemble dans une liste
+
+**Journal de l'application**
+
+- Les clés et les mots de passe n'y sont plus écrits. Un journal enregistré avec une version précédente peut encore en contenir : effacez-le avant d'en partager un nouveau
+
 ## Version 1.31.2 (21/12/2026)
 
 Plugin uniquement : l'application reste en 1.31.0.
