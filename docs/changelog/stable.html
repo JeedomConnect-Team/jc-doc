@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.7.0">
 <title data-rh="true">Changelog | Jeedom Connect</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" name="twitter:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" property="og:url" content="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><meta data-rh="true" property="og:locale" content="fr"><meta data-rh="true" name="docusaurus_locale" content="fr"><meta data-rh="true" name="docsearch:language" content="fr"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Changelog | Jeedom Connect"><meta data-rh="true" name="description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><meta data-rh="true" property="og:description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><link data-rh="true" rel="icon" href="/jc-doc/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="fr"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="x-default"><link rel="stylesheet" href="/jc-doc/assets/css/styles.d1a0382b.css">
-<script src="/jc-doc/assets/js/runtime~main.cafd59ff.js" defer="defer"></script>
+<script src="/jc-doc/assets/js/runtime~main.0882798a.js" defer="defer"></script>
 <script src="/jc-doc/assets/js/main.e2d97248.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -69,6 +69,21 @@
 <li>Fix valeurs : avec un réseau lent, l&#x27;ancienne valeur d&#x27;une commande pouvait remplacer la nouvelle et rester affichée jusqu&#x27;au changement suivant</li>
 <li>Fix résumés de pièces : ils pouvaient garder leurs anciennes valeurs quand beaucoup d&#x27;informations changeaient en même temps dans Jeedom</li>
 <li>Fix menus du bas affichés à gauche : leur condition de visibilité n&#x27;était pas prise en compte</li>
+</ul>
+<p><strong>Widgets et éditeur</strong></p>
+<ul>
+<li>Fix plusieurs Jeedom : les actions d&#x27;un composant Bouton ou d&#x27;un membre de résumé venant d&#x27;un autre Jeedom étaient envoyées au Jeedom affiché</li>
+<li>Fix fermeture de l&#x27;application avec un groupe dont un widget n&#x27;a pas de commande d&#x27;état, une lumière sans commande d&#x27;intensité, une action de type curseur sans valeur prédéfinie, ou le « Choix » d&#x27;une commande liste déjà enregistrée</li>
+<li>Fix curseur dont l&#x27;information est inversée : la valeur envoyée n&#x27;était pas la bonne</li>
+<li>Fix message : quand la commande demande une confirmation, le message n&#x27;était pas envoyé depuis la fenêtre de saisie</li>
+<li>Fix groupe de lumières : il pouvait rester affiché allumé juste après l&#x27;extinction</li>
+<li>Fix affichage : historique de l&#x27;alarme absent de sa page de détails, « Ouvert (NaN%) » sur un volet sans position, sous-titres du thermostat (température extérieure, temps écoulé) et de la climatisation</li>
+<li>Fix éditeur de conditions : modifier une condition pouvait en changer une autre qui lui ressemble, et le texte saisi était perdu en revenant du choix d&#x27;une commande</li>
+<li>Fix éditeur : couleur prise d&#x27;une commande perdue à la validation, couleur d&#x27;une icône impossible à retirer, minimum, maximum et unité d&#x27;une commande impossibles à vider, commandes en double supprimées ensemble dans une liste</li>
+</ul>
+<p><strong>Journal de l&#x27;application</strong></p>
+<ul>
+<li>Les clés et les mots de passe n&#x27;y sont plus écrits. Un journal enregistré avec une version précédente peut encore en contenir : effacez-le avant d&#x27;en partager un nouveau</li>
 </ul>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="version-1312-21122026">Version 1.31.2 (21/12/2026)<a href="#version-1312-21122026" class="hash-link" aria-label="Lien direct vers Version 1.31.2 (21/12/2026)" title="Lien direct vers Version 1.31.2 (21/12/2026)">​</a></h2>
 <p>Plugin uniquement : l&#x27;application reste en 1.31.0.</p>
