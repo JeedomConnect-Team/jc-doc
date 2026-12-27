@@ -57,6 +57,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 - Préférences → Voiture : comme sur la page du plugin depuis la 1.31.2, un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, et la recherche trouve aussi un widget par son ID
 - Voiture et contrôles d'appareils Android : le widget Générique Switch affiche ses textes « Texte 0 » / « Texte 1 » au lieu de ON / OFF
+- Fix voiture : un changement d'état pouvait ne pas s'afficher si l'écran était touché au même moment. Voitures avec Android intégré : la connexion manuelle est proposée quand le service d'association par QR code ne répond pas (le chargement tournait sans fin), et une erreur de connexion s'affiche clairement, sans effacer l'adresse saisie
 
 **Caméras**
 
