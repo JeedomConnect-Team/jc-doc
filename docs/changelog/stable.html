@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.7.0">
 <title data-rh="true">Changelog | Jeedom Connect</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" name="twitter:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" property="og:url" content="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><meta data-rh="true" property="og:locale" content="fr"><meta data-rh="true" name="docusaurus_locale" content="fr"><meta data-rh="true" name="docsearch:language" content="fr"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Changelog | Jeedom Connect"><meta data-rh="true" name="description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><meta data-rh="true" property="og:description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><link data-rh="true" rel="icon" href="/jc-doc/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="fr"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="x-default"><link rel="stylesheet" href="/jc-doc/assets/css/styles.d1a0382b.css">
-<script src="/jc-doc/assets/js/runtime~main.df00c494.js" defer="defer"></script>
+<script src="/jc-doc/assets/js/runtime~main.82c4b05c.js" defer="defer"></script>
 <script src="/jc-doc/assets/js/main.e2d97248.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -74,6 +74,7 @@
 </ul>
 <p><strong>Widgets et éditeur</strong></p>
 <ul>
+<li>Fix commandes envoyées plusieurs fois : quand Jeedom tardait à répondre, une commande lancée depuis une notification, un raccourci, une tuile, les contrôles d&#x27;appareils ou la voiture pouvait être exécutée deux fois ou plus (un portail à impulsion qui s&#x27;ouvre puis se referme)</li>
 <li>Fix plusieurs Jeedom : les actions d&#x27;un composant Bouton ou d&#x27;un membre de résumé venant d&#x27;un autre Jeedom étaient envoyées au Jeedom affiché</li>
 <li>Fix fermeture de l&#x27;application avec un groupe dont un widget n&#x27;a pas de commande d&#x27;état, une lumière sans commande d&#x27;intensité, une action de type curseur sans valeur prédéfinie, ou le « Choix » d&#x27;une commande liste déjà enregistrée</li>
 <li>Fix curseur dont l&#x27;information est inversée : la valeur envoyée n&#x27;était pas la bonne</li>
