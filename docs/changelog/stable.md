@@ -71,6 +71,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix menus du bas affichés à gauche : leur condition de visibilité n'était pas prise en compte
 - Fix boutons de la barre du haut : l'ordre choisi était perdu en rouvrant la page de réglage ou en activant la reconnaissance vocale
 - Fix rechargement automatique des données : le choix « Jamais » n'était pas conservé au redémarrage
+- iPhone : plus de notification « title / body » quand une question a reçu sa réponse sur un autre téléphone, qu'une notification est retirée ou que les réglages de notifications changent
 
 **Widgets et éditeur**
 
