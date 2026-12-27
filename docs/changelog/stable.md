@@ -81,6 +81,9 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix affichage : historique de l'alarme absent de sa page de détails, « Ouvert (NaN%) » sur un volet sans position, sous-titres du thermostat (température extérieure, temps écoulé) et de la climatisation
 - Fix éditeur de conditions : modifier une condition pouvait en changer une autre qui lui ressemble, et le texte saisi était perdu en revenant du choix d'une commande
 - Fix éditeur : couleur prise d'une commande perdue à la validation, couleur d'une icône impossible à retirer, minimum, maximum et unité d'une commande impossibles à vider, commandes en double supprimées ensemble dans une liste
+- Fix éditeur des menus et des pages : un menu ou un élément supprimé revenait si l'ordre était changé avant d'enregistrer
+- Fix éditeur des menus, des pages et des résumés : modifier un élément après l'avoir déplacé pouvait en remplacer un autre
+- Fix grille avancée avec plusieurs sessions : réinitialiser la disposition d'un menu, ou la modifier depuis l'appui long sur ce menu, n'avait pas d'effet dans une autre session que celle par défaut
 - Fix programmations (plugin) : après avoir changé la commande du déclencheur, la programmation se déclenchait encore sur l'ancienne commande
 
 **Sécurité**
