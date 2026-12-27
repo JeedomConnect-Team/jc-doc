@@ -73,6 +73,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 **Widgets et éditeur**
 
+- Fix commandes envoyées plusieurs fois : quand Jeedom tardait à répondre, une commande lancée depuis une notification, un raccourci, une tuile, les contrôles d'appareils ou la voiture pouvait être exécutée deux fois ou plus (un portail à impulsion qui s'ouvre puis se referme)
 - Fix plusieurs Jeedom : les actions d'un composant Bouton ou d'un membre de résumé venant d'un autre Jeedom étaient envoyées au Jeedom affiché
 - Fix fermeture de l'application avec un groupe dont un widget n'a pas de commande d'état, une lumière sans commande d'intensité, une action de type curseur sans valeur prédéfinie, ou le « Choix » d'une commande liste déjà enregistrée
 - Fix curseur dont l'information est inversée : la valeur envoyée n'était pas la bonne
