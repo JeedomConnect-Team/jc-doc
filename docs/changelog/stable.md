@@ -233,7 +233,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - Fix erreur à l'ouverture des accordéons
 - Fix textes incomplets dans les traductions catalane et espagnole
 - Fix boutons des fenêtres de dialogue coupés sur les petits écrans (iPhone SE)
-- Passage à React Native 0.88 et mise à jour des dépendances
+- Mise à jour du moteur d'affichage et des dépendances
 
 ## Version 1.30.0 (12/10/2026)
 
@@ -1010,7 +1010,7 @@ fix mineur liens / documentation
   - Nouvelles commandes action pour gérer les préférences de l'application depuis Jeedom (pour l'instant tracking, recharger les données)
   - Options de personnalisations des vues résumés de widgets
   - Mise en place du DeepLink (pour intéractions avec d'autres applis comme Tasker)
-  - Mise à jour de (presque) toutes les libs de l'appli, et passage à React Native 0.65.1 (dont le moteur JS Hermes 20 à 30% plus rapide sur iOS)
+  - Mise à jour de (presque) toutes les libs de l'appli, et nouvelle version du moteur d'affichage (20 à 30% plus rapide sur iOS)
   - Les commandes `Lancer App`, `Afficher page` et `Pop-Up` ne prennent plus en compte qu'un seul champ dans les scénarios (anciennement `message`). Si jamais vous utilisiez le champs `Titre` il convient de modifier légèrement votre scénario pour basculer les informations dans le champ `message`. (Si la modif a lieu après la maj du plugin, il convient de supprimer l'action et de la re-créer dans le scénario).
   - Ajout d'un délai possible entre deux authentifications
   - Ajout de la commande `Modifier Préférences Appli` : permet de modifier certaines options de votre application. Faites un choix dans la liste déroulante, puis indiquez la valeur à mettre si nécessaire : `ON`, `OFF`, `MARCHE`, `ARRET`

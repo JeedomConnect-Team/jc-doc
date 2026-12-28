@@ -23,11 +23,11 @@ const FeatureList = [
     ),
   },
   {
-    title: 'Propulsé par React Native',
-    Svg: require('@site/static/img/rn-card.svg').default,
+    title: 'Sur tous vos appareils',
+    Svg: require('@site/static/img/platforms-card.svg').default,
     description: (
       <>
-        L'application est dévelopée avec le framework React Native, et utilise les dernières technologies en matière de développement mobile.
+        Retrouvez la même application sur vos téléphones, vos tablettes et vos ordinateurs : Android, iOS, Windows, macOS et Linux.
       </>
     ),
   },
