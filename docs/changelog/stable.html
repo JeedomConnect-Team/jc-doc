@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.7.0">
 <title data-rh="true">Changelog | Jeedom Connect</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" name="twitter:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" property="og:url" content="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><meta data-rh="true" property="og:locale" content="fr"><meta data-rh="true" name="docusaurus_locale" content="fr"><meta data-rh="true" name="docsearch:language" content="fr"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Changelog | Jeedom Connect"><meta data-rh="true" name="description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><meta data-rh="true" property="og:description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><link data-rh="true" rel="icon" href="/jc-doc/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="fr"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="x-default"><link rel="stylesheet" href="/jc-doc/assets/css/styles.d1a0382b.css">
-<script src="/jc-doc/assets/js/runtime~main.c6580fe7.js" defer="defer"></script>
+<script src="/jc-doc/assets/js/runtime~main.0624d6ad.js" defer="defer"></script>
 <script src="/jc-doc/assets/js/main.e2d97248.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -227,7 +227,7 @@
 <li>Fix erreur à l&#x27;ouverture des accordéons</li>
 <li>Fix textes incomplets dans les traductions catalane et espagnole</li>
 <li>Fix boutons des fenêtres de dialogue coupés sur les petits écrans (iPhone SE)</li>
-<li>Passage à React Native 0.88 et mise à jour des dépendances</li>
+<li>Mise à jour du moteur d&#x27;affichage et des dépendances</li>
 </ul>
 <h2 class="anchor anchorWithStickyNavbar_LWe7" id="version-1300-12102026">Version 1.30.0 (12/10/2026)<a href="#version-1300-12102026" class="hash-link" aria-label="Lien direct vers Version 1.30.0 (12/10/2026)" title="Lien direct vers Version 1.30.0 (12/10/2026)">​</a></h2>
 <p>Plugin et application : mettez à jour les deux.</p>
@@ -1235,7 +1235,7 @@ fix mineur liens / documentation</p>
 <li>Nouvelles commandes action pour gérer les préférences de l&#x27;application depuis Jeedom (pour l&#x27;instant tracking, recharger les données)</li>
 <li>Options de personnalisations des vues résumés de widgets</li>
 <li>Mise en place du DeepLink (pour intéractions avec d&#x27;autres applis comme Tasker)</li>
-<li>Mise à jour de (presque) toutes les libs de l&#x27;appli, et passage à React Native 0.65.1 (dont le moteur JS Hermes 20 à 30% plus rapide sur iOS)</li>
+<li>Mise à jour de (presque) toutes les libs de l&#x27;appli, et nouvelle version du moteur d&#x27;affichage (20 à 30% plus rapide sur iOS)</li>
 <li>Les commandes <code>Lancer App</code>, <code>Afficher page</code> et <code>Pop-Up</code> ne prennent plus en compte qu&#x27;un seul champ dans les scénarios (anciennement <code>message</code>). Si jamais vous utilisiez le champs <code>Titre</code> il convient de modifier légèrement votre scénario pour basculer les informations dans le champ <code>message</code>. (Si la modif a lieu après la maj du plugin, il convient de supprimer l&#x27;action et de la re-créer dans le scénario).</li>
 <li>Ajout d&#x27;un délai possible entre deux authentifications</li>
 <li>Ajout de la commande <code>Modifier Préférences Appli</code> : permet de modifier certaines options de votre application. Faites un choix dans la liste déroulante, puis indiquez la valeur à mettre si nécessaire : <code>ON</code>, <code>OFF</code>, <code>MARCHE</code>, <code>ARRET</code></li>
