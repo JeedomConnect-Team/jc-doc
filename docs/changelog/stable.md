@@ -115,6 +115,10 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix grille avancée : un widget masqué par sa condition garde sa place, et un nouveau groupe prend la bonne hauteur
 - Et une centaine d'autres petites corrections dans l'éditeur, les historiques, les cartes, les raccourcis, la sauvegarde et le style Classique
 
+**Géolocalisation**
+
+- Android, version Play Store : l'option « Précision geofencing élevée » est retirée, Google n'acceptant plus ce fonctionnement à partir de janvier 2027. Pour des zones plus réactives, activez le tracking ([plus d'infos](/docs/documentation/integration/geoloc#geofencingTracking))
+
 **Sécurité**
 
 - Widget Web View : les identifiants de Jeedom pouvaient être ajoutés à l'adresse d'un autre serveur, si l'adresse de la page contenait `index.php` et commençait comme celle de Jeedom (par exemple `http://192.168.1.30` avec un Jeedom en `http://192.168.1.3`), ou si la page passait par le tunnel. Ils ne sont plus envoyés qu'à Jeedom
