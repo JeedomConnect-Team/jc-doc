@@ -80,6 +80,8 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix question : elle n'est plus marquée répondue quand la réponse n'a pas pu être envoyée
 - Mot-clé vocal : meilleure détection. Le réglage de la sensibilité agissait à l'envers : vérifiez-le après la mise à jour
 - Service Android, version GitHub : les SMS longs sont envoyés et reçus en entier, et les permissions nécessaires sont demandées
+- Service Android : les déclencheurs « Démarrage de l'appareil » et « SMS reçu » suivent maintenant leur interrupteur. Ils étaient toujours actifs : ils sont activés après la mise à jour si vous utilisez déjà le service
+- Android, page Actions : la « Commande shell » envoyée par Jeedom peut être interdite, comme les autres actions
 - Fix menus modifiés pendant une courte coupure du réseau : le changement n'arrivait qu'à la connexion suivante
 - Fix commande « Volume » du téléphone (plugin) : la valeur 0 était refusée
 
@@ -102,13 +104,21 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix groupes (plugin) : un groupe ajouté pouvait prendre la même place que l'élément suivant, et un groupe supprimé laissait ses widgets dans la configuration
 - Fix textes en HTML : balises oubliées, images, liens et listes sont bien affichés, aussi dans le style Dynamique
 - Fix conditions et textes contenant une commande : une valeur avec un guillemet ou un `$` faussait le résultat, et une valeur pas encore reçue s'affichait « null »
+- Fix conditions : une boucle sans fin ne bloque plus l'application, et une variable créée dans une condition ne change plus le résultat des autres
+- Fix badges : une valeur texte peut être comparée sans guillemets dans la condition d'une couleur
+- Fix textes en HTML : les tailles en `em` ou en `%` et les titres suivent la taille du texte choisie dans le widget. Un texte qui les utilise peut changer de taille
+- Fix noms et textes calculés par erreur : un widget nommé « Volets = 45 » s'affichait « 45 », et une date « 2026-12-27 » s'affichait « 1987 ». Les calculs comme `#1# * 2` marchent toujours
+- Sur tablette, les fenêtres ne prennent plus toute la largeur de l'écran
 - Fix fermeture de l'application avec un thermostat sans mode, un widget image sans adresse, une carte de groupe sans position ou une programmation au format peu courant
+- Fix états : une prise à 0 W n'est plus montrée en marche, un volet dont la position n'est pas encore connue n'est plus compté fermé dans son groupe, et une valeur de 0 est bien écrite dans les sous-titres des portes, fenêtres, détecteurs et portails
+- Générique binaire : le sous-titre « Temps écoulé » donne aussi l'état, et un groupe dit « Activé / Désactivé » au lieu de « Ouvert / Fermé »
 - Fix grille avancée : un widget masqué par sa condition garde sa place, et un nouveau groupe prend la bonne hauteur
 - Et une centaine d'autres petites corrections dans l'éditeur, les historiques, les cartes, les raccourcis, la sauvegarde et le style Classique
 
 **Sécurité**
 
 - Widget Web View : les identifiants de Jeedom pouvaient être ajoutés à l'adresse d'un autre serveur, si l'adresse de la page contenait `index.php` et commençait comme celle de Jeedom (par exemple `http://192.168.1.30` avec un Jeedom en `http://192.168.1.3`), ou si la page passait par le tunnel. Ils ne sont plus envoyés qu'à Jeedom
+- Session protégée : elle le reste quand la clé API de l'équipement change
 
 **Journal de l'application**
 
