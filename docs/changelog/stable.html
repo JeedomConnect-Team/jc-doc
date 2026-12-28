@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.7.0">
 <title data-rh="true">Changelog | Jeedom Connect</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" name="twitter:image" content="https://jeedomconnect-team.github.io/jc-doc/img/social-card.png"><meta data-rh="true" property="og:url" content="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><meta data-rh="true" property="og:locale" content="fr"><meta data-rh="true" name="docusaurus_locale" content="fr"><meta data-rh="true" name="docsearch:language" content="fr"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Changelog | Jeedom Connect"><meta data-rh="true" name="description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><meta data-rh="true" property="og:description" content="Vérifiez d&#x27;abord que l&#x27;application et le plugin sont à jour, tous les deux dans leur dernière version."><link data-rh="true" rel="icon" href="/jc-doc/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="fr"><link data-rh="true" rel="alternate" href="https://jeedomconnect-team.github.io/jc-doc/docs/changelog/stable" hreflang="x-default"><link rel="stylesheet" href="/jc-doc/assets/css/styles.d1a0382b.css">
-<script src="/jc-doc/assets/js/runtime~main.a08d4182.js" defer="defer"></script>
+<script src="/jc-doc/assets/js/runtime~main.02b7de1d.js" defer="defer"></script>
 <script src="/jc-doc/assets/js/main.e2d97248.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -67,6 +67,7 @@
 <ul>
 <li>Fix flux vidéo optimisé (go2rtc) : quand le flux ne répondait pas, le chargement pouvait tourner sans fin. Les snapshots s&#x27;affichent maintenant au bout d&#x27;une trentaine de secondes, si le widget a une URL de snapshot</li>
 <li>Fix flux sans go2rtc : un nom d&#x27;utilisateur ou un mot de passe contenant un caractère spécial (<code>@</code>, <code>#</code>, <code>/</code>, <code>?</code>, <code>:</code>...) pouvait empêcher la lecture</li>
+<li>Fix plusieurs caméras : la place libérée par une caméra est donnée à celle qui attend, et une caméra ne démarre plus deux fois</li>
 </ul>
 <p><strong>Informations et menus</strong></p>
 <ul>
@@ -76,6 +77,14 @@
 <li>Fix boutons de la barre du haut : l&#x27;ordre choisi était perdu en rouvrant la page de réglage ou en activant la reconnaissance vocale</li>
 <li>Fix rechargement automatique des données : le choix « Jamais » n&#x27;était pas conservé au redémarrage</li>
 <li>iPhone : plus de notification « title / body » quand une question a reçu sa réponse sur un autre téléphone, qu&#x27;une notification est retirée ou que les réglages de notifications changent</li>
+<li>Fix notifications avec plusieurs Jeedom : les réglages et les notifications d&#x27;un Jeedom ne se mélangent plus avec ceux d&#x27;un autre</li>
+<li>Fix question : elle n&#x27;est plus marquée répondue quand la réponse n&#x27;a pas pu être envoyée</li>
+<li>Mot-clé vocal : meilleure détection. Le réglage de la sensibilité agissait à l&#x27;envers : vérifiez-le après la mise à jour</li>
+<li>Service Android, version GitHub : les SMS longs sont envoyés et reçus en entier, et les permissions nécessaires sont demandées</li>
+<li>Service Android : les déclencheurs « Démarrage de l&#x27;appareil » et « SMS reçu » suivent maintenant leur interrupteur. Ils étaient toujours actifs : ils sont activés après la mise à jour si vous utilisez déjà le service</li>
+<li>Android, page Actions : la « Commande shell » envoyée par Jeedom peut être interdite, comme les autres actions</li>
+<li>Fix menus modifiés pendant une courte coupure du réseau : le changement n&#x27;arrivait qu&#x27;à la connexion suivante</li>
+<li>Fix commande « Volume » du téléphone (plugin) : la valeur 0 était refusée</li>
 </ul>
 <p><strong>Widgets et éditeur</strong></p>
 <ul>
@@ -92,10 +101,25 @@
 <li>Fix éditeur des menus, des pages et des résumés : modifier un élément après l&#x27;avoir déplacé pouvait en remplacer un autre</li>
 <li>Fix grille avancée avec plusieurs sessions : réinitialiser la disposition d&#x27;un menu, ou la modifier depuis l&#x27;appui long sur ce menu, n&#x27;avait pas d&#x27;effet dans une autre session que celle par défaut</li>
 <li>Fix programmations (plugin) : après avoir changé la commande du déclencheur, la programmation se déclenchait encore sur l&#x27;ancienne commande</li>
+<li>Fix programmations (plugin) : une condition sans commande était annoncée comme enregistrée, elle est maintenant refusée avec un message</li>
+<li>Fix groupes (plugin) : un groupe ajouté pouvait prendre la même place que l&#x27;élément suivant, et un groupe supprimé laissait ses widgets dans la configuration</li>
+<li>Fix textes en HTML : balises oubliées, images, liens et listes sont bien affichés, aussi dans le style Dynamique</li>
+<li>Fix conditions et textes contenant une commande : une valeur avec un guillemet ou un <code>$</code> faussait le résultat, et une valeur pas encore reçue s&#x27;affichait « null »</li>
+<li>Fix conditions : une boucle sans fin ne bloque plus l&#x27;application, et une variable créée dans une condition ne change plus le résultat des autres</li>
+<li>Fix badges : une valeur texte peut être comparée sans guillemets dans la condition d&#x27;une couleur</li>
+<li>Fix textes en HTML : les tailles en <code>em</code> ou en <code>%</code> et les titres suivent la taille du texte choisie dans le widget. Un texte qui les utilise peut changer de taille</li>
+<li>Fix noms et textes calculés par erreur : un widget nommé « Volets = 45 » s&#x27;affichait « 45 », et une date « 2026-12-27 » s&#x27;affichait « 1987 ». Les calculs comme <code>#1# * 2</code> marchent toujours</li>
+<li>Sur tablette, les fenêtres ne prennent plus toute la largeur de l&#x27;écran</li>
+<li>Fix fermeture de l&#x27;application avec un thermostat sans mode, un widget image sans adresse, une carte de groupe sans position ou une programmation au format peu courant</li>
+<li>Fix états : une prise à 0 W n&#x27;est plus montrée en marche, un volet dont la position n&#x27;est pas encore connue n&#x27;est plus compté fermé dans son groupe, et une valeur de 0 est bien écrite dans les sous-titres des portes, fenêtres, détecteurs et portails</li>
+<li>Générique binaire : le sous-titre « Temps écoulé » donne aussi l&#x27;état, et un groupe dit « Activé / Désactivé » au lieu de « Ouvert / Fermé »</li>
+<li>Fix grille avancée : un widget masqué par sa condition garde sa place, et un nouveau groupe prend la bonne hauteur</li>
+<li>Et une centaine d&#x27;autres petites corrections dans l&#x27;éditeur, les historiques, les cartes, les raccourcis, la sauvegarde et le style Classique</li>
 </ul>
 <p><strong>Sécurité</strong></p>
 <ul>
 <li>Widget Web View : les identifiants de Jeedom pouvaient être ajoutés à l&#x27;adresse d&#x27;un autre serveur, si l&#x27;adresse de la page contenait <code>index.php</code> et commençait comme celle de Jeedom (par exemple <code>http://192.168.1.30</code> avec un Jeedom en <code>http://192.168.1.3</code>), ou si la page passait par le tunnel. Ils ne sont plus envoyés qu&#x27;à Jeedom</li>
+<li>Session protégée : elle le reste quand la clé API de l&#x27;équipement change</li>
 </ul>
 <p><strong>Journal de l&#x27;application</strong></p>
 <ul>
