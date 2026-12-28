@@ -34,7 +34,7 @@ export default function Home() {
   return (
     <Layout
       title={`${siteConfig.title}`}
-      description="Documentation pour Jeedom Connect">
+      description="Documentation pour JeeConnect">
       <HomepageHeader />
       <main>
         <HomepageFeatures />

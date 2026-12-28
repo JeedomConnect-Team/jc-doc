@@ -18,7 +18,7 @@ const FeatureList = [
     description: (
       <>
         Créez vos propres designs dans l'application, choisissez votre thème de couleurs, vos pages, vos widgets où vous voulez.
-        Tout est personalisable dans Jeedom Connect !
+        Tout est personnalisable dans JeeConnect !
       </>
     ),
   },

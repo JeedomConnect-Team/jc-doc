@@ -5,7 +5,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Jeedom Connect',
+  title: 'JeeConnect',
   tagline: 'Solution mobile pour la maison connectée',
   favicon: 'img/favicon.ico',
 
@@ -75,9 +75,9 @@ const config = {
       // Replace with your project's social card
       image: 'img/social-card.png',
       navbar: {
-        title: 'Jeedom Connect',
+        title: 'JeeConnect',
         logo: {
-          alt: 'JeedomConnect Logo',
+          alt: 'Logo JeeConnect',
           src: 'img/jeedomConnect.png',
         },
         items: [
@@ -173,7 +173,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Jeedom Connect.`,
+        copyright: `Copyright © ${new Date().getFullYear()} JeeConnect.`,
       },
       prism: {
         theme: prismThemes.github,
