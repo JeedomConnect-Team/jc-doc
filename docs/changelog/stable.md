@@ -66,6 +66,7 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 - Fix flux vidéo optimisé (go2rtc) : quand le flux ne répondait pas, le chargement pouvait tourner sans fin. Les snapshots s'affichent maintenant au bout d'une trentaine de secondes, si le widget a une URL de snapshot
 - Fix flux sans go2rtc : un nom d'utilisateur ou un mot de passe contenant un caractère spécial (`@`, `#`, `/`, `?`, `:`...) pouvait empêcher la lecture
+- Fix plusieurs caméras : la place libérée par une caméra est donnée à celle qui attend, et une caméra ne démarre plus deux fois
 
 **Informations et menus**
 
@@ -75,6 +76,12 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix boutons de la barre du haut : l'ordre choisi était perdu en rouvrant la page de réglage ou en activant la reconnaissance vocale
 - Fix rechargement automatique des données : le choix « Jamais » n'était pas conservé au redémarrage
 - iPhone : plus de notification « title / body » quand une question a reçu sa réponse sur un autre téléphone, qu'une notification est retirée ou que les réglages de notifications changent
+- Fix notifications avec plusieurs Jeedom : les réglages et les notifications d'un Jeedom ne se mélangent plus avec ceux d'un autre
+- Fix question : elle n'est plus marquée répondue quand la réponse n'a pas pu être envoyée
+- Mot-clé vocal : meilleure détection. Le réglage de la sensibilité agissait à l'envers : vérifiez-le après la mise à jour
+- Service Android, version GitHub : les SMS longs sont envoyés et reçus en entier, et les permissions nécessaires sont demandées
+- Fix menus modifiés pendant une courte coupure du réseau : le changement n'arrivait qu'à la connexion suivante
+- Fix commande « Volume » du téléphone (plugin) : la valeur 0 était refusée
 
 **Widgets et éditeur**
 
@@ -91,6 +98,13 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix éditeur des menus, des pages et des résumés : modifier un élément après l'avoir déplacé pouvait en remplacer un autre
 - Fix grille avancée avec plusieurs sessions : réinitialiser la disposition d'un menu, ou la modifier depuis l'appui long sur ce menu, n'avait pas d'effet dans une autre session que celle par défaut
 - Fix programmations (plugin) : après avoir changé la commande du déclencheur, la programmation se déclenchait encore sur l'ancienne commande
+- Fix programmations (plugin) : une condition sans commande était annoncée comme enregistrée, elle est maintenant refusée avec un message
+- Fix groupes (plugin) : un groupe ajouté pouvait prendre la même place que l'élément suivant, et un groupe supprimé laissait ses widgets dans la configuration
+- Fix textes en HTML : balises oubliées, images, liens et listes sont bien affichés, aussi dans le style Dynamique
+- Fix conditions et textes contenant une commande : une valeur avec un guillemet ou un `$` faussait le résultat, et une valeur pas encore reçue s'affichait « null »
+- Fix fermeture de l'application avec un thermostat sans mode, un widget image sans adresse, une carte de groupe sans position ou une programmation au format peu courant
+- Fix grille avancée : un widget masqué par sa condition garde sa place, et un nouveau groupe prend la bonne hauteur
+- Et une centaine d'autres petites corrections dans l'éditeur, les historiques, les cartes, les raccourcis, la sauvegarde et le style Classique
 
 **Sécurité**
 
