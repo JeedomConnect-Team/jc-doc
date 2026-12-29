@@ -9,6 +9,8 @@ description: "Permet d'afficher un design, le dashboard ou n'importe quelle page
 <WidgetIcon type="webview" name="Web View" size={80} />
 
 > Permet d'afficher un design, le dashboard ou n'importe quelle page Web. Astuce : Pour un affichage direct dans un menu, configurez l'affichage forcé sur Détail (ce widget doit être unique dans le menu)
+
+<WidgetShots type="webview" name="Web View" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

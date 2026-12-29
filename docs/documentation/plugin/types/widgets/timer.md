@@ -9,6 +9,8 @@ description: "Affiche et commande un minuteur ou un compte à rebours"
 <WidgetIcon type="timer" name="Minuteur" size={80} />
 
 > Affiche et commande un minuteur ou un compte à rebours
+
+<WidgetShots type="timer" name="Minuteur" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

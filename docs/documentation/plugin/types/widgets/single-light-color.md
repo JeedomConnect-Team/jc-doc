@@ -9,6 +9,8 @@ description: "Gère une lumière à couleurs"
 <WidgetIcon type="single-light-color" name="Lumière de couleurs" size={80} />
 
 > Gère une lumière à couleurs
+
+<WidgetShots type="single-light-color" name="Lumière de couleurs" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

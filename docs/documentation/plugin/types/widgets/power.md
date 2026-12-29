@@ -9,6 +9,8 @@ description: "Donne la puissance consomée en W"
 <WidgetIcon type="power" name="Puissance" size={80} />
 
 > Donne la puissance consomée en W
+
+<WidgetShots type="power" name="Puissance" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

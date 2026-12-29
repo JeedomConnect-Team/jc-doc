@@ -9,6 +9,8 @@ description: "Permet des lancer des commandes action (de tous types)"
 <WidgetIcon type="generic-action-other" name="Générique actions" size={80} />
 
 > Permet des lancer des commandes action (de tous types)
+
+<WidgetShots type="generic-action-other" name="Générique actions" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

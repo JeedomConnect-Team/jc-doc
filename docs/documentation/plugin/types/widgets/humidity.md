@@ -9,6 +9,8 @@ description: "Donne l'humidité en %"
 <WidgetIcon type="humidity" name="Humidité" size={80} />
 
 > Donne l'humidité en %
+
+<WidgetShots type="humidity" name="Humidité" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

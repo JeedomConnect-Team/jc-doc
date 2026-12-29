@@ -9,6 +9,8 @@ description: "Affiche le résumé d'une pièce associée à un objet Jeedom"
 <WidgetIcon type="room" name="Résumé de pièce" size={80} />
 
 > Affiche le résumé d'une pièce associée à un objet Jeedom
+
+<WidgetShots type="room" name="Résumé de pièce" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

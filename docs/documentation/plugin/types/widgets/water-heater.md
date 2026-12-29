@@ -9,6 +9,8 @@ description: "Gère un chauffe-eau ou un ballon d'eau chaude : température, cha
 <WidgetIcon type="water-heater" name="Chauffe-eau" size={80} />
 
 > Gère un chauffe-eau ou un ballon d'eau chaude : température, chauffe, modes et consommation
+
+<WidgetShots type="water-heater" name="Chauffe-eau" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

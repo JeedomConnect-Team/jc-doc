@@ -9,6 +9,8 @@ description: "Affiche la météo actuelle et les prévisions des 4 prochains jou
 <WidgetIcon type="weather" name="Météo" size={80} />
 
 > Affiche la météo actuelle et les prévisions des 4 prochains jours
+
+<WidgetShots type="weather" name="Météo" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

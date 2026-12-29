@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs widgets prises"
 <WidgetIcon type="group-plug" name="Groupe de prises" size={80} />
 
 > Gère un groupe de plusieurs widgets prises
+
+<WidgetShots type="group-plug" name="Groupe de prises" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

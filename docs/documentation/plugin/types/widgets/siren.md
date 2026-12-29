@@ -9,6 +9,8 @@ description: "Gère une sirène"
 <WidgetIcon type="siren" name="Sirène" size={80} />
 
 > Gère une sirène
+
+<WidgetShots type="siren" name="Sirène" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

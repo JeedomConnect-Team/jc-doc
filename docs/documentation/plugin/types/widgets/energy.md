@@ -9,6 +9,8 @@ description: "Montre d'où vient et où va l'électricité : solaire, batterie, 
 <WidgetIcon type="energy" name="Énergie" size={80} />
 
 > Montre d'où vient et où va l'électricité : solaire, batterie, réseau et maison
+
+<WidgetShots type="energy" name="Énergie" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
@@ -100,5 +102,7 @@ Sans **Consommation du jour**, celle-ci est calculée à partir de la production
 - **Pleine largeur** (dans **Affichage forcé**, style Dynamique) : le schéma complet des flux entre les panneaux, la batterie, le réseau et la maison, avec le bilan du jour à côté si l'écran est assez large
 - **Grand widget** et page de détails : le schéma et le bilan du jour. Dans la grande vue ouverte en touchant le widget, un point se déplace sur chaque ligne dans le sens du courant (sauf si votre téléphone est réglé pour réduire les animations)
 - La page de détails contient aussi l'historique de toutes les puissances historisées, sur un même graphique
+
+<WidgetShots type="energy" only="wide" name="Énergie" label="Carte en pleine largeur, sur une tablette" />
 
 En style Dynamique, le schéma et le bilan du jour peuvent être masqués dans la [personnalisation du widget](/docs/documentation/app/preferences/interface/widgetStyle#personnaliser).

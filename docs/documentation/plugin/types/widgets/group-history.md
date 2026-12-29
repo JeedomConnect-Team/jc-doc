@@ -9,6 +9,8 @@ description: "Permet d'afficher des historiques de commandes"
 <WidgetIcon type="group-history" name="Groupe d'historiques" size={80} />
 
 > Permet d'afficher des historiques de commandes
+
+<WidgetShots type="group-history" name="Groupe d'historiques" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

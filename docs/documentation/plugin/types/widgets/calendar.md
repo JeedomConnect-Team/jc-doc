@@ -9,6 +9,8 @@ description: "Montre les événements d'un ou plusieurs agendas du plugin Agenda
 <WidgetIcon type="calendar" name="Agenda" size={80} />
 
 > Montre les événements d'un ou plusieurs agendas du plugin Agenda
+
+<WidgetShots type="calendar" name="Agenda" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

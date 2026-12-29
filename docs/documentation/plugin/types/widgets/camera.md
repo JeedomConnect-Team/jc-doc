@@ -9,6 +9,8 @@ description: "Permet d'afficher une caméra"
 <WidgetIcon type="camera" name="Caméra" size={80} />
 
 > Permet d'afficher une caméra
+
+<WidgetShots type="camera" name="Caméra" />
 <!-- AUTO:HEADER:END -->
 
 ## Audio bidirectionnel

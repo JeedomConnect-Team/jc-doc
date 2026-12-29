@@ -9,6 +9,8 @@ description: "Gère une serrure connectée"
 <WidgetIcon type="lock" name="Serrure" size={80} />
 
 > Gère une serrure connectée
+
+<WidgetShots type="lock" name="Serrure" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

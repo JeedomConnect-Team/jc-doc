@@ -9,6 +9,8 @@ description: "Widget générique pour afficher les infos d'une commande info tex
 <WidgetIcon type="generic-info-string" name="Générique texte" size={80} />
 
 > Widget générique pour afficher les infos d'une commande info texte (sous-type string)
+
+<WidgetShots type="generic-info-string" name="Générique texte" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Widget pour gérer une prise électrique"
 <WidgetIcon type="plug" name="Prise" size={80} />
 
 > Widget pour gérer une prise électrique
+
+<WidgetShots type="plug" name="Prise" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

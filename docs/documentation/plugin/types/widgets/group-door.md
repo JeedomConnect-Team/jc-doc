@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs widgets portes"
 <WidgetIcon type="group-door" name="Groupe de portes" size={80} />
 
 > Gère un groupe de plusieurs widgets portes
+
+<WidgetShots type="group-door" name="Groupe de portes" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Permet de réaliser la mise à jour d'une commande info"
 <WidgetIcon type="event" name="Evénement" size={80} />
 
 > Permet de réaliser la mise à jour d'une commande info
+
+<WidgetShots type="event" name="Evénement" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

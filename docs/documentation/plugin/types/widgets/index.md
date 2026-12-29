@@ -82,6 +82,8 @@ L'outil « Remplacer » de Jeedom (Outils → Remplacer) ne modifie pas les widg
 
 Cliquez sur un widget pour accéder à sa page détaillée (options, commandes attendues, variables).
 
+Chaque page montre le widget en vignette et en carte, puis sa grande vue (ou sa page de détails), et enfin son affichage en style Classique. Voir [Apparence des widgets](/docs/documentation/app/preferences/interface/widgetStyle).
+
 <!-- AUTO:LIST:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
 
 ### Éclairage et prises

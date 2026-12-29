@@ -9,6 +9,8 @@ description: "Gère un climatiseur"
 <WidgetIcon type="air-con" name="Climatiseur" size={80} />
 
 > Gère un climatiseur
+
+<WidgetShots type="air-con" name="Climatiseur" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

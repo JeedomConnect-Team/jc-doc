@@ -9,6 +9,8 @@ description: "Télécommande d'un téléviseur ou d'un boîtier : navigation, vo
 <WidgetIcon type="tv-remote" name="Télécommande" size={80} />
 
 > Télécommande d'un téléviseur ou d'un boîtier : navigation, volume, chaînes, lecture et sources
+
+<WidgetShots type="tv-remote" name="Télécommande" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

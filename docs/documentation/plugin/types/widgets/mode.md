@@ -9,6 +9,8 @@ description: "Affiche une liste de modes et permet de les sélectionner"
 <WidgetIcon type="mode" name="Mode" size={80} />
 
 > Affiche une liste de modes et permet de les sélectionner
+
+<WidgetShots type="mode" name="Mode" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

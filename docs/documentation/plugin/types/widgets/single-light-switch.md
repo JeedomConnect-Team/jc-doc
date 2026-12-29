@@ -9,6 +9,8 @@ description: "Gère une lumière simple à deux états allumé/éteint"
 <WidgetIcon type="single-light-switch" name="Lumière On/Off" size={80} />
 
 > Gère une lumière simple à deux états allumé/éteint
+
+<WidgetShots type="single-light-switch" name="Lumière On/Off" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, d
 <WidgetIcon type="valve" name="Vanne / arrosage" size={80} />
 
 > Gère une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol
+
+<WidgetShots type="valve" name="Vanne / arrosage" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

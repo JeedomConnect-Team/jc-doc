@@ -9,6 +9,8 @@ description: "Widget générique pour afficher les infos d'une commande info num
 <WidgetIcon type="generic-info-numeric" name="Générique numérique" size={80} />
 
 > Widget générique pour afficher les infos d'une commande info numérique
+
+<WidgetShots type="generic-info-numeric" name="Générique numérique" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

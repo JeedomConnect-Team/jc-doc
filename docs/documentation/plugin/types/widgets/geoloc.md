@@ -9,6 +9,8 @@ description: "Permet d'afficher un point de localisation"
 <WidgetIcon type="geoloc" name="Géolocalisation" size={80} />
 
 > Permet d'afficher un point de localisation
+
+<WidgetShots type="geoloc" name="Géolocalisation" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

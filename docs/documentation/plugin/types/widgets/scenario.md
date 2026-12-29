@@ -9,6 +9,8 @@ description: "Gestion d'un scénario"
 <WidgetIcon type="scenario" name="Scénario" size={80} />
 
 > Gestion d'un scénario
+
+<WidgetShots type="scenario" name="Scénario" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

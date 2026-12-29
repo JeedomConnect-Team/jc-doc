@@ -9,6 +9,8 @@ description: "Donne l'état d'un capteur de mouvements"
 <WidgetIcon type="pir" name="PIR" size={80} />
 
 > Donne l'état d'un capteur de mouvements
+
+<WidgetShots type="pir" name="PIR" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Permet d'afficher le live et l'historique d'une caméra Frigate"
 <WidgetIcon type="frigate" name="Caméra Frigate" size={80} />
 
 > Permet d'afficher le live et l'historique d'une caméra Frigate
+
+<WidgetShots type="frigate" name="Caméra Frigate" />
 <!-- AUTO:HEADER:END -->
 
 ## Présentation

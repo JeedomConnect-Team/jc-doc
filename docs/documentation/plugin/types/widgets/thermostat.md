@@ -9,6 +9,8 @@ description: "Gère un thermostat. Compatible avec le plugin officiel"
 <WidgetIcon type="thermostat" name="Thermostat" size={80} />
 
 > Gère un thermostat. Compatible avec le plugin officiel
+
+<WidgetShots type="thermostat" name="Thermostat" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

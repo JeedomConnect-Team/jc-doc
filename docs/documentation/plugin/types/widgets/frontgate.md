@@ -9,6 +9,8 @@ description: "Gère un portail coulissant"
 <WidgetIcon type="frontgate" name="Portail coulissant" size={80} />
 
 > Gère un portail coulissant
+
+<WidgetShots type="frontgate" name="Portail coulissant" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

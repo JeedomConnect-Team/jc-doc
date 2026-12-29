@@ -9,6 +9,8 @@ description: "Gère un humidificateur ou un déshumidificateur : humidité, cons
 <WidgetIcon type="humidifier" name="Humidificateur" size={80} />
 
 > Gère un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes
+
+<WidgetShots type="humidifier" name="Humidificateur" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

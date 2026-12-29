@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs widgets générique info binaire"
 <WidgetIcon type="group-generic-info-binary" name="Groupe de génériques binaires" size={80} />
 
 > Gère un groupe de plusieurs widgets générique info binaire
+
+<WidgetShots type="group-generic-info-binary" name="Groupe de génériques binaires" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

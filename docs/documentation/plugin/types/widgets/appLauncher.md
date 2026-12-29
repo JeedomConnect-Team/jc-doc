@@ -9,6 +9,8 @@ description: "Permet de lancer une application. !! Uniquement compatible Android
 <WidgetIcon type="appLauncher" name="Lanceur d'application" size={80} />
 
 > Permet de lancer une application. !! Uniquement compatible Android !!
+
+<WidgetShots type="appLauncher" name="Lanceur d'application" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

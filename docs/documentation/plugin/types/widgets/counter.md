@@ -9,6 +9,8 @@ description: "Affiche un compteur, avec un objectif et des boutons pour ajouter,
 <WidgetIcon type="counter" name="Compteur" size={80} />
 
 > Affiche un compteur, avec un objectif et des boutons pour ajouter, enlever ou remettre à zéro
+
+<WidgetShots type="counter" name="Compteur" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

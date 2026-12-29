@@ -9,6 +9,8 @@ description: "Permet d'afficher un historique de commande"
 <WidgetIcon type="history" name="Historique" size={80} />
 
 > Permet d'afficher un historique de commande
+
+<WidgetShots type="history" name="Historique" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

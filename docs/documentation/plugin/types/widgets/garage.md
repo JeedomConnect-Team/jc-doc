@@ -9,6 +9,8 @@ description: "Gère une porte de garage (une commande par sens, ou une seule com
 <WidgetIcon type="garage" name="Porte de garage" size={80} />
 
 > Gère une porte de garage (une commande par sens, ou une seule commande à impulsion)
+
+<WidgetShots type="garage" name="Porte de garage" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

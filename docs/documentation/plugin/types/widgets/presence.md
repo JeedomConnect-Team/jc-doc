@@ -9,6 +9,8 @@ description: "Montre qui est à la maison"
 <WidgetIcon type="presence" name="Présence" size={80} />
 
 > Montre qui est à la maison
+
+<WidgetShots type="presence" name="Présence" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

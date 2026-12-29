@@ -59,12 +59,16 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      imageZoom: {
+      zoom: {
         // CSS selector to apply the plugin to, defaults to '.markdown img'
         selector: '.markdown img:not([zoom="false"])',
+        background: {
+          light: 'rgb(255, 255, 255)',
+          dark: 'rgb(27, 27, 29)',
+        },
         // Optional medium-zoom options
         // see: https://www.npmjs.com/package/medium-zoom#options
-        options: {
+        config: {
           margin: 24,
           //background: '#BADA55',
           //scrollOffset: 0,

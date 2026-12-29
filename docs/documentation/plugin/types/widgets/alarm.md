@@ -9,6 +9,8 @@ description: "Gère une alarme"
 <WidgetIcon type="alarm" name="Alarme" size={80} />
 
 > Gère une alarme
+
+<WidgetShots type="alarm" name="Alarme" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

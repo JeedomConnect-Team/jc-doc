@@ -9,6 +9,8 @@ description: "Widget générique pour un switch (commande ON/OFF)"
 <WidgetIcon type="generic-switch" name="Générique switch" size={80} />
 
 > Widget générique pour un switch (commande ON/OFF)
+
+<WidgetShots type="generic-switch" name="Générique switch" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

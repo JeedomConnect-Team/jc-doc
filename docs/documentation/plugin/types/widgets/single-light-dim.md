@@ -9,6 +9,8 @@ description: "Gère une lumière à intensité variable"
 <WidgetIcon type="single-light-dim" name="Lumière à variation" size={80} />
 
 > Gère une lumière à intensité variable
+
+<WidgetShots type="single-light-dim" name="Lumière à variation" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

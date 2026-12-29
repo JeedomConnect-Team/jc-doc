@@ -9,6 +9,8 @@ description: "Gère un slider"
 <WidgetIcon type="generic-slider" name="Générique slider" size={80} />
 
 > Gère un slider
+
+<WidgetShots type="generic-slider" name="Générique slider" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Affiche un résumé de plusieurs widgets"
 <WidgetIcon type="widgets-summary" name="Résumé" size={80} />
 
 > Affiche un résumé de plusieurs widgets
+
+<WidgetShots type="widgets-summary" name="Résumé" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Gère un robot aspirateur ou un robot tondeuse : état, batterie, 
 <WidgetIcon type="robot" name="Robot" size={80} />
 
 > Gère un robot aspirateur ou un robot tondeuse : état, batterie, démarrage, retour à la base, pièces et programmes
+
+<WidgetShots type="robot" name="Robot" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

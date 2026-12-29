@@ -9,6 +9,8 @@ description: "Affiche des widgets favoris"
 <WidgetIcon type="favorites" name="Favoris" size={80} />
 
 > Affiche des widgets favoris
+
+<WidgetShots type="favorites" name="Favoris" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -9,6 +9,8 @@ description: "Donne la luminosité en Lux"
 <WidgetIcon type="brightness" name="Luminosité" size={80} />
 
 > Donne la luminosité en Lux
+
+<WidgetShots type="brightness" name="Luminosité" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

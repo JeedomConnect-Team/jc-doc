@@ -9,6 +9,8 @@ description: "Gère un ventilateur ou une VMC : marche, vitesses, oscillation et
 <WidgetIcon type="fan" name="Ventilation" size={80} />
 
 > Gère un ventilateur ou une VMC : marche, vitesses, oscillation et modes
+
+<WidgetShots type="fan" name="Ventilation" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

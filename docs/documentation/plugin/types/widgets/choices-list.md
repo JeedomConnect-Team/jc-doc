@@ -9,6 +9,8 @@ description: "Gère une liste"
 <WidgetIcon type="choices-list" name="Liste de choix" size={80} />
 
 > Gère une liste
+
+<WidgetShots type="choices-list" name="Liste de choix" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

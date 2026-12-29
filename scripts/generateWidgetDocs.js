@@ -14,6 +14,9 @@
  * (mêmes icônes que le style Dynamique) et affichées par src/components/WidgetIcon :
  *   python scripts/generateTypeIcons.py . ../jc-doc/static/img/widgets widgets
  *
+ * Captures : static/img/widgets/shots/<type>-<vue>.webp, dimensions dans src/data/widgetShots.json,
+ * affichées par src/components/WidgetShots. Un type absent de ce fichier n'a pas de captures.
+ *
  * Seules les zones entre les marqueurs AUTO sont réécrites : tout ce qui est
  * rédigé à la main en dehors (présentation, captures, astuces…) est conservé.
  * Les champs title/sidebar_label/sidebar_position/description du front matter
@@ -83,6 +86,7 @@ const esc = (s) => String(s ?? '')
 
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^﻿/, ''));
 
+const shots = readJson(path.join(ROOT, 'src/data/widgetShots.json'));
 const config = readJson(configPath);
 const widgets = config.widgets.filter((w) => !w.hide);
 const byType = Object.fromEntries(config.widgets.map((w) => [w.type, w]));
@@ -120,6 +124,7 @@ const renderHeader = (w) => [
   imgTag(w, 80),
   '',
   `> ${esc(w.description)}`,
+  ...(shots[w.type] ? ['', `<WidgetShots type="${w.type}" name="${esc(w.name)}" />`] : []),
   '<!-- AUTO:HEADER:END -->',
 ].join('\n');
 
@@ -226,4 +231,6 @@ if (fs.existsSync(indexFile)) {
 }
 
 console.log(`${widgets.length} pages de widgets générées dans ${path.relative(ROOT, outDir)}`);
+const missingShots = widgets.filter((w) => !shots[w.type]).map((w) => w.type);
+if (missingShots.length) console.warn(`Captures absentes de src/data/widgetShots.json : ${missingShots.join(', ')}`);
 if (missingImgs.length) console.warn(`Icônes absentes de static/img/widgets : ${missingImgs.join(', ')}`);

@@ -9,6 +9,8 @@ description: "Widget générique pour afficher les infos d'une commande binaire"
 <WidgetIcon type="generic-info-binary" name="Générique binaire" size={80} />
 
 > Widget générique pour afficher les infos d'une commande binaire
+
+<WidgetShots type="generic-info-binary" name="Générique binaire" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

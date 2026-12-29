@@ -9,6 +9,8 @@ description: "Permet d'afficher plusieurs géolocalisation sur une seule et mêm
 <WidgetIcon type="group-geoloc" name="Groupe de géolocalisation" size={80} />
 
 > Permet d'afficher plusieurs géolocalisation sur une seule et même carte
+
+<WidgetShots type="group-geoloc" name="Groupe de géolocalisation" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

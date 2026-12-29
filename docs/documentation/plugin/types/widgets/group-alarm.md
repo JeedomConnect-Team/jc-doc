@@ -9,6 +9,8 @@ description: "Gère un groupe d'alarmes"
 <WidgetIcon type="group-alarm" name="Groupe d'alarmes" size={80} />
 
 > Gère un groupe d'alarmes
+
+<WidgetShots type="group-alarm" name="Groupe d'alarmes" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

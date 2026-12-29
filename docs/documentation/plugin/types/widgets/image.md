@@ -9,6 +9,8 @@ description: "Permet d'afficher une image"
 <WidgetIcon type="image" name="Image" size={80} />
 
 > Permet d'afficher une image
+
+<WidgetShots type="image" name="Image" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

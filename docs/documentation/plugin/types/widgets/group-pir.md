@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs capteurs de mouvements"
 <WidgetIcon type="group-pir" name="Groupe de PIR" size={80} />
 
 > Gère un groupe de plusieurs capteurs de mouvements
+
+<WidgetShots type="group-pir" name="Groupe de PIR" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

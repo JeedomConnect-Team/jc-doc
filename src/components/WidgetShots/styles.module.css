@@ -1,0 +1,67 @@
+.container {
+  container-type: inline-size;
+  margin: 1.5rem 0;
+}
+
+.panel {
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  gap: 1.25rem;
+  padding: 1.25rem 1rem;
+  border-radius: 16px;
+  background: #dde8f0;
+}
+
+[data-theme='dark'] .panel {
+  background: #2c3843;
+}
+
+/* deux colonnes dès que la place le permet : vignettes puis style Classique à gauche, grande vue à droite */
+@container (min-width: 560px) {
+  .panel:not(.single) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto 1fr;
+  }
+
+  .tiles {
+    grid-area: 1 / 1;
+  }
+
+  .classic {
+    grid-area: 2 / 1;
+  }
+
+  .view,
+  .page {
+    grid-area: 1 / 2 / span 2;
+  }
+
+  /* pas de grande vue (lanceur d'application) : les deux côte à côte */
+  .tiles:nth-last-child(2) + .classic {
+    grid-area: 1 / 2;
+  }
+}
+
+.shot {
+  width: 100%;
+  max-width: var(--shot-width);
+  margin: 0;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.shot figcaption {
+  margin-top: 0.5rem;
+  color: #41586a;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+[data-theme='dark'] .shot figcaption {
+  color: #c3d2de;
+}

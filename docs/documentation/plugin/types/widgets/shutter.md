@@ -9,6 +9,8 @@ description: "Gère un volet roulant ou un store à lamelles"
 <WidgetIcon type="shutter" name="Volet" size={80} />
 
 > Gère un volet roulant ou un store à lamelles
+
+<WidgetShots type="shutter" name="Volet" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
@@ -45,6 +47,8 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 <!-- AUTO:CONFIG:END -->
 
 ## Store à lamelles
+
+<WidgetShots type="shutter" only="tilt" name="Store à lamelles" label="Grande vue d'un store à lamelles" />
 
 À partir de la version 2.0.0, un volet peut aussi piloter les lamelles d'un store (brise-soleil orientable). Toutes ces commandes sont facultatives : renseignez celles que propose votre équipement.
 

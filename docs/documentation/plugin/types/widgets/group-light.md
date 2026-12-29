@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs widgets lumières"
 <WidgetIcon type="group-light" name="Groupe de lumières" size={80} />
 
 > Gère un groupe de plusieurs widgets lumières
+
+<WidgetShots type="group-light" name="Groupe de lumières" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

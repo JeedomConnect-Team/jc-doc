@@ -9,6 +9,8 @@ description: "Qualité de l'air d'une pièce ou de l'extérieur : CO2, particule
 <WidgetIcon type="air-quality" name="Qualité de l'air" size={80} />
 
 > Qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, indice
+
+<WidgetShots type="air-quality" name="Qualité de l'air" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

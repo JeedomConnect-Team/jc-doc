@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs widgets fenêtres"
 <WidgetIcon type="group-window" name="Groupe de fenêtres" size={80} />
 
 > Gère un groupe de plusieurs widgets fenêtres
+
+<WidgetShots type="group-window" name="Groupe de fenêtres" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

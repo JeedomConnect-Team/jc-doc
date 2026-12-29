@@ -9,6 +9,8 @@ description: "Donne l'état ouvert/fermé d'une porte"
 <WidgetIcon type="door" name="Porte" size={80} />
 
 > Donne l'état ouvert/fermé d'une porte
+
+<WidgetShots type="door" name="Porte" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

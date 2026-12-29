@@ -9,6 +9,8 @@ description: "Gère un équipement multimedia"
 <WidgetIcon type="media-player" name="Lecteur multimedia" size={80} />
 
 > Gère un équipement multimedia
+
+<WidgetShots type="media-player" name="Lecteur multimedia" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

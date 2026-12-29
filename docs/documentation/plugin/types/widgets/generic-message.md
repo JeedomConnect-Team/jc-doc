@@ -9,6 +9,8 @@ description: "Permet l'utilisation d'une commande de type message"
 <WidgetIcon type="generic-message" name="Générique message" size={80} />
 
 > Permet l'utilisation d'une commande de type message
+
+<WidgetShots type="generic-message" name="Générique message" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

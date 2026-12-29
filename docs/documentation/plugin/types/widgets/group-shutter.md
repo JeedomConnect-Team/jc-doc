@@ -9,6 +9,8 @@ description: "Gère un groupe de plusieurs widgets volets"
 <WidgetIcon type="group-shutter" name="Groupe de volets" size={80} />
 
 > Gère un groupe de plusieurs widgets volets
+
+<WidgetShots type="group-shutter" name="Groupe de volets" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

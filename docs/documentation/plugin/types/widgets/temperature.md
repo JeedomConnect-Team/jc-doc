@@ -9,6 +9,8 @@ description: "Affiche la température en °C"
 <WidgetIcon type="temperature" name="Température" size={80} />
 
 > Affiche la température en °C
+
+<WidgetShots type="temperature" name="Température" />
 <!-- AUTO:HEADER:END -->
 
 <!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
