@@ -37,8 +37,9 @@ Il n'y a rien à enregistrer : chaque changement est conservé aussitôt.
 
 ### Boutons flottants
 
-Ces deux boutons peuvent être déplacés s'ils gênent :
+Ces boutons peuvent être déplacés s'ils gênent :
 
+- **Annuler** (flèche) : revient sur le dernier changement. Il apparaît dès que vous avez modifié quelque chose.
 - **Taille et position** : saisit au clavier la largeur, la hauteur et la position de l'élément sélectionné. Pratique pour donner exactement la même taille à plusieurs éléments.
 - **Cadenas** : protège la disposition en place. S'il est vert, l'élément déplacé pousse les autres ; s'il est rouge, les autres ne bougent pas et l'élément se met à la place libre la plus proche.
 

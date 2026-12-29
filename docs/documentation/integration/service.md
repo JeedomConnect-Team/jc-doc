@@ -113,3 +113,4 @@ Une fois l'option `Activer` cochée, l'application affiche l'adresse du flux, de
 
 - `Envoyer un SMS` demande la version APK.
 - `Eteindre l'écran` demande que Jeedom Connect soit définie comme application d'administration de l'appareil.
+- `Commande shell` : commande système envoyée par Jeedom ([exemples](/docs/documentation/plugin/equipment/commands#shellexample)).

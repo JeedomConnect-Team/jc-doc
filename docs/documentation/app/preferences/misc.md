@@ -14,7 +14,7 @@ Quand une version est disponible, l'application propose **Mettre à jour**, **Pl
 
 ## Langue
 
-Langue de l'application : **Automatique** (celle de l'appareil), français, anglais, espagnol ou catalan. Redémarrez l'application après le changement.
+Langue de l'application : **Automatique** (celle de l'appareil), français, anglais, espagnol, catalan, allemand ou italien. Le changement s'applique tout de suite.
 
 ## Debug
 

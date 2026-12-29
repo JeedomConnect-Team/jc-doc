@@ -34,7 +34,7 @@ Sur l'écran `Configuration du mot clé` :
 
 <img src="../../../img/app/prefHotword.png"  width="400" />
 
-- Un curseur permet de régler la **sensibilité** (50 % par défaut) : plus elle est élevée, plus la détection est facile à déclencher, au prix d'un risque plus élevé de faux positifs.
+- Un curseur permet de régler la **sensibilité** (60 % par défaut) : plus elle est élevée, plus la détection est facile à déclencher, au prix d'un risque plus élevé de faux positifs.
 - Trois mots clés sont proposés par défaut : `Hey Jarvis`, `Alexa` et `Computer`. Le mot clé `Alexa` utilise le modèle [openWakeWord](https://github.com/dscripka/openWakeWord) de David Scripka, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).
 
 Vous pouvez également importer votre **propre mot clé personnalisé**, à condition de disposer d'un fichier `.tflite` entraîné avec openWakeWord (via son [notebook d'entraînement](https://github.com/dscripka/openWakeWord/blob/main/notebooks/automatic_model_training.ipynb), qui prend en charge plusieurs langues dont le français). Utilisez le bouton `+` en haut de la carte `Mot clé` pour sélectionner votre fichier : il est copié sur l'appareil et apparait immédiatement dans la liste, sélectionnable comme n'importe quel mot clé natif. Un glissement (swipe) sur un mot clé personnalisé permet de le supprimer ; un bandeau permet d'annuler pendant quelques secondes.
