@@ -8,7 +8,7 @@ Vous découvrirez ici comment débuter avec **JeedomConnect**.
 L'objectif est de vous apprendre à :
 
 - Créer votre premier équipement
-- Connecter l'application JeedomConnect (Android) ou JeeConnect (iPhone) à cet équipement
+- Connecter l'application JeeConnect à cet équipement
 - Créer vos premiers menus (bas et haut)
 - Créer vos premiers widgets et les intégrer à l’équipement
 - Éditer les widgets
@@ -53,8 +53,9 @@ Par défaut, vous ne devriez rien avoir à modifier dans la partie **Configurati
 
 ### Étape 1 : Installer l’application
 
-- **Android** : [JeedomConnect sur Google Play](https://play.google.com/store/apps/details?id=com.jeedomconnect.app)
+- **Android** : [JeeConnect sur Google Play](https://play.google.com/store/apps/details?id=com.jeedomconnect.app)
 - **iOS** : [JeeConnect sur l'App Store](https://apps.apple.com/fr/app/jeeconnect/id1566533727)
+- **Windows, macOS, Linux** : depuis la page [Téléchargement](/download)
 
 :::warning[Plugin et application à jour]
 Le plugin et l’application sortent ensemble, avec le même numéro de version : mettez-les à jour tous les deux, [voir ici](intro#version-table).

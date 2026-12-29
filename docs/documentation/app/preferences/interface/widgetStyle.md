@@ -13,7 +13,7 @@ Deux styles de widgets sont disponibles, à choisir dans **Préférences → Th�
 *Les mêmes widgets en style Dynamique (à gauche) et Classique (à droite).*
 
 :::info
-Le style Dynamique arrive avec la version 1.31.3 et devient le style par défaut. Vous préférez l'ancien ? Choisissez **Classique**, dans la présentation affichée après la mise à jour ou plus tard dans les Préférences.
+Le style Dynamique arrive avec la version 2.0.0 et devient le style par défaut. Vous préférez l'ancien ? Choisissez **Classique**, dans la présentation affichée après la mise à jour ou plus tard dans les Préférences.
 :::
 
 ## Après la mise à jour {#presentation}

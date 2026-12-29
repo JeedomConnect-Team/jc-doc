@@ -53,7 +53,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3. Choisissez d'abord le **Type de vanne** (arrosage, eau ou gaz) : il change l'icône et la couleur du widget.
+Ce widget est disponible à partir de la version 2.0.0. Choisissez d'abord le **Type de vanne** (arrosage, eau ou gaz) : il change l'icône et la couleur du widget.
 
 | Votre vanne | Commandes à choisir |
 |---|---|

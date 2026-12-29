@@ -42,7 +42,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3. Il convient à tout ce qui se compte : verres d'eau, cafés, passages, cycles de lave-linge...
+Ce widget est disponible à partir de la version 2.0.0. Il convient à tout ce qui se compte : verres d'eau, cafés, passages, cycles de lave-linge...
 
 - **Valeur** est la seule commande obligatoire
 - **Ajouter**, **Enlever** et **Remettre à zéro** sont des actions de votre équipement. Le widget ne calcule rien lui-même : il les envoie, puis affiche la nouvelle valeur

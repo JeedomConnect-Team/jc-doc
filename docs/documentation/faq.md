@@ -10,6 +10,8 @@ L'application est disponible sur vos Store :
 <a href="https://play.google.com/store/apps/details?id=com.jeedomconnect.app" target="_blank"><img src="../../img/playstore.png" width='10%'/></a>  
 <a href="https://apps.apple.com/us/app/jeeconnect/id1566533727" target="_blank"><img src="../../img/applestore.png" width='10%'/></a>  
 
+Pour un ordinateur (Windows, macOS, Linux) ou la version APK d'Android, passez par la page [Téléchargement](/download).
+
 <br/>
 
 ## Quelle est la différence entre connexion HTTP, Websocket et Polling ? {#qConnexion}  

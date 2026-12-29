@@ -3,14 +3,15 @@ title: Langue, mises à jour et debug
 sidebar_position: 10
 ---
 
-## Mises à jour *(version APK)* {#updates}
+## Mises à jour *(APK Android et ordinateurs)* {#updates}
 
-Cette carte n'existe que dans la version APK d'Android, installée depuis GitHub. Les autres versions sont mises à jour par leur Store.
+Cette carte existe dans la version APK d'Android et sur ordinateur (Windows, macOS, Linux). Les versions du Play Store et de l'App Store sont mises à jour par leur Store.
 
 - **Rechercher une mise à jour** : affiche la version installée et cherche la dernière version publiée.
 - **Vérifier automatiquement** : cherche les nouvelles versions à l'ouverture de l'application, puis toutes les 12 heures au plus.
+- **Installer sans demander** *(ordinateur)* : la mise à jour s'installe toute seule quand la fenêtre est fermée, puis l'application redémarre sans s'afficher. Demande de garder l'application près de l'horloge à la fermeture de la fenêtre.
 
-Quand une version est disponible, l'application propose **Mettre à jour**, **Plus tard** ou **Ignorer cette version**. Elle est téléchargée depuis GitHub, vérifiée, puis installée par Android ; l'application se ferme pendant l'installation. La première fois, Android demande d'autoriser Jeedom Connect à installer des applications inconnues.
+Quand une version est disponible, l'application propose **Mettre à jour**, **Plus tard** ou **Ignorer cette version**. Elle est téléchargée depuis GitHub, vérifiée, puis installée ; l'application se ferme pendant l'installation. Sur Android, la première fois, le système demande d'autoriser JeeConnect à installer des applications inconnues.
 
 ## Langue
 

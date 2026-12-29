@@ -49,7 +49,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3. Il convient à un ventilateur, une VMC, une hotte ou un purificateur.
+Ce widget est disponible à partir de la version 2.0.0. Il convient à un ventilateur, une VMC, une hotte ou un purificateur.
 
 | Votre appareil | Commandes à choisir |
 |---|---|

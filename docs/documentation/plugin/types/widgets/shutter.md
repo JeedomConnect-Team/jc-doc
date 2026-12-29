@@ -46,7 +46,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Store à lamelles
 
-À partir de la version 1.31.3, un volet peut aussi piloter les lamelles d'un store (brise-soleil orientable). Toutes ces commandes sont facultatives : renseignez celles que propose votre équipement.
+À partir de la version 2.0.0, un volet peut aussi piloter les lamelles d'un store (brise-soleil orientable). Toutes ces commandes sont facultatives : renseignez celles que propose votre équipement.
 
 - **Lamelles** donne l'inclinaison. Avec une commande numérique, la valeur minimale correspond aux lamelles fermées et la maximale aux lamelles ouvertes ; si c'est l'inverse chez vous, cochez l'option « Inverser » de la commande.
 - **Incliner les lamelles** ajoute un curseur, **Ouvrir les lamelles** et **Fermer les lamelles** deux boutons.

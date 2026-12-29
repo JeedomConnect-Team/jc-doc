@@ -64,7 +64,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3. Il convient à un téléviseur, une box, un ampli ou tout appareil commandé par infrarouge.
+Ce widget est disponible à partir de la version 2.0.0. Il convient à un téléviseur, une box, un ampli ou tout appareil commandé par infrarouge.
 
 Aucune commande n'est obligatoire : choisissez celles que vous avez, **les touches sans commande ne sont pas affichées**.
 

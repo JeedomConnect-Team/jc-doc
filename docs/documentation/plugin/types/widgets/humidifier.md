@@ -51,7 +51,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3. Le même widget sert pour un **humidificateur** et un **déshumidificateur** : choisissez le vôtre dans **Type d'appareil**.
+Ce widget est disponible à partir de la version 2.0.0. Le même widget sert pour un **humidificateur** et un **déshumidificateur** : choisissez le vôtre dans **Type d'appareil**.
 
 Aucune commande n'est obligatoire, mais le widget est surtout utile avec **Etat** et **Humidité mesurée**. Si votre appareil ne mesure pas l'humidité, vous pouvez choisir la commande d'un autre capteur de la pièce.
 

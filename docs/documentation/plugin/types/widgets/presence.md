@@ -38,7 +38,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Ajouter les personnes
 
-Ce widget est disponible à partir de la version 1.31.3.
+Ce widget est disponible à partir de la version 2.0.0.
 
 Ajoutez dans **Personnes** une commande info par personne (ou par animal), puis donnez à chacune :
 

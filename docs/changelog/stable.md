@@ -8,7 +8,16 @@ title: Changelog
 Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux dans leur dernière version.
 :::
 
-## Version 1.31.3 (à venir)
+## Version 2.0.0 (à venir)
+
+Plugin et application : mettez à jour les deux.
+
+**Jeedom Connect devient JeeConnect**
+
+- L'application change de nom et reçoit un nouveau moteur d'affichage : ouverture, défilement et animations plus fluides
+- Rien à refaire après la mise à jour : vos Jeedom, vos pages et vos réglages sont repris, sans vous reconnecter. Le plugin garde son nom, Jeedom Connect
+- JeeConnect arrive aussi sur ordinateur, avec les mêmes pages, les mêmes widgets et les mêmes réglages que sur le téléphone ([téléchargement](/download))
+- L'application parle maintenant aussi allemand et italien (Préférences → Langue)
 
 **Nouveau : widgets dynamiques**
 
@@ -16,6 +25,18 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Couleurs par famille de widgets (éclairage, chauffage, ouvrants...) : trois palettes, ou votre propre couleur pour une famille ou un seul widget
 - Pages Pièces, Scénarios, Batteries, Santé, Plugins, Messages, Timeline et détails d'un widget redessinées pour ce style. Les pages [Batteries](/docs/documentation/app/pages/batteries), [Santé](/docs/documentation/app/pages/health) et [Plugins](/docs/documentation/app/pages/plugins) montrent d'abord ce qui est à surveiller ou à mettre à jour, et la page [Messages](/docs/documentation/app/pages/messages) range les messages par jour, avec un filtre par plugin. La page [Timeline](/docs/documentation/app/pages/timeline) montre l'activité des dernières 24 heures et reprend l'icône et l'état de vos widgets
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
+
+**Sur ordinateur (Windows, macOS, Linux)**
+
+- Notifications et actions reçues tant que l'application est ouverte, même fenêtre fermée si elle reste près de l'horloge. Celles manquées sont affichées à l'ouverture suivante
+- Batterie, réseau, volume, disque et session de l'ordinateur envoyés à Jeedom, et commandes de l'équipement pour agir sur l'ordinateur
+- Écoute du mot-clé, démarrage avec l'ordinateur, raccourcis de l'application et déverrouillage par Windows Hello, Touch ID ou le mot de passe de la session
+- L'application prévient quand une nouvelle version est publiée et l'installe. L'option « Installer sans demander » le fait toute seule quand la fenêtre est fermée ([plus d'infos](/docs/documentation/app/preferences/misc#updates))
+
+**Pages redessinées**
+
+- [Programmations](/docs/documentation/integration/programmation) : la liste montre d'abord la prochaine exécution, avec les programmations à venir, sur événement et désactivées. Tout se règle sur une seule page, et une phrase résume quand la programmation s'exécute
+- Connexion : le QR code de l'équipement est proposé en premier, avec l'appareil photo ou depuis une image
 
 **17 nouveaux widgets**
 
@@ -83,6 +104,8 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Service Android : les déclencheurs « Démarrage de l'appareil » et « SMS reçu » suivent maintenant leur interrupteur. Ils étaient toujours actifs : ils sont activés après la mise à jour si vous utilisez déjà le service
 - Android, page Actions : la « Commande shell » envoyée par Jeedom peut être interdite, comme les autres actions
 - Fix menus modifiés pendant une courte coupure du réseau : le changement n'arrivait qu'à la connexion suivante
+- Fix connexion WebSocket : une adresse saisie avec `http://` ou `https://` dans le plugin est acceptée
+- Fix configuration illisible (plugin) : une erreur claire s'affiche dans l'application
 - Fix commande « Volume » du téléphone (plugin) : la valeur 0 était refusée
 
 **Widgets et éditeur**
@@ -113,10 +136,16 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 - Fix états : une prise à 0 W n'est plus montrée en marche, un volet dont la position n'est pas encore connue n'est plus compté fermé dans son groupe, et une valeur de 0 est bien écrite dans les sous-titres des portes, fenêtres, détecteurs et portails
 - Générique binaire : le sous-titre « Temps écoulé » donne aussi l'état, et un groupe dit « Activé / Désactivé » au lieu de « Ouvert / Fermé »
 - Fix grille avancée : un widget masqué par sa condition garde sa place, et un nouveau groupe prend la bonne hauteur
+- Fix action « Afficher une page » : le numéro d'un menu seul est accepté, comme il est saisi dans le plugin
+- Fix widget personnalisé sur un appareil : une information ou un widget lié ajouté ensuite dans le plugin n'apparaissait pas sur cet appareil
 - Et une centaine d'autres petites corrections dans l'éditeur, les historiques, les cartes, les raccourcis, la sauvegarde et le style Classique
 
 **Géolocalisation**
 
+- Android : une entrée ou une sortie de zone survenue téléphone éteint, ou pendant une mise à jour, est envoyée à Jeedom au démarrage suivant
+- Android : avec le tracking, la notification reste affichée quand le téléphone ne bouge pas. Le GPS, lui, est arrêté
+- Tracking : une position connue à plus de 100 m près n'est plus envoyée. Les entrées et les sorties de zone le sont toujours
+- Carte Google Maps : les options « Relief » et « Trafic » sont retirées
 - Android, version Play Store : l'option « Précision geofencing élevée » est retirée, Google n'acceptant plus ce fonctionnement à partir de janvier 2027. Pour des zones plus réactives, activez le tracking ([plus d'infos](/docs/documentation/integration/geoloc#geofencingTracking))
 
 **Sécurité**

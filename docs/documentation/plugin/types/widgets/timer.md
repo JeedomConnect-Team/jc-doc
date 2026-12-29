@@ -45,7 +45,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3. Il affiche un minuteur **géré par Jeedom ou par votre équipement** : plugin de minuterie, four, lave-linge, enceinte connectée... Il ne crée pas de minuteur dans l'application et ne fait pas sonner le téléphone.
+Ce widget est disponible à partir de la version 2.0.0. Il affiche un minuteur **géré par Jeedom ou par votre équipement** : plugin de minuterie, four, lave-linge, enceinte connectée... Il ne crée pas de minuteur dans l'application et ne fait pas sonner le téléphone.
 
 - **Temps restant** est la seule commande obligatoire : un nombre, ou un texte comme `12:30` ou `1:05:00`
 - **Unité** : pour un nombre, le widget utilise l'unité de la commande, sinon les secondes. Si le temps affiché est 60 fois trop grand ou trop petit, choisissez l'unité dans cette option

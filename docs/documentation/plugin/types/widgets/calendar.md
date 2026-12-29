@@ -34,7 +34,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les agendas
 
-Ce widget est disponible à partir de la version 1.31.3. Il lit les agendas du plugin **Agenda** de Jeedom, qui doit être installé et actif.
+Ce widget est disponible à partir de la version 2.0.0. Il lit les agendas du plugin **Agenda** de Jeedom, qui doit être installé et actif.
 
 Dans **Agendas**, touchez **+** et cochez un ou plusieurs agendas. Vous pouvez ensuite donner à chacun :
 

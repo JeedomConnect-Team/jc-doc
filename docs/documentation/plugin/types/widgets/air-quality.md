@@ -49,7 +49,7 @@ Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamique
 
 ## Choisir les commandes
 
-Ce widget est disponible à partir de la version 1.31.3.
+Ce widget est disponible à partir de la version 2.0.0.
 
 Aucune commande n'est obligatoire, mais il en faut au moins une parmi **CO2**, **Indice de qualité de l'air**, **PM2.5**, **PM10**, **COV** et **CO**. La température, l'humidité et le bruit s'ajoutent à titre d'information.
 
