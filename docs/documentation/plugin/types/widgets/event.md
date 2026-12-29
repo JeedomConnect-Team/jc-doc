@@ -18,7 +18,7 @@ Options communes à tous les widgets (voir [Gestion des widgets](./index.md#gest
 
 | Option | Type | Obligatoire | Description |
 |---|---|:---:|---|
-| **Commande à metre à jour** | Commande info |  | Commande info à mettre à jour |
+| **Commande à mettre à jour** | Commande info |  | Commande info à mettre à jour |
 | **Image Envoyer** | Image |  | Choix de l'icône à utiliser pour le bouton 'envoi' |
 | **Garder la dernière valeur** | Case à cocher |  | Conserver la dernière valeur pour ne pas avoir à le retaper |
 | **Widgets supplémentaires** | Liste de widgets |  | Widgets supplémentaires affichés dans la vue détails |
