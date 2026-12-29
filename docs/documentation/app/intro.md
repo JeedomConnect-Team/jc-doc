@@ -49,6 +49,7 @@ Choisissez l'un des **équipements** créés dans le plugin.
 
 - **Libre** : aucun appareil n'utilise cet équipement, vous pouvez le choisir.
 - **Attaché avec ...** : un autre appareil l'utilise déjà. Un administrateur peut le détacher de cet appareil et le prendre ; pour un autre utilisateur, l'équipement est grisé.
+- **Inactif** : l'équipement est désactivé dans Jeedom, il ne peut pas être choisi.
 
 :::tip
 Vous pouvez ensuite connecter d'autres Jeedom à la même application : voir [Sessions et multi Jeedom](/docs/documentation/app/multiJeedom).
