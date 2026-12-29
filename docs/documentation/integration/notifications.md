@@ -72,7 +72,7 @@ Vous pouvez créer plusieurs notification de type `Notifier tous`, il faut :
 <img src='../../../img/app/prefNotifications.png' width='400' />
 
 - **Suppression auto** : efface de l'application les notifications de plus d'un jour, d'une semaine ou d'un mois.
-- **Centrer le contenu** : centre le texte des notifications dans la page `Notifications` de l'application.
+- **Centrer le contenu** : centre le texte des notifications dans la page [Notifications](/docs/documentation/app/pages/notifications) de l'application.
 - **Canaux** *(Android)* : **+** en ajoute un, un appui le renomme, un glissement sur le côté le supprime, après confirmation. La roue dentée ouvre les réglages du téléphone, où se choisissent le son et l'importance. Le canal `Défaut` ne peut être ni renommé ni supprimé.
 - **Notifications** : **+** en ajoute une, un appui ouvre ses réglages, un glissement sur le côté la supprime, après confirmation (sauf la première, créée automatiquement). Le bouton **lecture** envoie une notification de test.
 

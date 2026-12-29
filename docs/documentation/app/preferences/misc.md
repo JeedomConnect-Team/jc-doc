@@ -30,7 +30,7 @@ Les logs peuvent ralentir l'application : activez-les le temps de reproduire un 
 
 ### Accès aux logs
 
-Affiche les logs enregistrés, à **partager** ou à **effacer**. Relisez-les avant de les publier : ils peuvent contenir l'adresse de votre Jeedom et votre clé API.
+Affiche les [logs](/docs/documentation/app/pages/logs#les-logs-de-lapplication) enregistrés, à **partager** ou à **effacer**. Relisez-les avant de les publier : ils peuvent contenir l'adresse de votre Jeedom et votre clé API.
 
 ### Mesures de performance
 

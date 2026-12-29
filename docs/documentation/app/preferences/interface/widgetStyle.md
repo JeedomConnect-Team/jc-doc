@@ -109,68 +109,14 @@ Pour changer la couleur **d'un seul widget** : appui long → **Personnaliser ce
 
 ## Les autres pages
 
-En style Dynamique, ces pages changent aussi :
+En style Dynamique, les pages de l'application changent aussi : elles commencent par un résumé et montrent d'abord ce qui demande votre attention. Chacune a sa propre documentation :
 
-- **Pièces** : une carte par pièce avec sa température, son humidité et son résumé. Touchez-la pour ouvrir la pièce : ses widgets y sont rangés par famille, avec des boutons pour éteindre toutes les lumières ou fermer tous les volets.
-- **Scénarios** : les scénarios s'affichent comme des widgets, dans des groupes à ouvrir.
-- **Batteries** : les équipements à surveiller d'abord, chaque widget rempli selon son niveau ([voir plus bas](#batteries)).
-- **Santé** : ce qui ne va pas d'abord, avec l'explication de Jeedom ([voir plus bas](#santé)).
-- **Plugins** : les mises à jour disponibles d'abord, à lancer une par une ou toutes ensemble ([voir plus bas](#plugins)).
-- **Messages** : les messages de Jeedom rangés par jour, à filtrer par plugin ([voir plus bas](#messages)).
-- **Timeline** : ce qui s'est passé jour par jour, avec l'icône et l'état des widgets ([voir plus bas](#timeline)).
-- **Page de détails** : la grande vue en haut, puis les informations, les réglages et l'historique.
+- [Pièces](/docs/documentation/app/pages/rooms) et [Scénarios](/docs/documentation/app/pages/scenarios) ;
+- [Batteries](/docs/documentation/app/pages/batteries), [Santé](/docs/documentation/app/pages/health) et [Plugins](/docs/documentation/app/pages/plugins) ;
+- [Messages](/docs/documentation/app/pages/messages) et [Timeline](/docs/documentation/app/pages/timeline) ;
+- [Page de détails](/docs/documentation/app/pages/details) d'un widget.
 
-<img src="../../../../../img/app/widgetStyleRooms.png"  width="240" /> <img src="../../../../../img/app/widgetStyleRoom.png"  width="240" /> <img src="../../../../../img/app/widgetStyleScenarios.png"  width="240" />
-
-### Batteries
-
-<img src="../../../../../img/app/widgetStyleBatteries.png"  width="240" /> <img src="../../../../../img/app/widgetStyleBattery.png"  width="240" />
-
-- La carte du haut indique combien de batteries sont à surveiller. Touchez `Critiques`, `Faibles` ou `Correctes` pour n'afficher que celles-là, puis touchez à nouveau pour tout revoir.
-- Les niveaux suivent les seuils définis dans Jeedom, ceux de l'équipement ou à défaut les seuils généraux.
-- Le bouton de tri de la barre du haut inverse l'ordre à l'intérieur de chaque niveau.
-- Touchez une batterie pour voir sa pièce, son type, la date de son remplacement et sa dernière mise à jour. **Pile remplacée** (profil administrateur) enregistre le remplacement dans Jeedom, après un curseur à glisser. Le pourcentage, lui, change quand l'équipement envoie sa nouvelle valeur.
-
-### Santé
-
-<img src="../../../../../img/app/widgetStyleHealth.png"  width="240" /> <img src="../../../../../img/app/widgetStyleHealthPlugin.png"  width="240" />
-
-- La carte du haut indique combien de points sont à vérifier, la version de Jeedom et la date de son démarrage. Touchez `Jeedom` ou `Plugins` pour n'afficher que cette partie, ou `mises à jour` pour ouvrir la page des plugins.
-- **À vérifier** regroupe les tests en échec de Jeedom, avec le conseil donné par Jeedom quand il y en a un, et les plugins qui ont un problème : démon arrêté, dépendances manquantes...
-- **Ressources** montre ce qu'il reste d'espace disque, de mémoire et de swap.
-- Touchez un plugin pour voir l'état de son démon, de ses dépendances et de ses tests. Un administrateur peut y démarrer ou redémarrer le démon, et l'arrêter si sa gestion automatique est désactivée dans Jeedom.
-
-« Démon inutilisé » pour le plugin Jeedom Connect est normal : son démon ne sert que si un équipement utilise le websocket.
-
-### Plugins
-
-<img src="../../../../../img/app/widgetStylePlugins.png"  width="240" /> <img src="../../../../../img/app/widgetStylePlugin.png"  width="240" />
-
-- La carte du haut indique combien de mises à jour sont disponibles. Touchez `mises à jour`, `en bêta` ou `désactivés` pour n'afficher que ces plugins, puis touchez à nouveau pour tout revoir.
-- Un administrateur peut mettre à jour un plugin avec le bouton de sa carte, ou plusieurs avec **Tout mettre à jour**, après un curseur à glisser. Si une mise à jour échoue, le plugin s'affiche en rouge : touchez-le pour lire la raison donnée par Jeedom.
-- La mise à jour de Jeedom lui-même et celle des plugins dont les mises à jour sont bloquées se font depuis Jeedom.
-- Touchez un plugin pour voir ses versions et ouvrir sa documentation, son changelog ou ses logs.
-
-### Messages
-
-<img src="../../../../../img/app/widgetStyleMessages.png"  width="240" /> <img src="../../../../../img/app/widgetStyleMessage.png"  width="240" />
-
-- La carte du haut indique combien de messages sont dans Jeedom, dont ceux d'aujourd'hui en orange sur l'anneau. Touchez le nom d'un plugin pour n'afficher que ses messages, puis touchez à nouveau pour tout revoir.
-- `× 3` à côté d'un nom : le même message est arrivé 3 fois. La date est celle de la dernière fois.
-- Touchez un message pour le lire en entier, le copier ou ouvrir les logs du plugin.
-- Un administrateur supprime un message en le glissant vers la gauche ou vers la droite, avec quelques secondes pour annuler. La corbeille de la barre du haut les supprime tous, après un curseur à glisser.
-- Le bouton de filtre de la barre du haut masque durablement les messages de certains plugins.
-
-### Timeline
-
-<img src="../../../../../img/app/widgetStyleTimeline.png"  width="240" /> <img src="../../../../../img/app/widgetStyleTimelineItem.png"  width="240" />
-
-- La carte du haut montre l'activité des dernières 24 heures, heure par heure. Touchez `Infos`, `Actions` ou `Scénarios`, ou le nom d'un dossier, pour n'afficher que ces événements, puis touchez à nouveau pour tout revoir.
-- Si une commande est utilisée par un de vos widgets, l'événement prend son icône et son état en toutes lettres : `Ouvert` plutôt que `1`. Sinon, la valeur envoyée par Jeedom est affichée telle quelle.
-- `× 9` sous une valeur : 9 événements de suite de la même commande ou du même scénario, regroupés sur une ligne qui montre le plus récent.
-- Touchez un événement pour revoir tout ce que la timeline garde de cette commande ou de ce scénario, et ouvrir son widget, son historique (si la commande est historisée) ou les logs du scénario (profil administrateur).
-
-Les commandes et les scénarios suivis, ainsi que leurs dossiers, se choisissent dans Jeedom, dans la configuration de chaque commande ou scénario. L'accès à la timeline s'active dans l'[équipement Jeedom Connect](/docs/documentation/plugin/equipment/add-equipment).
+En style Classique, ces pages gardent leur ancien affichage, plus simple.
 
 ## Personnaliser les widgets dynamiques {#personnaliser}
 

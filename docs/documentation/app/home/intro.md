@@ -22,17 +22,17 @@ En haut du menu :
 
 | Menu | Contenu |
 |---|---|
-| **Préférences** | Réglages de l'application sur cet appareil |
-| **Interface web** * | L'interface web de Jeedom, dans l'application |
-| **Notifications** | Les notifications reçues |
-| **Scénarios** * | Les scénarios de Jeedom |
-| **Programmations** * | Les [programmations](/docs/documentation/integration/programmation) |
-| **Timeline** * | La timeline de Jeedom |
-| **Batteries** | Le niveau de batterie de vos équipements |
-| **Santé** | L'état de santé de Jeedom |
-| **Plugins** | Les mises à jour des plugins |
-| **Messages** | Le centre de messages de Jeedom |
-| **Pièces** | Vos widgets rangés par pièce |
+| [**Préférences**](/docs/documentation/app/preferences/overview) | Réglages de l'application sur cet appareil |
+| [**Interface web**](/docs/documentation/app/pages/webInterface) * | L'interface web de Jeedom, dans l'application |
+| [**Notifications**](/docs/documentation/app/pages/notifications) | Les notifications reçues |
+| [**Scénarios**](/docs/documentation/app/pages/scenarios) * | Les scénarios de Jeedom |
+| [**Programmations**](/docs/documentation/integration/programmation) * | Les actions à exécuter à une heure choisie, ou quand un équipement change |
+| [**Timeline**](/docs/documentation/app/pages/timeline) * | La timeline de Jeedom |
+| [**Batteries**](/docs/documentation/app/pages/batteries) | Le niveau de batterie de vos équipements |
+| [**Santé**](/docs/documentation/app/pages/health) | L'état de santé de Jeedom |
+| [**Plugins**](/docs/documentation/app/pages/plugins) | Les mises à jour des plugins |
+| [**Messages**](/docs/documentation/app/pages/messages) | Le centre de messages de Jeedom |
+| [**Pièces**](/docs/documentation/app/pages/rooms) | Vos widgets rangés par pièce |
 | **Thème sombre** | Active ou désactive le thème sombre |
 
 \* *Ces menus ne sont affichés que s'ils sont autorisés dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).*

@@ -83,7 +83,7 @@ Choisissez ici un de vos widgets [Météo](/docs/documentation/plugin/types/widg
 
 ## Batteries
 
-Cette partie permet de choisir l'image des équipements de la page `Batteries` de l'application, selon des conditions.
+Cette partie permet de choisir l'image des équipements de la page [Batteries](/docs/documentation/app/pages/batteries) de l'application, selon des conditions.
 
 Trois variables sont disponibles :
 

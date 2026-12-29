@@ -49,4 +49,4 @@ Si vous aviez choisi un équipement du plugin Météo avec une version précéde
 
 Liste de boutons pour ajouter / trier les raccourcis de la barre du haut.
 
-Les boutons cochés sont affichés dans la barre du haut : notifications, affichage en cartes ou en vignettes, pièces, scénarios, batteries, santé, plugins, logs, messages, timeline, programmations... Faites glisser une ligne par sa poignée, à droite, pour changer l'ordre.
+Les boutons cochés sont affichés dans la barre du haut. La plupart ouvrent une [page de l'application](/docs/documentation/app/pages/overview) : notifications, affichage en cartes ou en vignettes, pièces, scénarios, batteries, santé, plugins, logs, messages, timeline, programmations... Faites glisser une ligne par sa poignée, à droite, pour changer l'ordre.

@@ -7,7 +7,7 @@ sidebar_position: 7
 
 ## Afficher historique dans les détails
 
-Affiche la courbe d'historique sur la page de détails d'un widget, si sa commande est historisée dans Jeedom. Option activée par défaut.  
+Affiche la courbe d'[historique](/docs/documentation/app/pages/history) sur la [page de détails](/docs/documentation/app/pages/details) d'un widget, si sa commande est historisée dans Jeedom. Option activée par défaut.  
 Désactivez-la pour des pages de détails plus courtes. Pour masquer l'historique d'un seul widget, utilisez ses options de personnalisation.
 
 ## Zoom par défaut

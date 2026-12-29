@@ -46,9 +46,9 @@ Cette partie est propre à JC et c'est ici que nous pouvons indiquer les premier
 - Appareil enregistré : indique le nom de l'appareil (mobile, tablette, ... ) lié à cet équipement
 - Notification : c'est via ce bouton que l'on configure les notifications de cet équipement : les canaux, les criticités, ...
 - Voiture : choix des favoris et de la navigation affichés dans Android Auto, Apple CarPlay et les voitures avec Android intégré. [Plus de détails](/docs/documentation/integration/car#configuration)
-- Accès scénarios : active le menu `Scénario` sur l'application
-- Accès à la timeline : active le menu `Timeline` sur l'application
-- Accès Interface web : active le menu `Interface web` sur l'application
+- Accès scénarios : active la page [Scénarios](/docs/documentation/app/pages/scenarios) de l'application
+- Accès à la timeline : active la page [Timeline](/docs/documentation/app/pages/timeline) de l'application
+- Accès Interface web : active la page [Interface web](/docs/documentation/app/pages/webInterface) de l'application
 - Accès Programmations : active le menu `Programmations` sur l'application ; `Voir` affiche les programmations existantes. [Plus de détails](/docs/documentation/integration/programmation)
 - Masquer la batterie sur page Equipement Jeedom : désactive l'affichage du niveau de la batterie de cet équipement sur la page Jeedom dédiée à la surveillance des équipements sur batterie
 - Commande info Volume : précise quelle(s) informations de volume doi(ven)t être conservée(s) dans la commande correspondante

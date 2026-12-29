@@ -16,7 +16,7 @@ Dans les deux écrans :
 
 ## Gestion des pièces
 
-Choisissez les pièces visibles dans l'application, parmi les objets de Jeedom. Elles forment la page **Pièces** du menu principal, où vos widgets sont rangés selon la pièce choisie dans leur configuration.
+Choisissez les pièces visibles dans l'application, parmi les objets de Jeedom. Elles forment la page [Pièces](/docs/documentation/app/pages/rooms) du menu principal, où vos widgets sont rangés selon la pièce choisie dans leur configuration.
 
 ## Gestion des résumés
 
