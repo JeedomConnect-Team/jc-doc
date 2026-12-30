@@ -5,12 +5,29 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import ThemedImage from '@theme/ThemedImage';
 import Icon from '@site/src/components/Download/icons';
-import { RELEASES, dateText, sizeText, useRelease, useSystem } from '@site/src/components/Download/release';
+import { RELEASES, dateText, sizeText, useIsArm, useRelease, useSystem } from '@site/src/components/Download/release';
 import styles from './download.module.css';
 
 const PLAY = 'https://play.google.com/store/apps/details?id=com.jeedomconnect.app';
 const APP_STORE = 'https://apps.apple.com/fr/app/jeeconnect/id1566533727';
 const MARKET = 'https://market.jeedom.com/index.php?v=d&p=market_display&id=4077';
+
+// [fichier, nom, pour quels appareils]
+const APKS = [
+  ['arm64', 'arm64-v8a', 'Téléphones et tablettes récents : le bon choix presque toujours.'],
+  ['arm32', 'armeabi-v7a', 'Appareils anciens, en 32 bits.'],
+  ['x64', 'x86_64', 'Émulateurs et quelques appareils Intel.'],
+  ['universal', 'Universel', 'Tous les appareils, mais bien plus lourd.'],
+];
+const COMPUTERS = [
+  ['x64', 'PC', 'Ordinateur Intel ou AMD, 64 bits.'],
+  ['arm64', 'Raspberry Pi', 'Raspberry Pi 4, 400, 5 et 500, avec un système 64 bits et un bureau.'],
+];
+const PACKAGES = [
+  ['deb', '.deb', 'Debian, Ubuntu, Mint, Raspberry Pi OS.'],
+  ['targz', '.tar.gz', 'Les autres distributions.'],
+];
+const LINUX_FILES = { x64: { deb: 'deb', targz: 'targz' }, arm64: { deb: 'debPi', targz: 'targzPi' } };
 
 const NAMES = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
 const mainFile = { windows: 'windows', macos: 'macos', linux: 'deb' };
@@ -56,6 +73,7 @@ function HeroButtons({ system, release }) {
     return <><Button to={APP_STORE} icon="apple">Installer depuis l'App Store</Button>{others}</>;
   }
   const file = release.files[mainFile[system]];
+  if (file && system === 'linux') return <Button to="#appareils" icon="linux">Choisir la version Linux</Button>;
   if (file) {
     return (
       <><Button to={file.url} icon={system === 'macos' ? 'apple' : system} detail={sizeText(file.size)}>
@@ -122,24 +140,65 @@ function Card({ icon, title, needs, isHere, children, buttons }) {
   );
 }
 
+/** Un choix parmi plusieurs, et à quoi correspond celui qui est pris */
+function Choice({ label, name, options, value, onChange }) {
+  return (
+    <fieldset className={styles.choice}>
+      <legend>{label}</legend>
+      <div>
+        {options.map(([key, text]) => (
+          <label key={key}>
+            <input type="radio" name={name} value={key} checked={key === value} onChange={() => onChange(key)} />
+            <span>{text}</span>
+          </label>
+        ))}
+      </div>
+      <small>{options.find(([key]) => key === value)[2]}</small>
+    </fieldset>
+  );
+}
+
+function AndroidCard({ isHere, release }) {
+  const [apk, setApk] = React.useState('arm64');
+  return (
+    <Card
+      icon="android" title="Android" needs="Android 7 ou plus récent, avec les services Google" isHere={isHere}
+      buttons={<>
+        <Button to={PLAY} icon="play">Google Play</Button>
+        <FileButton release={release} file={apk} isPlain>APK</FileButton>
+      </>}
+    >
+      <p>
+        Sur Google Play, avec Android Auto. L'<strong>APK</strong> ajoute les SMS, le nombre de pas, le mot clé
+        en arrière-plan... <Link to="/docs/documentation/intro#features">Comparer les deux</Link>
+      </p>
+      <Choice label="Variante de l'APK" name="apk" options={APKS} value={apk} onChange={setApk} />
+    </Card>
+  );
+}
+
+function LinuxCard({ isHere, release }) {
+  const isArm = useIsArm();
+  const [chosen, setComputer] = React.useState(null), [kind, setKind] = React.useState('deb');
+  const computer = chosen ?? (isHere && isArm ? 'arm64' : 'x64');
+  return (
+    <Card
+      icon="linux" title="Linux" needs="PC et Raspberry Pi, 64 bits" isHere={isHere}
+      buttons={<FileButton release={release} file={LINUX_FILES[computer][kind]}>Télécharger</FileButton>}
+    >
+      <Choice label="Ordinateur" name="linux-computer" options={COMPUTERS} value={computer} onChange={setComputer} />
+      <Choice label="Format" name="linux-package" options={PACKAGES} value={kind} onChange={setKind} />
+    </Card>
+  );
+}
+
 function Devices({ system, release }) {
   return (
     <section id="appareils" className={clsx('container', styles.section)}>
       <h2>Choisissez votre appareil</h2>
 
       <div className={styles.phones}>
-        <Card
-          icon="android" title="Android" needs="Android 7 ou plus récent, avec les services Google" isHere={system === 'android'}
-          buttons={<>
-            <Button to={PLAY} icon="play">Google Play</Button>
-            <FileButton release={release} file="arm64" isPlain>APK</FileButton>
-          </>}
-        >
-          <p>
-            Sur Google Play, avec Android Auto. L'<strong>APK</strong> ajoute les SMS, le nombre de pas, le mot clé
-            en arrière-plan... <Link to="/docs/documentation/intro#features">Comparer les deux</Link>
-          </p>
-        </Card>
+        <AndroidCard isHere={system === 'android'} release={release} />
 
         <Card
           icon="apple" title="iPhone et iPad" needs="iOS 16 ou plus récent" isHere={system === 'ios'}
@@ -169,16 +228,7 @@ function Devices({ system, release }) {
           <p>Le même fichier pour les Mac Intel et Apple.</p>
         </Card>
 
-        <Card
-          icon="linux" title="Linux" needs={release.files.debPi ? 'PC 64 bits, Raspberry Pi 4 ou plus récent' : '64 bits (x86-64)'} isHere={system === 'linux'}
-          buttons={release.files.targz || release.files.deb ? <>
-            <FileButton release={release} file="deb">.deb</FileButton>
-            <FileButton release={release} file="targz" isPlain>.tar.gz</FileButton>
-            {release.files.debPi && <FileButton release={release} file="debPi" isPlain>Raspberry Pi</FileButton>}
-          </> : <FileButton release={release} file="deb">.deb</FileButton>}
-        >
-          <p>Un paquet pour Debian, Ubuntu et Mint, une archive pour les autres.</p>
-        </Card>
+        <LinuxCard isHere={system === 'linux'} release={release} />
       </div>
 
       <div className={styles.car}>
@@ -225,26 +275,17 @@ function Steps() {
 }
 
 function Help({ release }) {
-  const { files } = release, deb = files.deb?.name ?? 'JeeConnect-….deb', targz = files.targz?.name ?? 'JeeConnect-….tar.gz';
-  const apks = [
-    ['arm64', 'arm64-v8a', 'téléphones et tablettes récents, le bon choix presque toujours'],
-    ['arm32', 'armeabi-v7a', 'appareils anciens'],
-    ['x64', 'x86_64', 'émulateurs et quelques appareils Intel'],
-    ['universal', 'universal', 'tous les appareils, mais bien plus lourd'],
-  ].filter(([key]) => files[key]);
+  const { files } = release;
   return (
     <section className={clsx('container', styles.section, styles.help)}>
       <h2>Aide à l'installation</h2>
       <div>
         <details>
           <summary>Android : quel APK choisir, et comment l'installer ?</summary>
-          {apks.length > 0 && (
-            <ul>
-              {apks.map(([key, name, text]) => (
-                <li key={key}><Link href={files[key].url}>{name}</Link> ({sizeText(files[key].size)}) : {text}</li>
-              ))}
-            </ul>
-          )}
+          <p>
+            Gardez <strong>arm64-v8a</strong>, déjà choisi dans la carte <a href="#appareils">Android</a>. Si Android répond que
+            l'application n'est pas compatible, prenez <strong>Universel</strong>.
+          </p>
           <p>
             Ouvrez le fichier téléchargé et autorisez l'installation si Android le demande. Play Protect peut proposer
             d'analyser l'application : c'est normal pour une application installée hors du Play Store.
@@ -273,10 +314,10 @@ function Help({ release }) {
 
         <details>
           <summary>Linux : installer le paquet ou l'archive</summary>
-          <p>Debian 12, Ubuntu 22.04, Mint 21 ou plus récents :</p>
-          <pre><code>sudo apt install ./{deb}</code></pre>
+          <p>Debian 12, Ubuntu 22.04, Mint 21, Raspberry Pi OS 12 ou plus récents, dans le dossier du fichier téléchargé :</p>
+          <pre><code>sudo apt install ./JeeConnect-*.deb</code></pre>
           <p>Autres distributions :</p>
-          <pre><code>tar -xzf {targz}{'\n'}cd jeedom-connect{'\n'}./install.sh</code></pre>
+          <pre><code>tar -xzf JeeConnect-*.tar.gz{'\n'}cd jeedom-connect{'\n'}./install.sh</code></pre>
           <p>Le script indique les bibliothèques à ajouter s'il en manque.</p>
         </details>
 

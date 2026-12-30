@@ -293,6 +293,72 @@
   flex: 1;
 }
 
+.choice {
+  min-width: 0;
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+
+.choice legend {
+  padding: 0;
+  margin-bottom: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.choice div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.choice label {
+  position: relative;
+  cursor: pointer;
+}
+
+.choice input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choice span {
+  display: block;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--jc-line);
+  border-radius: 99px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.choice label:hover span {
+  border-color: var(--jc-blue);
+}
+
+.choice input:checked + span {
+  border-color: var(--jc-blue);
+  background: var(--jc-tint);
+  color: var(--jc-blue);
+  font-weight: 600;
+}
+
+.choice input:focus-visible + span {
+  outline: 3px solid var(--jc-blue);
+  outline-offset: 2px;
+}
+
+.choice small {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--jc-soft);
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
 .cardButtons {
   display: flex;
   flex-wrap: wrap;

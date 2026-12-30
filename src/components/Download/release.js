@@ -86,6 +86,13 @@ export function useSystem() {
   return system;
 }
 
+/** Linux sur un processeur ARM, quand le navigateur le dit : beaucoup de Raspberry Pi se présentent comme un PC */
+export function useIsArm() {
+  const [isArm, setArm] = React.useState(false);
+  React.useEffect(() => setArm(/aarch64|arm/i.test(navigator.userAgent)), []);
+  return isArm;
+}
+
 export const sizeText = (bytes) => `${Math.round(bytes / 1024 / 1024)} Mo`;
 
 export const dateText = (date) =>
