@@ -29,4 +29,4 @@ Une tablette murale peut aussi servir de caméra. Son image est diffusée en **R
 
 *Exemple* : avec `Visage présent`, la tablette s'allume quand vous vous placez devant, et s'éteint quand vous partez.
 
-Un scénario peut démarrer et arrêter la diffusion avec la commande [`Modifier Préférences Appli`](/docs/documentation/plugin/equipment/commands), paramètre `Activer le serveur de streaming`.
+Un scénario peut démarrer et arrêter la diffusion avec la commande [`Modifier Préférences Appli`](/docs/documentation/plugin/equipment/actions#preferences), paramètre `Activer le serveur de streaming`.

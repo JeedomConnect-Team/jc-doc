@@ -47,7 +47,7 @@ En haut du menu :
 En dessous :
 
 - les **[Préférences](./preferences/overview.md)** : les réglages de l'application ;
-- les **[pages toutes faites](./pages/overview.md)** : notifications, pièces, scénarios, batteries... Certaines n'apparaissent que si elles sont [autorisées dans l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres) ;
+- les **[pages toutes faites](./pages/overview.md)** : notifications, pièces, scénarios, batteries... Certaines n'apparaissent que si elles sont [autorisées dans l'équipement](/docs/documentation/plugin/equipment/reglages#acces) ;
 - **Thème sombre** : passe du mode clair au mode sombre.
 
 ### À propos {#a-propos}

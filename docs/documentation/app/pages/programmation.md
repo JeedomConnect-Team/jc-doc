@@ -16,7 +16,7 @@ Quelques exemples :
 </Figures>
 
 :::info
-Cette page demande l'option **Accès Programmations** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).
+Cette page demande l'option **Accès Programmations** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/reglages#acces).
 :::
 
 ## Bon à savoir

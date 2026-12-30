@@ -21,7 +21,7 @@ Jeedom peut lancer des actions sur vos appareils : ce sont des commandes de leur
 | **Jouer un son** | ✅ | ✅ | Une adresse, un fichier de Jeedom ou de l'appareil |
 | **Allumer l'écran**, **éteindre l'écran** | ✅ | ✅ | Sur Android, éteindre l'écran demande de définir JeeConnect comme *application d'administration* |
 | **Envoyer un SMS** | ✅ | | Version APK seulement |
-| **Commande shell** (**Exécuter des commandes**) | ✅ | ✅ | Commande système. Ordinateur : refusée à l'origine. [Exemples](/docs/documentation/plugin/equipment/commands#shellexample) |
+| **Commande shell** (**Exécuter des commandes**) | ✅ | ✅ | Commande système. Ordinateur : refusée à l'origine. [Exemples](/docs/documentation/plugin/equipment/actions#shellexample) |
 
 Sur un ordinateur, la même page montre aussi les **dernières exécutions**.
 
@@ -31,7 +31,7 @@ Toute personne qui peut modifier votre Jeedom pourrait alors agir sur l'ordinate
 
 Sur iPhone et iPad, cette page n'existe pas : le système limite les actions, qui demandent que l'application soit ouverte.
 
-Toutes les commandes, avec leurs champs et leurs conditions, sont dans [Commandes de l'équipement](/docs/documentation/plugin/equipment/commands).
+Toutes les commandes, avec leurs champs et leurs conditions, sont dans [Commandes actions](/docs/documentation/plugin/equipment/actions).
 
 ## Quelques idées {#idees}
 

@@ -1,94 +1,175 @@
 ---
-sidebar_position: 2
+title: L'assistant de configuration
+description: "Créer les menus d'un appareil, remplir ses pages, choisir ses pièces, ses résumés et son fond d'écran."
 ---
 
-# Configuration de l'appareil
+L'assistant décide de **ce qu'un appareil affiche** : ses menus, ses pages, ses pièces, ses résumés et son fond d'écran.
 
-La configuration du contenu de l'application se passe dans l'assistant.
+Pour l'ouvrir, cliquez sur **Configurer l'appareil** dans les réglages de l'équipement, ou sur le premier bouton vert sous l'appareil, dans la page du plugin.
 
-L'assistant modifie la session choisie dans la liste **Sessions** de la page de l'équipement (la session principale si l'équipement n'en a qu'une). Voir [Sessions et multi Jeedom](/docs/documentation/app/multiJeedom#configurer-une-session).
+<Figures>
+  <Figure src="/img/plugin/assistant-bottom.webp" alt="L'assistant, ouvert sur le menu du bas" width="760px">À droite, l'assistant rappelle où se trouve dans l'application ce que vous réglez</Figure>
+</Figures>
 
-Le changement de configuration a lieu à chaque click sur le bouton `Sauvegarder`. Si l'application est démarrée, elle est automatiquement transférée. Vous pouvez recharger la configuration dans l'appli en appuyant sur le logo du 'menu hamburger'.  
-Si vous pensez avoir une erreur avant d'avoir sauvegardé (par exemple supprimé un élément par erreur), actualisez simplement la page.
-
-:::danger
-Le bouton `Réinitialiser` (suivi de `Sauvegarder`) remet toute la configuration à zéro, attention donc !
+:::tip Dans l'application aussi
+Les menus et le contenu des pages se règlent également [dans l'application](/docs/documentation/app/mise-en-page), d'un appui long. Les deux modifient la même configuration : l'assistant est plus pratique pour tout préparer, l'application pour ajuster.
 :::
+
+## Enregistrer {#enregistrer}
+
+**Rien n'est enregistré tant que vous n'avez pas cliqué sur Sauvegarder.** Une application ouverte reçoit alors la nouvelle configuration tout de suite.
+
+- **Vous vous êtes trompé ?** Fermez l'assistant sans sauvegarder, puis rouvrez-le.
+- **Réinitialiser** vide toute la configuration. Là encore, rien n'est perdu avant de sauvegarder.
+- Si l'appareil a plusieurs [sessions](/docs/documentation/app/multiJeedom#configurer-une-session), une liste en haut de la fenêtre indique laquelle vous modifiez.
 
 ## Menu du bas
 
-![](/img/plugin/assistantBottom.png)
+Les menus du bas sont les grandes parties de votre application : *Accueil*, *Étage*, *Jardin*... Ils sont **facultatifs**, et la barre n'apparaît qu'à partir de **deux menus**.
 
-Cette partie est assez explicite, elle permet de configurer les onglets qui apparaissent en bas de l'écran. Vous avez la possibilité de choisir vos icônes parmis tout un panel : celles de Jeedom, celles proposées par Material Design, ou encore sur Font Awesome(un moteur de recherche est intégré).  
-La configuration de cette partie est optionnelle, et n'est à réaliser que si vous souhaitez utiliser ces onglets.
+**Ajouter un menu** ouvre ses réglages. Un clic sur un menu existant permet de le modifier.
+
+<Figures>
+  <Figure src="/img/plugin/assistant-menu.webp" alt="Les réglages d'un menu du bas" width="560px" />
+</Figures>
+
+| Réglage | Effet |
+|---|---|
+| **Actif** | Décoché, le menu disparaît de l'application sans être supprimé |
+| **Visible sous condition** | N'affiche le menu que si une condition est vraie, par exemple quand l'alarme est activée |
+| **Nom**, **Icône** | Ce que montre la barre. Préférez un nom court |
+| **Mode de grille** | La [grille](/docs/documentation/app/mise-en-page/grilles) de ses pages : standard ou avancée |
+| **Swipe Up**, **Swipe Down**, **Action** | Ce que font un glissement vers le haut, vers le bas, ou un appui sur le menu |
+
+La double flèche bleue change l'ordre, le bouton rouge supprime le menu. Tous les réglages sont détaillés dans [Les menus](/docs/documentation/app/mise-en-page/menus).
+
+### L'identifiant d'un menu {#id}
+
+Certaines commandes et conditions demandent l'`id` d'un menu, par exemple [`Afficher page`](./actions.md#affichage). Il s'affiche quand la souris passe sur le menu, dans l'assistant.
 
 ## Menu du haut
 
- ![](/img/plugin/assistantTop.png)
+Les menus du haut découpent un menu du bas en plusieurs pages : *Entrée*, *Séjour*, *Cuisine*... Ils sont facultatifs eux aussi.
 
- Cette partie est également explicite. Un menu sous forme d'onglets en haut de l'écran que vous pouvez 'slider'. Egalement facultatif.
+<Figures>
+  <Figure src="/img/plugin/assistant-top.webp" alt="Les menus du haut, sous le menu Accueil" width="760px" />
+</Figures>
+
+Choisissez d'abord le menu du bas dans la liste **Sous menu de**, puis ajoutez les pages. La flèche verte déplace une page vers un autre menu du bas.
+
+:::note
+En créant le **premier** menu du haut, les widgets déjà présents dans le menu du bas passent dans cette nouvelle page.
+:::
 
 ## Pièces
 
- Chaque widget peut être associé à une pièce à ajouter dans cette partie.  Chaque pièce correspond à un objet Jeedom.  
+Ajoutez ici les objets de Jeedom qui doivent apparaître dans la page [Pièces](/docs/documentation/app/pages/rooms) de l'application, et mettez-les dans l'ordre voulu. Un widget apparaît dans sa pièce si elle est dans cette liste.
 
 ## Résumés
 
- Vous avez la possibilité de choisir les résumés Jeedom que vous souhaitez rappatrier sur l'application JeedomConnect.  
- Depuis l'onglet 'Résumé', vous pourrez :
+Les résumés domotiques de Jeedom (lumières allumées, volets ouverts, température...) que l'application peut afficher pour la maison et pour chaque pièce.
 
-- Ajouter un résumé, après l'avoir sélectionné dans la liste déroulante  
-- Importer l'ensemble des résumés existants (le bouton est caché si vous avez déjà tous les résumés dans l'application)
+<Figures>
+  <Figure src="/img/plugin/assistant-summaries.webp" alt="La liste des résumés" width="760px" />
+</Figures>
 
-![](/img/JC_assistant_summary.png)
+**Ajouter ce résumé** ajoute celui de la liste, **Importer tous les résumés** les prend tous. Cliquez ensuite sur un résumé pour changer son nom et ses images :
 
-Il vous est ensuite possible de cliquer sur chaque résumé pour personnaliser les icônes et leurs conditions d'affichage.  
-![](/img/JC_summary_conditions.png)
+<Figures>
+  <Figure src="/img/plugin/assistant-summary-edit.webp" alt="Les réglages d'un résumé" width="700px" />
+</Figures>
 
-Deux variables sont disponibles : `#value#` et `#total#` :  
+**Images sous conditions** change l'image selon l'état. Deux variables sont disponibles :
 
-- `#value#` correspond à la donnée du résumé remontée par Jeedom (nombre de volets ouverts par exemple)
-- `#total#` correspond au nombre total de commandes rattachées à ce résumé (nombre de volets total sur le résumé par exemple)
+| Variable | Valeur | Exemple |
+|---|---|---|
+| `#value#` | La valeur du résumé | Le nombre de volets ouverts |
+| `#total#` | Le nombre de commandes du résumé | Le nombre total de volets |
 
-## Widgets / Composants
+*Exemple* : `#value# == #total#` affiche une image spéciale quand **tous** les volets sont ouverts.
 
- ![](/img/plugin/assistantWidget.png)
- Définissez d'abord l'emplacement où placer le widget/composant : sur quel menu / sous-menu que vous voulez le configurer.
- Vous pouvez ensuite filtrer sur le type de widget/composant que vous allez ajouter (ne sont proposés que les types de widget déjà créés).  
- Sélectionnez le widget ou composant que vous souhaitez ajouter, puis enfin cliquez sur le **Ajouter cet élément** pour l'ajouter à votre configuration.  
+## Widgets et composants {#widgets}
 
-- **Ajouter un groupe** : Vous pouvez ranger vos widgets dans un menu dépliable (type "acordéon").  
+C'est ici que vous remplissez les pages.
 
-  ![](/img/plugin/assistantAddGroup.png)  
+<Figures>
+  <Figure src="/img/plugin/assistant-widgets.webp" alt="Le contenu de la page Salon, avec un groupe Volets" width="760px" />
+</Figures>
 
-  - **Actif** : Le groupe sera (ne sera pas) affiché dans l'application.
-  - **Développé par défaut** : Le comportement par défaut (plié / déplié) du menu.  
-  
- Différentes actions sur possible sur chaque élément :  
- ![](/img/btn-action-widget.png)  
+<Steps>
 
-- les flèches bleues permettent de monter ou descendre le widget par rapport aux autre widgets sur la même page. Elles permettent aussi de faire entrer ou sortir un widget dans un groupe  
-- le moins rouge permet d'enlever le widget de la page (ça ne supprime pas le widget dans Jeedom)
-- la flèche verte (vers la droite) permet de déplacer le widget sur une autre page
+1. **Emplacement des widgets** : choisissez la page à remplir.
+2. **Élément** : choisissez le widget ou le composant. **Pièce** et **Type d'élément** raccourcissent la liste, **Masquer les éléments déjà présents** retire ceux qui sont déjà dans la page.
+3. Cliquez sur **Ajouter cet élément**, et recommencez.
+4. Cliquez sur **Sauvegarder**.
+
+</Steps>
+
+La liste contient les widgets déjà créés. Il en manque un ? Voir [Créer un widget](/docs/documentation/widgets/creer).
+
+À droite de chaque élément :
+
+| Bouton | Effet |
+|---|---|
+| Double flèche **bleue** | Glisser l'élément à sa place |
+| Flèches **orange** | Monter ou descendre d'un cran, y compris pour entrer dans un groupe ou en sortir |
+| Moins **rouge** | Retirer l'élément de la page. Le widget n'est **pas** supprimé de Jeedom |
+| Flèche **verte** | Le déplacer dans une autre page |
+
+Un clic sur le **nom** d'un widget ouvre ses réglages. Un œil barré signale un widget désactivé. Au survol, vous voyez son `id` et son `widgetId`, utiles pour les [commandes](./actions.md#affichage).
+
+Avec [plusieurs Jeedom](/docs/documentation/app/multiJeedom#widgets-dun-autre-jeedom-dans-une-page), les widgets d'un autre Jeedom sont marqués d'un nuage. Ils se modifient sur leur propre Jeedom.
+
+### Les groupes {#groupes}
+
+**Ajouter un groupe** crée un bloc dépliable, pour ranger plusieurs éléments sous un titre.
+
+<Figures>
+  <Figure src="/img/plugin/assistant-group.webp" alt="Les réglages d'un groupe" width="420px" />
+</Figures>
+
+| Réglage | Effet |
+|---|---|
+| **Actif** | Affiche ou masque le groupe |
+| **Nom**, **Couleur du titre** | Le titre du groupe, et sa couleur |
+| **Développé par défaut** | Le groupe est ouvert à l'affichage de la page |
 
 ## Fond d'écran
 
- ![](/img/plugin/assistantBackground.png)
+L'image derrière toutes les pages. Elle peut changer selon le menu affiché, l'heure ou une valeur de Jeedom.
 
- Dans cette section, vous pouvez configurer l'arrière plan général de l'application. Plus d'options sont disponibles dans [l'application](/docs/documentation/app/apparence/fond-ecran).
+<Figures>
+  <Figure src="/img/plugin/assistant-background.webp" alt="Le fond d'écran et ses conditions" width="760px" />
+</Figures>
+
+**La première condition vraie, en partant du haut, l'emporte.** Si aucune ne l'est, l'image du haut est utilisée. Les variables et des exemples sont dans [Fond d'écran](/docs/documentation/app/apparence/fond-ecran).
 
 ## Météo
 
-Choisissez ici un de vos widgets [Météo](/docs/documentation/widgets/types/weather) : la météo s'affiche alors avec l'[horloge de la barre du haut](/docs/documentation/app/apparence/barre-du-haut#afficher-lhorloge). Le widget n'a pas besoin d'être placé dans un menu. Ce choix se fait aussi [dans l'application](/docs/documentation/app/apparence/barre-du-haut#météo-de-lhorloge).
+Choisissez un de vos widgets [Météo](/docs/documentation/widgets/types/weather) : le temps s'affiche avec l'[horloge de la barre du haut](/docs/documentation/app/apparence/barre-du-haut#afficher-lhorloge). Ce widget n'a pas besoin d'être dans une page. Ce choix se fait aussi [dans l'application](/docs/documentation/app/apparence/barre-du-haut#météo-de-lhorloge).
 
 ## Batteries
 
-Cette partie permet de choisir l'image des équipements de la page [Batteries](/docs/documentation/app/pages/batteries) de l'application, selon des conditions.
+L'image de chaque équipement dans la page [Batteries](/docs/documentation/app/pages/batteries) de l'application.
 
-Trois variables sont disponibles :
+<Figures>
+  <Figure src="/img/plugin/assistant-batteries.webp" alt="Les images des batteries selon des conditions" width="760px" />
+</Figures>
 
-- `#plugin#` : identifiant du plugin de l'équipement
-- `#battery#` : niveau de la batterie, en %
-- `#level#` : état de la batterie, `good`, `warning` ou `critical`
+| Variable | Valeur |
+|---|---|
+| `#plugin#` | L'identifiant du plugin de l'équipement, par exemple `'zigbee'` |
+| `#battery#` | Le niveau de la batterie, en % |
+| `#level#` | L'état de la batterie : `'good'`, `'warning'` ou `'critical'` |
 
-Les conditions acceptent les opérateurs `==`, `!=`, `<`, `>`, `<=`, `>=`, `&&` (et), `||` (ou).
+## Écrire une condition {#conditions}
+
+Les conditions de l'assistant utilisent toutes les mêmes opérateurs :
+
+| | |
+|---|---|
+| `==` `!=` | égal, différent |
+| `<` `>` `<=` `>=` | plus petit, plus grand |
+| `&&` `\|\|` | et, ou |
+
+Un texte s'écrit entre apostrophes : `#level# == 'critical'`. Les boutons à droite du champ insèrent une commande de Jeedom ou une variable.

@@ -78,7 +78,7 @@ La position est relevée régulièrement pendant vos déplacements. Le GPS s'arr
 
 Sur Android, une notification reste affichée tant que le tracking est actif, même à l'arrêt : le système l'impose.
 
-**Pour économiser la batterie**, activez le tracking seulement quand il est utile, avec la commande `Modifier Préférences Appli` et son paramètre `Activer le tracking` ([voir les commandes](/docs/documentation/plugin/equipment/commands)). Par exemple :
+**Pour économiser la batterie**, activez le tracking seulement quand il est utile, avec la commande `Modifier Préférences Appli` et son paramètre `Activer le tracking` ([voir la commande](/docs/documentation/plugin/equipment/actions#preferences)). Par exemple :
 
 - à la sortie du lieu `Travail` : activer le tracking ;
 - à l'entrée du lieu `Maison` : le désactiver.

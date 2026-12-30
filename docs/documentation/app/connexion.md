@@ -15,7 +15,7 @@ Au premier lancement, l'application propose de vous connecter à Jeedom.
 
 ## Avec le QR code
 
-C'est la méthode la plus simple : il n'y a rien à saisir. Le QR code se trouve dans le plugin, sur la [page de votre équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-informations).
+C'est la méthode la plus simple : il n'y a rien à saisir. Le QR code se trouve dans le plugin, sur la [page de votre équipement](/docs/documentation/plugin/equipment/reglages#informations).
 
 - **Scanner le QR code** ouvre l'appareil photo.
 - **QR code depuis une image** lit une image du QR code enregistrée sur votre appareil.

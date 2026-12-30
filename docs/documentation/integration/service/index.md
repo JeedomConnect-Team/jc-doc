@@ -43,7 +43,7 @@ Pour que cela fonctionne tout le temps, l'application doit rester en route :
 | **Ordinateur** | [Rester dans la zone de notification](./ordinateur.md), pour que fermer la fenêtre ne quitte pas l'application |
 | **iPhone, iPad** | Rien : le système n'autorise pas de service. La batterie est envoyée quand l'application est ouverte, et les actions qui existent sur iPhone demandent qu'elle soit ouverte |
 
-La liste complète des informations et des actions est dans [Commandes de l'équipement](/docs/documentation/plugin/equipment/commands).
+Les listes complètes : [Commandes infos](/docs/documentation/plugin/equipment/commands) et [Commandes actions](/docs/documentation/plugin/equipment/actions).
 
 ## Un exemple {#exemple}
 

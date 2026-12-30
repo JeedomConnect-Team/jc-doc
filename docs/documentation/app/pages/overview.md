@@ -25,7 +25,7 @@ En plus de vos menus, l'application a des pages toutes faites, qui n'ont besoin 
 | [Interface web](/docs/documentation/app/pages/webInterface) | Ouvrir Jeedom dans l'application | **Accès Interface web** |
 | [Lanceur d'applications](/docs/documentation/app/pages/appLauncher) | Ouvrir les applications de l'appareil | Bouton de la barre du haut seulement |
 
-Les accès de la dernière colonne s'activent dans le plugin, dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres). Sans eux, la page n'est pas dans le menu.
+Les accès de la dernière colonne s'activent dans le plugin, dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/reglages#acces). Sans eux, la page n'est pas dans le menu.
 
 Trois autres pages s'ouvrent depuis les précédentes ou depuis un widget : la [page de détails](/docs/documentation/app/pages/details) d'un widget, son [historique](/docs/documentation/app/pages/history) et les [logs](/docs/documentation/app/pages/logs).
 

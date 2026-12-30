@@ -8,7 +8,7 @@ La page **Interface web** ouvre Jeedom dans l'application, comme dans un navigat
 - Le bouton ou le geste retour revient d'abord à la page précédente de Jeedom, puis quitte l'interface web.
 
 :::info
-Cette page demande une connexion à Jeedom et l'option **Accès Interface web** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).
+Cette page demande une connexion à Jeedom et l'option **Accès Interface web** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/reglages#acces).
 :::
 
 Vous pouvez la protéger par un code ou une empreinte dans les préférences de [sécurité](/docs/documentation/app/preferences/security).

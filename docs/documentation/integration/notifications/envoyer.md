@@ -21,7 +21,7 @@ Un titre et un message suffisent dans la plupart des cas. La suite de cette page
 | `gotoPageId` | `id` d'une page | Ajoute un **bouton** qui ouvre la page |
 | `gotoWidgetId` | `widgetId` d'un widget | Ajoute un **bouton** qui ouvre le détail du widget |
 | `files` | chemins de fichiers sur Jeedom | Joint des [images ou des fichiers](./images.md) |
-| `launchActivity` | *package* d'une application, par exemple `com.android.chrome` | *Android seulement.* Lance cette application en touchant la notification ou un de ses boutons. Demande la même autorisation que la commande [`Lancer App`](/docs/documentation/plugin/equipment/commands) |
+| `launchActivity` | *package* d'une application, par exemple `com.android.chrome` | *Android seulement.* Lance cette application en touchant la notification ou un de ses boutons. Demande la même autorisation que la commande [`Lancer App`](/docs/documentation/plugin/equipment/actions#autorisations) |
 | `message` | texte | Remplace le champ `Message`. Seulement dans le champ `Titre` |
 
 :::info Où trouver les identifiants ?

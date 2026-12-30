@@ -10,7 +10,7 @@ La page **Scénarios** montre tous les scénarios de Jeedom, rangés dans leurs 
 </Figures>
 
 :::info
-Cette page demande l'option **Accès scénarios** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).
+Cette page demande l'option **Accès scénarios** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/reglages#acces).
 :::
 
 ## Utiliser la page

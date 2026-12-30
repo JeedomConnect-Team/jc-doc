@@ -88,7 +88,7 @@ Sur la page de l'équipement, choisissez la session dans la liste **Sessions**, 
 - Une [session protégée](#sessions-protégées) reste verrouillée : l'application demande de la déverrouiller.
 - Une [session au démarrage](#session-au-démarrage) choisie dans l'application reste prioritaire au lancement suivant.
 
-Pour changer de session automatiquement (par exemple une tablette qui passe sur la session « Nuit » le soir), utilisez dans un scénario la commande action **Session** de l'équipement. La commande info **Session affichée** donne le nom de la session affichée. Voir [Commandes](/docs/documentation/plugin/equipment/commands).
+Pour changer de session automatiquement (par exemple une tablette qui passe sur la session « Nuit » le soir), utilisez dans un scénario la commande action **Session** de l'équipement. La commande info **Session affichée** donne le nom de la session affichée. Voir [Commandes infos](/docs/documentation/plugin/equipment/commands).
 
 ### Ce qui change avec la session
 

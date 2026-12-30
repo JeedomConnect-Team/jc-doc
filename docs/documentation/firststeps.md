@@ -85,7 +85,7 @@ Vous aurez besoin d'autoriser l’accès à l’appareil photo pour scanner le Q
 ### En cas de problème de synchronisation
 
 - Vérifiez que le téléphone est connecté **en Wi-Fi** sur le même réseau local que Jeedom.
-- Vérifiez l’adresse IP et le port renseignés dans l’équipement (*ils doivent correspondre à vos accès Jeedom*).
+- Vérifiez les [adresses de Jeedom](/docs/documentation/plugin/plugin-config#adresses) dans la configuration du plugin.
 - Régénérez et rescannez le QR code si nécessaire.
 
 ---

@@ -1,76 +1,98 @@
 ---
 id: add-equipment
-sidebar_position: 1
+title: Ajouter un appareil
+description: "Créer l'équipement d'un appareil, y connecter l'application, changer d'appareil, copier une configuration."
 ---
 
-# Ajouter des équipements
+import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';
 
-Vous pouvez ajouter des équipements dans le plugin de façon standard.
+<MovedAnchors dir="plugin/equipment" to={{
+  configuration: 'reglages',
+  'la-partie-général': 'reglages#general',
+  'la-partie-paramètres': 'reglages#connexion',
+  'la-partie-informations-position': 'reglages#position',
+  'la-partie-informations': 'reglages#informations',
+  'la-partie-partager-le-fichier-de-configuration': 'reglages#partager',
+}} />
 
-:::caution
-1 équipement = 1 appareil muni de l'application
+Pour qu'un téléphone, une tablette ou un ordinateur se connecte, créez son équipement dans Jeedom, puis scannez son QR code.
+
+## Créer l'équipement {#creer}
+
+<Steps>
+
+1. Dans Jeedom, ouvrez `Plugins` → `Communication` → `Jeedom Connect`, puis cliquez sur **Ajouter un Appareil**.
+2. Donnez-lui un **nom** qui dit de quel appareil il s'agit, par exemple « Téléphone de Léa ».
+3. Choisissez son **objet parent**, cochez **Activer**, et choisissez l'**utilisateur** Jeedom de la personne qui s'en servira.
+4. Cliquez sur **Sauvegarder**. Le QR code apparaît à droite.
+
+</Steps>
+
+Avec les **DNS Jeedom**, le plugin coche lui-même **Activer le polling**. Le reste peut attendre : tous les réglages sont décrits dans [Réglages de l'équipement](./reglages.md).
+
+## Connecter l'application {#connecter}
+
+<Steps>
+
+1. Sur l'appareil, ouvrez JeeConnect et touchez **Scanner le QR code**.
+2. Visez le QR code de l'équipement, sur l'écran de votre ordinateur.
+
+</Steps>
+
+L'application reçoit l'adresse, l'utilisateur et l'équipement : il n'y a rien à saisir. L'appareil est maintenant **attaché** à cet équipement.
+
+Pas d'appareil photo, ou pas d'ordinateur à portée de main ? L'application sait aussi se connecter avec une adresse, un utilisateur et un mot de passe : voir [Se connecter](/docs/documentation/app/connexion).
+
+:::warning Le QR code ouvre votre maison
+Il contient de quoi se connecter à la place de l'utilisateur choisi. Ne le publiez pas, même dans une demande d'aide sur le forum.
 :::
 
-![config](/img/eqConfig.png)
+Il reste à remplir les pages, avec l'[assistant de configuration](./deviceConfig.md) ou [dans l'application](/docs/documentation/app/mise-en-page).
 
-A la création d'un équipement, une clé API, ainsi qu'un QR Code est automatiquement généré avec les informations de configuration du plugin. Lors du démarrage de l'application, vous pourrez alors entrer manuellement vos identifiants jeedom, ou bien scanner le QR Code. Une fois connecté, l'équipement et l'appareil sont liés. Pour vous connecter avec un autre appareil, il vous faut le *détacher*  en cliquant sur le bouton associé.
+## Changer d'appareil {#changer}
 
-La configuration d'un équipement consiste en un fichier JSON configurable avec l'assistant, et que vous pouvez exporter / importer. Si vous voulez par exemple cloner un équipement, ajoutez en un nouveau et utiliser l'exportation / importation.  
+Vous avez un nouveau téléphone ? **Gardez le même équipement** : vous retrouvez vos pages, vos notifications et vos commandes, et vos scénarios continuent de fonctionner.
 
-Le dernier bouton permet lui de transmettre votre fichier de configuration complet, en cas de problème, au développeur. Ce fichier ne DOIT PAS être importé sur un autre équipement JeedomConnect.
+<Steps>
 
-## Configuration
+1. Sur la page de l'équipement, à la ligne **Appareil enregistré**, cliquez sur **Détacher**.
+2. Sur le nouveau téléphone, scannez le QR code.
 
-La page de configuration d'un équipement est décomposée en plusieurs parties :
+</Steps>
 
-### La partie Général
+Sans détacher l'ancien, l'équipement est indiqué comme **attaché** à lui dans l'application. Un administrateur de Jeedom peut quand même le reprendre depuis le nouveau téléphone ; pour les autres utilisateurs, il est grisé.
 
-Cette partie reprend les éléments standard trouvé sur n'importe quel équipement Jeedom :  
+Les réglages faits dans l'application elle-même (thème, apparence, tailles des widgets...) ne sont pas dans l'équipement : passez par la [sauvegarde de l'application](/docs/documentation/app/preferences/backup).
 
-- le nom de l'équipement
-- l'objet parent dans lequel l'équipement doit être placé
-- la(les) catégorie(s) à rattacher
-- les options de visibilité (sur le dashboard Jeedom) et d'activation
+## Copier une configuration {#copier}
 
-### La partie Paramètres
+Les menus, les pages et leur contenu peuvent passer d'un équipement à l'autre, avec les boutons de la ligne **Configuration de l'équipement**.
 
-Cette partie est propre à JC et c'est ici que nous pouvons indiquer les premiers éléments de configurations de cette équipement.  
+<Figures>
+  <Figure src="/img/plugin/equipment-config.webp" alt="Les lignes Sessions, Assistant et Configuration de l'équipement" width="640px" />
+</Figures>
 
-- Activer la connexion par Websocket : permet d'avoir une connexion bidirectionnel, mais nécessite [une configuration particulière](/docs/tutorials/connection) (*incompatible avec le polling*)
-- Activer le polling : lorsque les DNS Jeedom sont utilisés comme moyen de connexion, il est préférable d'activer cette option, afin que le rafraichissement des données s'effectue correctement (*incompatible avec le websocket*)
-- Utilisateur : spécifie l'utilisateur Jeedom qui sera "propriétaire" de cet équipement, et donc quels droits, niveau exécution des commandes, sont possibles. Ce sont également les informations d'authentification (user/mot de passe) de cet utilisateur qui seront demandées lors de la connexion.
-- Mot de passe : définit le mot de passe à demander pour toutes les actions sur les commandes verrouillées par mot de passe
-- Sessions : les différentes mises en page de cet appareil (session principale et autres sessions). La liste choisit la session sur laquelle agissent l'assistant, l'export, l'import et la copie ; les boutons ajoutent, renomment ou suppriment une session. [Plus de détails](/docs/documentation/app/multiJeedom#les-sessions)
-- Assistant : c'est via ce bouton que l'on configure les pages, widgets, composants, ..., à ajouter sur l'équipement (dans la session choisie au-dessus). [Plus de détails](deviceConfig)
-- Configuration de l'équipement : permet d'exporter ou d'importer une configuration, ou de la recopier vers d'autres équipements (`Copier vers`)
-- Appareil enregistré : indique le nom de l'appareil (mobile, tablette, ... ) lié à cet équipement
-- Notification : c'est via ce bouton que l'on configure les notifications de cet équipement : les canaux, les criticités, ...
-- Voiture : choix des favoris et de la navigation affichés dans Android Auto, Apple CarPlay et les voitures avec Android intégré. [Plus de détails](/docs/documentation/integration/car/configurer)
-- Accès scénarios : active la page [Scénarios](/docs/documentation/app/pages/scenarios) de l'application
-- Accès à la timeline : active la page [Timeline](/docs/documentation/app/pages/timeline) de l'application
-- Accès Interface web : active la page [Interface web](/docs/documentation/app/pages/webInterface) de l'application
-- Accès Programmations : active le menu `Programmations` sur l'application ; `Voir` affiche les programmations existantes. [Plus de détails](/docs/documentation/integration/programmation)
-- Masquer la batterie sur page Equipement Jeedom : désactive l'affichage du niveau de la batterie de cet équipement sur la page Jeedom dédiée à la surveillance des équipements sur batterie
-- Commande info Volume : précise quelle(s) informations de volume doi(ven)t être conservée(s) dans la commande correspondante
+| Bouton | Utilité |
+|---|---|
+| **Copier vers** | Recopie la mise en page vers un ou plusieurs autres équipements |
+| **Exporter** | Enregistre la mise en page dans un fichier |
+| **Importer** | Relit un fichier exporté, dans la session de votre choix ou dans une nouvelle |
 
-### La partie Informations Position
+Ces trois boutons agissent sur la **session choisie** dans la liste juste au-dessus. Si l'équipement n'en a qu'une, vous n'avez pas à vous en occuper.
 
-Cette partie est propre à tout ce qui a trait à la géolocalisation.  
+<Figures>
+  <Figure src="/img/plugin/equipment-copy.webp" alt="La fenêtre Copier vers, avec la liste des équipements" width="420px">Choisir les équipements à remplir</Figure>
+</Figures>
 
-- Ajouter données à la position : permet d'ajouter les informations `altitude, activité et batterie` en plus des éléments standard `latitude,longitude` dans la commande `Position`
-- Afficher la position sur la carte globale : ajoute une pastille concernant la position de cet équiepement sur la carte `Localisation` disponible sur la page principale du plugin
-- Personnaliser le repère : modifie la pastille par défaut pour rendre plus visible cet équipement sur la carte
-- Personnaliser les Géofencing : permet de choisir/ajouter des zones de géofence à appliquer sur cette appareil et à créer les commandes correspondantes
+**Copier vers** peut aussi emporter les **personnalisations** des widgets. Si l'équipement visé a déjà une session du même nom, elle est **remplacée** après votre accord.
 
-### La partie Informations
+La copie n'emporte pas les tailles et les positions de la [grille avancée](/docs/documentation/app/mise-en-page/grille-avancee), qui dépendent de l'écran : voir le tutoriel [Copie des paramétrages](/docs/tutorials/recopie).
 
-- Clé API : identifiant uniquement de l'équipement, utilisé dans les échanges application `<=>` plugin
-- QR Code : vous permet de vous authentifier sur l'application sans avoir besoin de saisir la moindre info ! `Regénérer QR Code` le met à jour, par exemple après un changement d'adresse ou d'utilisateur
-
-:::tip
-Sauvegardez l'image sur votre téléphone, afin de pouvoir vous en servir à n'importe quel moment !
+:::tip Deux mises en page sur le même appareil
+Inutile de créer un deuxième équipement : ajoutez une [session](/docs/documentation/app/multiJeedom#les-sessions) avec le bouton **+**, vide ou copiée d'une autre.
 :::
 
-### La partie Partager le fichier de configuration
+## Désactiver ou supprimer {#supprimer}
 
-- Debug configuration : génère votre fichier de configuration, qui pourrait être demandé par le développeur pour investiguer sur un problème
+- **Désactivé** (case **Activer** décochée), l'équipement garde tout, mais l'application ne peut plus s'y connecter.
+- **Supprimer** efface l'équipement, ses pages et ses commandes. Vos widgets restent dans le plugin.

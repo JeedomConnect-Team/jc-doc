@@ -11,7 +11,7 @@ La page **Timeline** raconte ce qui s'est passé dans la maison, jour par jour :
 
 ## Mettre la timeline en place
 
-1. **Dans le plugin**, cochez **Accès à la timeline** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).
+1. **Dans le plugin**, cochez **Accès à la timeline** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/reglages#acces).
 2. **Dans Jeedom**, activez la timeline dans la configuration de chaque commande ou scénario à suivre. C'est aussi là que vous choisissez son dossier.
 
 Seuls les commandes et les scénarios choisis à l'étape 2 apparaissent.

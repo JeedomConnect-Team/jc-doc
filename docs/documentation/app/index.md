@@ -37,7 +37,7 @@ description: "Se connecter, organiser ses pages, changer l'apparence et régler 
 | | Enregistré | Qui est concerné |
 |---|---|---|
 | Les **widgets** et les **composants** | Dans le plugin | Tous vos appareils |
-| Les **menus** et le **contenu des pages** | Dans le plugin, avec l'[équipement](/docs/documentation/plugin/equipment/add-equipment) de l'appareil | Cet appareil, pour la [session](./multiJeedom.md#les-sessions) affichée |
+| Les **menus** et le **contenu des pages** | Dans le plugin, avec l'[équipement](/docs/documentation/plugin/equipment) de l'appareil | Cet appareil, pour la [session](./multiJeedom.md#les-sessions) affichée |
 | La **grille avancée** : place et taille des éléments | Dans l'application | Cet appareil, pour la session affichée |
 | Le **thème** et les autres **préférences** | Dans l'application | Cet appareil |
 

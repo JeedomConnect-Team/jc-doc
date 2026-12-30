@@ -14,7 +14,7 @@ Les réglages `Authentification au démarrage`, `Sécuriser préférences` et `S
 
 - **Aucun** ;
 - **Empreinte biométrique** : empreinte ou visage enregistré sur l'appareil, avec son code de déverrouillage en secours. Grisé si aucune biométrie n'est disponible ;
-- **Mot de passe** : le mot de passe de l'équipement, défini dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres) du plugin. Grisé s'il n'est pas défini.
+- **Mot de passe** : le mot de passe de l'équipement, défini dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/reglages#utilisateur) du plugin. Grisé s'il n'est pas défini.
 
 ## Authentification au démarrage
 

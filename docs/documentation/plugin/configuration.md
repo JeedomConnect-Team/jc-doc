@@ -1,130 +1,107 @@
 ---
 id: plugin-config
-title: Configuration du plugin
-sidebar_position: 1
+title: Configurer le plugin
+description: "Les adresses de Jeedom, le websocket, les caméras, les images personnelles et la localisation."
 ---
 
-La configuration du **Plugin** s'effectue depuis Jeedom : `Plugins` / `Communication` / `Jeedom Connect` / `Gestion` / `Configuration`.
+import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';
 
-## Logs et surveillance
+<MovedAnchors dir="plugin" to={{
+  'logs-et-surveillance': 'outils#logs',
+  'la-zone-des-dangers': 'outils#sauvegarder',
+}} />
 
-![Logs](/img/plugin/plugin-logs.png)
+Dans Jeedom : `Plugins` → `Communication` → `Jeedom Connect` → **Configuration**.
 
-En cas de problèmes, vous trouverez ici les logs du plugin. Activez le mode **Debug** pour plus d'informations.  
-En usage normal, il est fortement conseillé de rester sur le niveau **Defaut**.
+Tout est déjà rempli à l'installation. **Si l'application se connecte, vous n'avez rien à changer ici.** Une valeur grisée est celle que le plugin utilise tant que le champ est vide.
 
-## Démon
+## Les adresses de Jeedom {#adresses}
 
-![Démon](/img/plugin/plugin-daemon.png)
+<Figures>
+  <Figure src="/img/plugin/config-access.webp" alt="Les adresses et les ports dans la configuration du plugin" width="700px" />
+</Figures>
 
-Jeedom Connect est équipé d'un démon qui permet d'établir la connexion en **Websocket** avec l'application.
-:::note 
-Vous pouvez désactiver le démon si aucun de vos équipements n'utilise le protocole **Websocket**.
+| Champ | À indiquer |
+|---|---|
+| **Adresse http externe** | L'adresse de Jeedom depuis l'extérieur de votre domicile |
+| **Adresse http interne** | L'adresse de Jeedom sur votre réseau local |
+
+L'application se sert de l'adresse interne à la maison, et de l'externe ailleurs. Vides, elles prennent les valeurs de la configuration réseau de Jeedom.
+
+:::info Après un changement
+En sauvegardant, le plugin met à jour les **QR codes** de tous vos équipements et redémarre son démon si nécessaire. Redémarrez ensuite l'application sur vos appareils. Une adresse saisie à la main dans l'application est à corriger dans l'application.
 :::
 
-## Configurer l'accès à votre jeedom
+## Le websocket {#websocket}
 
-![Configuration](/img/plugin/plugin-config.png)
+L'application se connecte en **http**, sans rien à régler. Le **websocket** est une autre façon de se connecter, plus rapide et plus stable, mais qui demande de configurer votre réseau pour servir à l'extérieur. Le tutoriel [Connexion HTTP/Websocket](/docs/tutorials/connection) l'explique pas à pas.
 
-Il y a plusieurs champs  pré-remplis que vous pouvez modifier. Des placeholder sont indiqués sur chacun d'entre eux. S'ils vous semblent corrects, inutile de les modifier.
+| Champ | Rôle | À l'origine |
+|---|---|---|
+| **Connexion IPV6** | À cocher si votre réseau utilise IPv6 | Décoché |
+| **Port Websocket JC** | Le port auquel l'application se connecte | `8090` |
+| **Port Socket Démon** | Le port entre le démon et Jeedom | `58090` |
+| **Adresse websocket externe** | L'adresse depuis l'extérieur, par exemple `ws://mondomaine.fr:8090` | |
+| **Adresse websocket interne** | L'adresse sur votre réseau local, par exemple `ws://192.168.1.10:8090` | |
 
-- **Adresse http externe** : Indiquez ici votre adresse d'accès à Jeedom depuis l'extérieur de votre domicile.
-- **Adresse http interne** : Adresse de Jeedom sur votre réseau local.
+Ne changez un port que s'il est déjà pris par un autre programme.
 
-Les champs suivants ne servent que si au moins un équipement utilise le **Websocket** :
+Le websocket s'active ensuite **appareil par appareil**, dans les [réglages de l'équipement](./equipment/reglages.md#connexion). Il ne fonctionne pas avec les DNS Jeedom.
 
-- **Connexion IPV6** : à cocher pour utiliser le protocole IPv6.
-- **Port Websocket JC** : port utilisé par l'application pour se connecter (`8090` par défaut). Ne le modifiez que s'il est déjà pris par une autre application, puis redémarrez le démon.
-- **Port Socket Démon** : port utilisé pour les échanges entre le démon et Jeedom (`58090` par défaut). Ne le modifiez que s'il est déjà pris par une autre application.
-- **Adresse websocket externe** : adresse websocket accessible depuis l'extérieur (nécessite une [configuration de votre réseau](/docs/tutorials/connection)).
-- **Adresse websocket interne** : adresse websocket sur votre réseau local.
+### Le démon {#démon}
 
-:::info
-Le websocket s'active ensuite **équipement par équipement**, avec la case `Activer la connexion par Websocket` de la [page de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres). Il n'est pas compatible avec les DNS Jeedom.
-:::
+Le démon est le programme qui tient la connexion websocket. **Si aucun de vos appareils n'utilise le websocket, il ne sert à rien** : vous pouvez le désactiver, en haut de la page de configuration.
 
-Pour les caméras qui utilisent le flux vidéo optimisé :
+## Les caméras {#cameras}
 
-- **Port go2rtc** : `1984` par défaut. Ne le modifiez que si un autre programme utilise déjà ce port (Frigate, par exemple). go2rtc redémarre à la sauvegarde, et l'application prend en compte le nouveau port à sa prochaine connexion.
+**Port go2rtc** (`1984` à l'origine) concerne les caméras qui utilisent le flux vidéo optimisé. Ne le changez que si un autre programme s'en sert déjà sur la même machine, comme Frigate ou Home Assistant. L'application prend le nouveau port à sa prochaine connexion.
 
-Si vous modifiez une adresse, il faudra bien sûr sauvegarder, puis re-générer les QR Code des équipements. En cas d'utilisation du HTTP, il faudra aussi redémarrer l'appli.
+## Personnaliser le plugin {#personnaliser-le-plugin}
 
-:::warning Attention
-Pour le bon fonctionnement de l'application, il est essentiel que les adresses **http** soient correctement renseignées.
-:::
+<Figures>
+  <Figure src="/img/plugin/config-custom.webp" alt="Les options de personnalisation et de localisation" width="700px" />
+</Figures>
 
-## Personnaliser le plugin
+<Options>
+<Option name="Chemin pour les images perso" id="chemin-pour-les-images-perso">
 
-![Personnalisation](/img/plugin/plugin-custom.png)
+Le dossier où ranger vos propres images. Indiquez-le **sans** le début `/var/www/html/`, et avec la barre oblique de fin : pour `/var/www/html/data/img/`, écrivez `data/img/`.
 
-### Chemin pour les images perso
+Vide, le plugin utilise `plugins/JeedomConnect/data/img/user_files/`.
 
-Vous avez la possibilité de personnaliser le chemin d'accès à vos images/icônes.  
-Par défaut, les images personnalisées du plugin sont stockées sous `plugins/JeedomConnect/data/img/user_files/`.  
-  
-Vous pouvez choisir d'utiliser un autre emplacement en renseignant le champ `Chemin pour les images perso` le chemin d'accès au répertoire qui contient vos images et icônes personnels. 
-:::caution
+</Option>
+<Option name="Tri des widgets" id="tri-des-widgets">
 
-Le chemin ne dois PAS contenir la racine
+L'ordre des widgets à l'ouverture de la page du plugin et dans l'assistant : par pièce, par nom ou par type.
 
-> par exemple, si vous souhaitez utiliser le répertoire `/var/www/html/data/img/` alors indiquez : `data/img/` dans le champ  (attention au dernier `/`!)
-:::
+</Option>
+<Option name="Qr Code" id="qr-code">
 
-### Tri des widgets
-Tri par défaut sur la page principale du plugin et dans l'assistant de configuration.
+- **Logo JC** : ajoute le logo au milieu des QR codes.
+- **Afficher sur page principale** : montre le QR code d'un appareil quand la souris passe dessus.
 
-### Qr Code
-#### Logo JC
-Insère le logo JC à l'intérieur du qr code de chaque équipement.
+</Option>
+<Option name="Création de widget" id="création-de-widget">
 
-#### Afficher sur page
-Au survol d'un équipement, son QR Code est affiché en haut de la page principale du plugin.
+- **Mode strict** : la création automatique ne propose un widget que si tous les types génériques attendus sont là. Moins de propositions, mais moins d'erreurs.
+- **Mode Expert** : permet d'écrire vous-même les commandes d'un widget, au lieu de les choisir dans une liste.
 
-### Création de widget
+</Option>
+<Option name="Logs" id="logs">
 
-#### Mode strict
-Impose que tous les types génériques nécessaires soient correctement configurés pour la création de widget en masse mais réduit le nombre d'erreur de l'assistant.
+- **Plugin Verbose** : écrit beaucoup plus de détails. À cocher seulement si un développeur vous le demande.
+- **Démon** : le niveau de détail du démon, quand il doit être différent de celui du plugin.
 
-#### Mode expert
-Permet de laisser l'utilisateur modifier les commandes manuellement.
+</Option>
+<Option name="Sauvegarde" id="sauvegardes">
 
-### Logs
+**Nombre** : combien de [sauvegardes des préférences de l'application](/docs/documentation/app/preferences/backup) garder dans Jeedom.
 
-#### Plugin verbose
-Affiche plus de logs que DEBUG
-:::danger Attention
-A n'utiliser qu'en cas de demande par un développeur
-:::
+</Option>
+</Options>
 
-#### Démon
-Vous pouvez choisir un autre niveau de log pour le démon.
+## La localisation {#localisation}
 
-### Sauvegardes
-Nombre de copies de sauvegarde de vos préférences applicatives que vous souhaitez conserver (de 1 à 30, ou toutes).
+**Latitude** et **Longitude** sont le point de référence de votre maison. Il sert à calculer la commande `Distance` de chaque appareil et à centrer les cartes.
 
-
-
-## Localisation
-
-![Localisation](/img/plugin/plugin-localization.png)
-
-**Latitude** et **Longitude** du point de référence. Il sert à :
-
-- calculer la distance qui sépare chaque équipement de ce point (commande `Distance`) ;
-- centrer les cartes à leur ouverture.
-
-Sans valeur, le plugin prend les coordonnées de votre Jeedom, sinon celles de Paris.
-
-## La Zone des Dangers
-
-![Danger](/img/plugin/plugin-danger.png)
-
-Les actions disponibles dans cette partie sont à utiliser avec précaution. Vous pouvez en effet perdre l'intégalité de vos configurations si vous ne faites pas attention à ce que vous faites.  
-
-- **Réinitialiser** : efface les configurations de l'ensemble de vos équipements. Vous devrez donc redéfinir quels sont les widgets que vous souhaitez avoir sur chacun de vos équipements  
-- **Supprimer** : remet à 0 l'intégralité du plugin. Vous perdrez TOUTES vos configurations et l'ensemble de vos widgets seront supprimés. (comme si vous installiez le plugin pour la première fois)  
-- **Lister** : permet d'obtenir la liste des widgets (id) :
-  - non-utilisés : existant mais rattaché à aucun équipement
-  - non-existants : présent dans le fichier de configuration d'un équipement, mais non créé sur le plugin (mauvaise migration par exemple)
-  - tous : liste le nombre de fois où un wigdet est utilisé (format => "widget ID" : "nombre d'utilisation")  
-- **Exporter**/**Importer** : permet d'extraire l'ensemble de la configuration des widgets, ou les personnalisations, et de les réimporter sur une autre instance jeedom  
+Vide, le plugin prend la position enregistrée dans Jeedom ; s'il n'y en a pas, les cartes s'ouvrent sur Paris.
