@@ -12,10 +12,10 @@ Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux
 
 Plugin et application : mettez à jour les deux.
 
-**Jeedom Connect devient JeeConnect**
+**L'application s'appelle désormais JeeConnect**
 
-- L'application change de nom et reçoit un nouveau moteur d'affichage : ouverture, défilement et animations plus fluides
-- Rien à refaire après la mise à jour : vos Jeedom, vos pages et vos réglages sont repris, sans vous reconnecter. Le plugin garde son nom, Jeedom Connect
+- Nouveau nom et nouveau moteur d'affichage : ouverture, défilement et animations plus fluides
+- Rien à refaire après la mise à jour : vos Jeedom, vos pages et vos réglages sont repris, sans vous reconnecter.
 - JeeConnect arrive aussi sur ordinateur, avec les mêmes pages, les mêmes widgets et les mêmes réglages que sur le téléphone ([téléchargement](/download))
 - L'application parle maintenant aussi allemand et italien (Préférences → Langue)
 
@@ -74,7 +74,7 @@ Plugin et application : mettez à jour les deux.
 - Fix pages Pièces, Scénarios et Batteries : en paysage, le bord droit passait sous la barre de navigation ou l'encoche du téléphone
 - Fix grille avancée : un menu en mode de grille « Automatique » enregistré depuis le plugin ne suivait pas le réglage général « Grille avancée ». Si ce réglage est déjà activé chez vous, ces pages passent en grille avancée après la mise à jour ; pour en garder une en grille standard, choisissez « Standard » dans le mode de grille de son menu ([plus d'infos](/docs/documentation/app/mise-en-page/grille-avancee))
 
-**Jeedom Connect dans la voiture**
+**JeeConnect dans la voiture**
 
 - Préférences → Voiture : comme sur la page du plugin depuis la 1.31.2, un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, et la recherche trouve aussi un widget par son ID
 - Voiture et contrôles d'appareils Android : le widget Générique Switch affiche ses textes « Texte 0 » / « Texte 1 » au lieu de ON / OFF
@@ -162,7 +162,7 @@ Plugin et application : mettez à jour les deux.
 
 Plugin uniquement : l'application reste en 1.31.0.
 
-**Jeedom Connect dans la voiture**
+**JeeConnect dans la voiture**
 
 - Thermostat et climatiseur : les boutons consigne − / + changent la consigne du pas du widget (0,5 °C par défaut). Pour un widget sans minimum ni maximum, la plage est celle de l'application (15 à 30 °C) au lieu de 0 à 100. Avant, la consigne pouvait sauter de 10 °C à chaque appui
 - Page « Voiture → Configurer » du plugin : un widget qui a un « Nom d'affichage » est présenté sous ce nom dans les listes des favoris, pratique quand plusieurs widgets portent le même nom dans l'application. Au survol d'une ligne s'affichent l'ID du widget et son nom dans l'application ; la recherche trouve aussi un widget par son ID ou par son nom dans l'application. Le nom affiché dans la voiture ne change pas
@@ -171,7 +171,7 @@ Plugin uniquement : l'application reste en 1.31.0.
 
 Plugin uniquement : l'application reste en 1.31.0.
 
-**Jeedom Connect dans la voiture**
+**JeeConnect dans la voiture**
 
 - Les widgets Composant de type bouton (commandes et scénarios, avec la confirmation du bouton si elle est demandée) et jauge (affichage de la valeur) peuvent être ajoutés aux favoris de la voiture. Avec la navigation par type, les composants sont rangés avec les actions, les capteurs ou les switchs ([plus d'infos](/docs/documentation/integration/car))
 - Un widget dont le nom contient une expression impossible à calculer (par exemple avec un « + ») ou auquel il manque une commande n'empêche plus d'ouvrir les réglages de la voiture : la page « Voiture → Configurer » du plugin ne fait plus d'erreur 500, et « Préférences → Voiture » de l'application ne charge plus sans fin. Ce widget est seulement laissé de côté. Même correction pour les contrôles d'appareils Android
@@ -199,12 +199,12 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - Préférences : « Connexions et sessions » remplace « Paramètres de connexion » : état de connexion de chaque Jeedom, ajout d'un Jeedom, gestion des sessions ([documentation](/docs/documentation/app/multiJeedom#préférences--connexions-et-sessions))
 - Sauvegarde des préférences : elle contient la liste des Jeedom connectés, reconnectés à la restauration
 
-**Jeedom Connect dans la voiture**
+**JeeConnect dans la voiture**
 
 - **Nouveau** : vos widgets favoris sur l'écran de la voiture, avec leur état en temps réel et leurs icônes, rangés par pièce, par type ou selon les menus de l'application ([plus d'infos](/docs/documentation/integration/car))
 - Apple CarPlay sur iPhone
 - Android Auto sur les téléphones Android ; les réglages fins (consigne, intensité, volume, position des volets, curseurs) n'y sont accessibles qu'à l'arrêt
-- **Voitures avec Android intégré** (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone. Connexion en scannant un QR code avec le téléphone (ou manuellement, à l'arrêt), notifications reçues directement par la voiture ([plus d'infos](/docs/documentation/integration/car/connecter#android-integre))
+- **Voitures avec Android intégré** (Android Automotive OS, « Google intégré ») : une application JeeConnect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone. Connexion en scannant un QR code avec le téléphone (ou manuellement, à l'arrêt), notifications reçues directement par la voiture ([plus d'infos](/docs/documentation/integration/car/connecter#android-integre))
 - Lumières (marche / arrêt et intensité), prises, portail, volets, scénarios, modes, listes de choix, alarme, thermostat, climatiseur, curseurs, lecteur multimédia et groupes de widgets se pilotent depuis l'écran de la voiture ; les actions protégées par un code n'y sont pas disponibles
 - Réglages dans « Préférences → Voiture » de l'application, ou dans le plugin sur la page de l'équipement (« Voiture → Configurer »)
 - Notifications : nouvelle option « Dans la voiture », dans l'application ou dans le plugin, pour afficher aussi une notification sur l'écran de la voiture
@@ -236,7 +236,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - Performances : application plus fluide et moins gourmande (enregistrement des données, affichage des widgets, page Scénarios plus rapide à ouvrir, mémoire), historiques téléchargés une seule fois puis seulement complétés, historiques en arrière-plan des widgets allégés
 - Websocket ou polling activé / désactivé dans le plugin : l'application s'en aperçoit et se reconnecte avec le bon type de connexion
 - Erreurs de l'application envoyées dans le log du plugin : elles indiquent maintenant la page affichée, la version de l'application et l'endroit de l'erreur, pour pouvoir les corriger
-- Plugin : les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d'une commande, confirmation de suppression d'un équipement, graphe des liens), pour les commandes, scénarios et équipements qu'ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat ([plus d'infos](/docs/documentation/widgets/commandes-jeedom#utilise-par))
+- Plugin : les widgets JeeConnect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d'une commande, confirmation de suppression d'un équipement, graphe des liens), pour les commandes, scénarios et équipements qu'ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat ([plus d'infos](/docs/documentation/widgets/commandes-jeedom#utilise-par))
 - Plugin : nouvel outil « Remplacer des commandes » (Plus d'options) qui remplace un équipement ou des commandes dans tous les widgets et leurs personnalisations, ce que l'outil « Remplacer » de Jeedom ne fait pas. Il retrouve aussi les commandes supprimées encore utilisées par des widgets ([documentation](/docs/documentation/widgets/commandes-jeedom#remplacer))
 - Widget Webview : le tirer pour rafraîchir (Android) ne recharge plus la page quand on remonte dans une page qui défile dans un bloc interne (designs Jeedom, Home Assistant, Grafana...)
 - Abonnement : une erreur de vérification n'est plus affichée comme « aucun abonnement », et un abonnement expiré n'apparaît plus comme actif
@@ -1111,7 +1111,7 @@ fix mineur liens / documentation
   - Nouveau widget `Lanceur d'application` qui permet de lancer une application (Android uniquement)
   - Option pour centrer les widgets
   - Authentification pour le flux caméra  
-  - Mode launcher : Jeedom Connect peut se substituer à votre launcher Android
+  - Mode launcher : JeeConnect peut se substituer à votre launcher Android
   - Page lanceur d'applications à ajouter dans les boutons de la barre du haut. Créez aussi des liens vers vos apps favorites (appuie long sur l'application, puis `ajouter/supprimer en favoris`)
   - Notifications :
     - Prise en charge dans l'application du code HTML des messages

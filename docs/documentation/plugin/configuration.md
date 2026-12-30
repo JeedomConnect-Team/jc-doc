@@ -11,7 +11,7 @@ import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';
   'la-zone-des-dangers': 'outils#sauvegarder',
 }} />
 
-Dans Jeedom : `Plugins` → `Communication` → `Jeedom Connect` → **Configuration**.
+Dans Jeedom : `Plugins` → `Communication` → `JeeConnect` → **Configuration**.
 
 Tout est déjà rempli à l'installation. **Si l'application se connecte, vous n'avez rien à changer ici.** Une valeur grisée est celle que le plugin utilise tant que le champ est vide.
 

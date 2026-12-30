@@ -11,7 +11,7 @@ description: "Choisir entre les styles Dynamique et Classique, changer les coule
 </Figures>
 
 - **Dynamique** : la couleur et le remplissage montrent l'état de l'appareil, et vous le commandez en [glissant le doigt](./utiliser.md) dessus. C'est le style par défaut depuis la version 2.0.0.
-- **Classique** : l'affichage historique de Jeedom Connect.
+- **Classique** : l'affichage historique de JeeConnect.
 
 Le style se choisit dans **Préférences → Thème et interface → Apparence des widgets**. Il s'applique tout de suite, et seulement à cet appareil. Vos widgets, vos menus et vos personnalisations sont conservés : vous pouvez changer d'avis à tout moment.
 

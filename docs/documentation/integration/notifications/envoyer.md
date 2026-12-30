@@ -66,7 +66,7 @@ cmd::byString("#[Maison][Mon téléphone][Notification]#")->execCmd(array(
 
 ## Poser une question (Ask) {#ask}
 
-L'action **Demander** (*Ask*) d'un scénario Jeedom fonctionne avec les notifications JeedomConnect. La notification montre alors un bouton par réponse, ou un champ pour écrire librement.
+L'action **Demander** (*Ask*) d'un scénario Jeedom fonctionne avec les notifications JeeConnect. La notification montre alors un bouton par réponse, ou un champ pour écrire librement.
 
 - Donnez autant de réponses que vous voulez : celles qui ne tiennent pas dans la notification restent proposées dans la page [Notifications](/docs/documentation/app/pages/notifications) de l'application.
 - Avec un délai, il n'est plus possible de répondre une fois ce délai dépassé.

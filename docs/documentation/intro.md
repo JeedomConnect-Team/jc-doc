@@ -4,7 +4,7 @@ sidebar_position: 1
 ---
 
 
-Le projet **Jeedom Connect** se compose de deux parties :
+Le projet **JeeConnect** se compose de deux parties :
 
 - un **plugin** pour Jeedom
 - une **application** pour les téléphones et tablettes (Android, iOS) et les ordinateurs (Windows, macOS, Linux).  
@@ -13,11 +13,11 @@ Vous trouverez ici une documentation pour la mise en place et l'utilisation de c
 
 ## Pour bien commencer {#getStarted}
 
-Pour utiliser Jeedom Connect vous aurez besoin :
+Pour utiliser JeeConnect vous aurez besoin :
 
 - Une installation fonctionnelle de Jeedom
-- Le plugin Jeedom Connect disponible sur le Market Jeedom <a href="https://market.jeedom.com/index.php?v=d&p=market_display&id=4077" target="_blank"><img src='../../img/logo-MARKET.svg' width='10%' zoom="false" /></a>
-- L'application Jeedom Connect :
+- Le plugin JeeConnect disponible sur le Market Jeedom <a href="https://market.jeedom.com/index.php?v=d&p=market_display&id=4077" target="_blank"><img src='../../img/logo-MARKET.svg' width='10%' zoom="false" /></a>
+- L'application JeeConnect :
   - **Android**, sur le Play Store <a href="https://play.google.com/store/apps/details?id=com.jeedomconnect.app" target="_blank"><img src="../../img/playstore.png" alt="Disponible sur Google Play" width="10%" zoom="false"/></a>
   - **iPhone / iPad**, sur l'App Store <a href="https://apps.apple.com/fr/app/jeeconnect/id1566533727" target="_blank"><img src="../../img/applestore.png" alt="Disponible sur l'App Store" width="10%" zoom="false"/></a>
   - **Ordinateur** (Windows, macOS, Linux), depuis la page [Téléchargement](/download), qui indique les versions disponibles
@@ -34,7 +34,7 @@ Le système Android dispose de deux versions différentes :
 - La version du Play Store
 - La version APK, à télécharger sur <a href="https://github.com/JeedomConnect-Team/JeedomConnect/releases" target="_blank">GitHub</a>, qui dispose de [fonctionnalités](#features) supplémentaires
 
-Ce sont deux applications distinctes : elles peuvent être installées ensemble sur un même appareil. Dans ce cas, connectez chacune à son propre équipement Jeedom Connect.
+Ce sont deux applications distinctes : elles peuvent être installées ensemble sur un même appareil. Dans ce cas, connectez chacune à son propre équipement JeeConnect.
 :::
 
 ### Pré-requis
@@ -92,7 +92,7 @@ Les [voitures avec Android intégré](/docs/documentation/integration/car/connec
 
 ## Point fort / Point faible
 
-Le plus **gros point** fort de JeedomConnect c'est que **tout est totalement personnalisable**, rendant alors les possibilités (*presque*) infinies !  
+Le plus **gros point** fort de JeeConnect c'est que **tout est totalement personnalisable**, rendant alors les possibilités (*presque*) infinies !  
 
 Le point faible ... et oui il y en a un... pour laisser la possibilité à chacun de faire ce qu'il veut, comme il veut, il faut mettre un peu la main à la pâte pour réaliser son besoin et avoir une interface complètement à soi !  
 
@@ -101,5 +101,5 @@ Le "plus long" c’est de savoir comment on souhaite organiser ses écrans : "ah
 ## Prix
 
 Le plugin, ainsi que l'application sont complètement **gratuits** et le resteront.  
-L'équipe Jeedom Connect ne dispose d'aucun accord commercial ou financier avec qui que ce soit.  
+L'équipe JeeConnect ne dispose d'aucun accord commercial ou financier avec qui que ce soit.  
 Si l'application vous plaît et que vous souhaitez nous soutenir/offrir un café, c'est [par ici](/docs/donate) !  

@@ -119,7 +119,7 @@ Le bouton **Filtres** permet de restreindre la liste par date (tout, aujourd'hui
 
 Le bouton **Enregistrement** des contrôles du live **démarre** puis **arrête** un enregistrement, quel que soit ce que Frigate détecte. Pendant l'enregistrement, un **point rouge clignotant** s'affiche en haut à droite de l'image, sur la carte, dans la vue détail et en plein écran. L'état est gardé par le plugin et transmis immédiatement à tous les appareils connectés : un enregistrement lancé depuis un téléphone s'affiche aussi sur les autres, qui peuvent l'arrêter.
 
-L'enregistrement est un **événement manuel** de Frigate (étiquette `manual`, sous-étiquette `Jeedom Connect`) : il apparaît dans l'historique comme les autres événements, et Frigate en fait une **alerte**. Il dure jusqu'à l'appui sur le bouton d'arrêt : pensez à l'arrêter.
+L'enregistrement est un **événement manuel** de Frigate (étiquette `manual`) : il apparaît dans l'historique comme les autres événements, et Frigate en fait une **alerte**. Il dure jusqu'à l'appui sur le bouton d'arrêt : pensez à l'arrêter.
 
 Prérequis côté Frigate :
 

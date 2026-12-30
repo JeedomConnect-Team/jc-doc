@@ -44,7 +44,7 @@ Chaque équipement a déjà une notification, prête à l'emploi.
 <Steps>
 
 1. **Ouvrez un scénario** dans Jeedom et ajoutez une action.
-2. **Choisissez la commande** `Notification` de votre équipement JeedomConnect.
+2. **Choisissez la commande** `Notification` de votre équipement JeeConnect.
 3. **Écrivez le message**, et un titre si vous le souhaitez.
 4. **Lancez le scénario** : la notification arrive sur l'appareil.
 

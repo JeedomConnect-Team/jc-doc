@@ -44,5 +44,5 @@ Un administrateur peut agir sur le démon :
 - **Arrêter**, seulement si sa gestion automatique est désactivée dans Jeedom. Sinon, Jeedom le relancerait aussitôt.
 
 :::note
-« Démon inutilisé » pour le plugin JeedomConnect est normal : son démon ne sert que si un équipement utilise le websocket.
+« Démon inutilisé » pour le plugin JeeConnect est normal : son démon ne sert que si un équipement utilise le websocket.
 :::

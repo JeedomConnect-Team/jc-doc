@@ -19,7 +19,7 @@ Ajoutez dans **Personnes** une commande info par personne (ou par animal), puis 
 - un **nom** : ses initiales sont affichées s'il n'y a pas de photo
 - une **image** si vous voulez : une photo importée dans les images personnelles, ou une icône
 
-L'ordre de la liste est celui du widget. Toutes les sources conviennent : téléphone (géolocalisation de Jeedom Connect, Wi-Fi), badge, plugin de présence...
+L'ordre de la liste est celui du widget. Toutes les sources conviennent : téléphone (géolocalisation de JeeConnect, Wi-Fi), badge, plugin de présence...
 
 ## Valeurs reconnues
 

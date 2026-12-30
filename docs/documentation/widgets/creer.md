@@ -29,7 +29,7 @@ Ouvrez `Préférences` → `Menus et widgets` → **Gestion des widgets**.
 </TabItem>
 <TabItem value="plugin" label="Dans le plugin">
 
-Ouvrez **Plugins → Communication → JeedomConnect**. La page montre vos équipements, puis tous vos widgets et composants. Vous pouvez les filtrer par type et les classer par pièce, nom ou type.
+Ouvrez **Plugins → Communication → JeeConnect**. La page montre vos équipements, puis tous vos widgets et composants. Vous pouvez les filtrer par type et les classer par pièce, nom ou type.
 
 - **Ajouter un Widget** crée un widget ;
 - **cliquer** sur un widget ouvre ses réglages ;
@@ -50,7 +50,7 @@ Trois façons de faire :
 
 ### Automatiquement
 
-Jeedom Connect reconnaît vos appareils grâce aux **types génériques** des commandes Jeedom, et remplit le widget à votre place.
+JeeConnect reconnaît vos appareils grâce aux **types génériques** des commandes Jeedom, et remplit le widget à votre place.
 
 <Tabs groupId="where">
 <TabItem value="app" label="Dans l'application" default>

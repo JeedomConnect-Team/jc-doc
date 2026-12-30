@@ -3,7 +3,7 @@ title: Premiers pas
 sidebar_position: 2
 ---
 
-Vous découvrirez ici comment débuter avec **JeedomConnect**.
+Vous découvrirez ici comment débuter avec **JeeConnect**.
 
 L'objectif est de vous apprendre à :
 
@@ -23,12 +23,12 @@ L'objectif est de vous apprendre à :
 Avant de commencer, assurez-vous de disposer des éléments suivants :
 
 - Une installation fonctionnelle de Jeedom (version ≥ 4.2)
-- Le plugin JeedomConnect installé depuis le Market Jeedom et activé
+- Le plugin JeeConnect installé depuis le Market Jeedom et activé
 
-### Étape 2 : Accéder au plugin JeedomConnect
+### Étape 2 : Accéder au plugin JeeConnect
 
 1. Connectez-vous à l'interface web de Jeedom.
-2. Dans le menu principal, cliquez sur **Plugins** > **Communication** > **JeedomConnect**.
+2. Dans le menu principal, cliquez sur **Plugins** > **Communication** > **JeeConnect**.
 
 :::note
 Par défaut, vous ne devriez rien avoir à modifier dans la partie **Configuration** du plugin.
@@ -64,7 +64,7 @@ Le plugin et l’application sortent ensemble, avec le même numéro de version 
 
 1. Ouvrez l'application sur votre téléphone.
 2. Appuyez sur **Scanner le QR code**.
-3. Scannez le QR code depuis l’équipement JeedomConnect (préalablement créé).
+3. Scannez le QR code depuis l’équipement JeeConnect (préalablement créé).
 
 Sans QR code, **Saisir l'adresse** vous guide en trois étapes : l'adresse de Jeedom, votre utilisateur et mot de passe, puis le choix de l'équipement.
 
@@ -94,7 +94,7 @@ Vous aurez besoin d'autoriser l’accès à l’appareil photo pour scanner le Q
 
 ### Étape 1 : Ajouter des menus
 
-1. Depuis l’équipement JeedomConnect, cliquez sur **Configurer l'appareil**.
+1. Depuis l’équipement JeeConnect, cliquez sur **Configurer l'appareil**.
 2. Dans **Menu bas**, cliquez sur **Ajouter un menu**, donnez un nom, une icône, puis validez.
 3. Recommencez pour un second menu.
 4. Dans **Menu haut**, sélectionnez un menu bas, puis ajoutez un sous-menu.
@@ -119,14 +119,14 @@ Un [widget](/docs/documentation/widgets) représente quelque chose de votre mais
 
 ### Étape 3 : Ajouter le widget depuis l’appareil
 
-1. Cliquez à nouveau sur **Configurer l'appareil**, sur votre équipement JeedomConnect depuis le plugin
+1. Cliquez à nouveau sur **Configurer l'appareil**, sur votre équipement JeeConnect depuis le plugin
 2. Allez dans **Widgets / Composants**.
 3. Sélectionnez un emplacement dans la liste **Emplacement des widgets**.
 4. Choisissez un widget dans la liste **Élément** et cliquez sur **Ajouter cet élément**.
 5. Sauvegardez.
 
 :::note
-Si le widget n’apparaît pas tout de suite dans l’application, ouvrez le menu burger et cliquez sur l’icône JeedomConnect pour forcer la synchronisation.
+Si le widget n’apparaît pas tout de suite dans l’application, ouvrez le menu burger et cliquez sur l’icône JeeConnect pour forcer la synchronisation.
 :::
 
 ---

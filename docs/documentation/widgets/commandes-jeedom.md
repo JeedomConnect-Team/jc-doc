@@ -5,7 +5,7 @@ description: "Retrouver les widgets qui utilisent une commande Jeedom, et rempla
 
 ## Savoir quels widgets utilisent une commande {#utilise-par}
 
-Jeedom affiche les widgets de Jeedom Connect dans ses listes **Utilisé par** :
+Jeedom affiche les widgets de JeeConnect dans ses listes **Utilisé par** :
 
 - la configuration avancée d'une commande ;
 - la confirmation de suppression d'un équipement ;
@@ -18,7 +18,7 @@ Un widget y figure pour toutes les commandes, tous les scénarios et tous les é
 Vous avez changé une ampoule ou un module ? Inutile de refaire les widgets.
 
 :::warning
-L'outil **Remplacer** de Jeedom (Outils → Remplacer) ne modifie pas les widgets de Jeedom Connect. Utilisez celui du plugin.
+L'outil **Remplacer** de Jeedom (Outils → Remplacer) ne modifie pas les widgets de JeeConnect. Utilisez celui du plugin.
 :::
 
 <Steps>

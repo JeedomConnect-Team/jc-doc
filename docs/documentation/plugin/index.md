@@ -2,10 +2,10 @@
 title: Le plugin
 sidebar_label: Vue d'ensemble
 pagination_label: Le plugin
-description: "Le plugin Jeedom Connect, côté Jeedom : vos appareils, vos widgets et ce que l'application affiche."
+description: "Le plugin JeeConnect, côté Jeedom : vos appareils, vos widgets et ce que l'application affiche."
 ---
 
-Le plugin est la partie de Jeedom Connect installée **dans Jeedom**. C'est lui qui connaît vos appareils, vos widgets et le contenu de chaque page ; l'application affiche ce qu'il lui donne.
+Le plugin est la partie de JeeConnect installée **dans Jeedom**. C'est lui qui connaît vos appareils, vos widgets et le contenu de chaque page ; l'application affiche ce qu'il lui donne.
 
 Une fois en place, vous n'y revenez que pour les réglages qui concernent Jeedom : beaucoup de choses se font aussi [dans l'application](/docs/documentation/app).
 
@@ -20,7 +20,7 @@ Une fois en place, vous n'y revenez que pour les réglages qui concernent Jeedom
 
 ## La page du plugin {#page}
 
-Dans Jeedom, ouvrez `Plugins` → `Communication` → `Jeedom Connect`.
+Dans Jeedom, ouvrez `Plugins` → `Communication` → `JeeConnect`.
 
 <Figures>
   <Figure src="/img/plugin/home.webp" alt="La page principale du plugin : gestion, appareils, widgets et composants" width="760px">La page principale du plugin</Figure>

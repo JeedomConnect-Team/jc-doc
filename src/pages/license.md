@@ -1,8 +1,8 @@
-# JeedomConnect App Licence
+# JeeConnect App Licence
 
 ## Licence Libre MIT
 
-Copyright (c) 2021 Jeedom Connect (JeeConnect)  
+Copyright (c) 2021 JeeConnect  
 Auteur original : jared-94 [jeedomconnect@gmail.com](mailto:jeedomconnect@gmail.com)
 
 L'autorisation est accordée, gracieusement, à toute personne acquérant une copie de ce logiciel et des fichiers de documentation associés (le "logiciel"), de commercialiser le logiciel sans restriction, notamment les droits d'utiliser, de copier, de modifier, de fusionner, de publier, de distribuer, de sous-licencier et/ou de vendre des copies du logiciel, ainsi que d'autoriser les personnes auxquelles le logiciel est fourni à le faire, sous réserve des conditions suivantes :
@@ -15,7 +15,7 @@ LE LOGICIEL EST FOURNI "TEL QUEL", SANS GARANTIE D'AUCUNE SORTE, EXPLICITE OU IM
 
 ## MIT License
 
-Copyright (c) 2021 Jeedom Connect (JeeConnect)  
+Copyright (c) 2021 JeeConnect  
 Original Author : jared-94 [jeedomconnect@gmail.com](mailto:jeedomconnect@gmail.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:

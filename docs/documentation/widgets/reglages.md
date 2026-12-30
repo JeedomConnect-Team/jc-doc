@@ -99,7 +99,7 @@ Ajoutez-les avec l'assistant, ou copiez-les dans `plugins/JeedomConnect/data/img
 |---|---|
 | **?** | une confirmation. En style Dynamique, il suffit de [glisser pour confirmer](./utiliser.md#confirmer) |
 | **Empreinte** | l'empreinte ou le visage, si l'appareil a un capteur |
-| **123** | le mot de passe choisi dans les réglages de l'équipement Jeedom Connect |
+| **123** | le mot de passe choisi dans les réglages de l'équipement JeeConnect |
 
 ## Réglages d'une commande {#commande}
 

@@ -43,7 +43,7 @@
   <!-- téléphone -->
   <rect x="330" y="330" width="140" height="70" rx="18" fill="#ffffff" stroke="#1ba1f2" stroke-width="2.5"/>
   <text x="400" y="361" text-anchor="middle" font-size="16" font-weight="700" fill="#1f2933">Téléphone</text>
-  <text x="400" y="381" text-anchor="middle" font-size="12" fill="#52606d">Jeedom Connect</text>
+  <text x="400" y="381" text-anchor="middle" font-size="12" fill="#52606d">JeeConnect</text>
 
   <!-- connexions -->
   <line x1="345" y1="330" x2="210" y2="285" stroke="#1ba1f2" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>

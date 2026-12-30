@@ -18,7 +18,7 @@ description: "Une sirène : voir si elle sonne, l'arrêter, la déclencher ou la
 
 - **Déclencher** : ce bouton n'est jamais directement sur la grille. Il se trouve dans la page de détails du widget et, avec le style Dynamique, dans sa grande vue. Pour éviter un déclenchement par erreur, vous pouvez aussi demander une confirmation ou un code dans les réglages de la commande.
 - **Arrêter** : quand la sirène est en marche, un appui sur son icône l'arrête, et un bouton stop apparaît sur la carte.
-- **Tester** : à renseigner seulement si votre sirène a sa propre commande de test. Jeedom Connect ne déclenche pas la sirène pour l'arrêter ensuite de lui-même.
+- **Tester** : à renseigner seulement si votre sirène a sa propre commande de test. JeeConnect ne déclenche pas la sirène pour l'arrêter ensuite de lui-même.
 
 Avec le style Dynamique, la page d'une pièce affiche une pastille rouge « Sirène » tant que l'une de ses sirènes est en marche.
 

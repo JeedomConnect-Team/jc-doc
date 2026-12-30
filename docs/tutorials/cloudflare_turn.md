@@ -53,7 +53,7 @@ Indiquez ensuite votre moyen de paiement. Le total à payer affiché est de **0,
 
 ## 4. Créer le relais {#creer}
 
-Donnez-lui un nom, par exemple `jeedomconnect`, puis cliquez sur **Créer**.
+Donnez-lui un nom, par exemple `jeeconnect`, puis cliquez sur **Créer**.
 
 <Figures>
   <Figure src="/img/tutorials/cloudflare_turn_6.png" alt="Le nom de l'application TURN" width="440px" />

@@ -16,7 +16,7 @@ Tout se règle dans `Préférences` → `Démarrage et zone de notification` (`D
 | **Titre** et **texte de l'icône** | Ce qui s'affiche en survolant l'icône. Le texte peut montrer une valeur de Jeedom |
 | **Ouvrir avec Windows** (**à l'ouverture de session** ailleurs) | L'application démarre avec l'ordinateur |
 | **Démarrer sans fenêtre** | Seule l'icône apparaît au démarrage |
-| **Ouvrir les liens de Jeedom Connect** | Un lien `jeedomconnect://` d'une page ou d'un message ouvre l'application |
+| **Ouvrir les liens de JeeConnect** | Un lien `jeedomconnect://` d'une page ou d'un message ouvre l'application |
 
 :::note
 Certains bureaux Linux n'affichent pas ces icônes. Fermer la fenêtre la réduit alors ; pour quitter l'application, utilisez `Ctrl` + `Q`.

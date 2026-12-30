@@ -79,7 +79,7 @@ Avec un serveur proxy, ou le serveur Apache de Jeedom, vous pouvez y faire passe
 
 ## 3. Indiquer les adresses au plugin {#plugin}
 
-Dans Jeedom : `Plugins` → `Communication` → `Jeedom Connect` → **Configuration**.
+Dans Jeedom : `Plugins` → `Communication` → `JeeConnect` → **Configuration**.
 
 <Figures>
   <Figure src="/img/plugin/config-access.webp" alt="Les adresses et les ports dans la configuration du plugin" width="700px" />

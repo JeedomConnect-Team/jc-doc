@@ -20,7 +20,7 @@ JeeConnect sait :
 | Notion | Ce que c'est |
 |---|---|
 | **Jeedom** | Un serveur Jeedom : la maison, le chalet... |
-| **Équipement** | L'équipement JeedomConnect créé dans le plugin pour votre téléphone. Un équipement = un appareil : sur chaque Jeedom où vous connectez le téléphone, il a son propre équipement. |
+| **Équipement** | L'équipement JeeConnect créé dans le plugin pour votre téléphone. Un équipement = un appareil : sur chaque Jeedom où vous connectez le téléphone, il a son propre équipement. |
 | **Session** | Une mise en page de l'équipement : menus du bas et du haut, pages, widgets placés, personnalisations. Chaque équipement a au moins sa **session principale** (« Principale » par défaut) et peut en avoir d'autres. |
 
 Le téléphone affiche **un Jeedom et une de ses sessions à la fois**. Les widgets eux-mêmes (leur nom, leurs commandes, leurs options) sont définis une fois dans le plugin : une session ne fait que les placer dans ses pages. Un même widget peut donc apparaître dans plusieurs sessions, et le modifier le modifie partout.

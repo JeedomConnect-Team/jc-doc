@@ -21,7 +21,7 @@ Pour qu'un téléphone, une tablette ou un ordinateur se connecte, créez son é
 
 <Steps>
 
-1. Dans Jeedom, ouvrez `Plugins` → `Communication` → `Jeedom Connect`, puis cliquez sur **Ajouter un Appareil**.
+1. Dans Jeedom, ouvrez `Plugins` → `Communication` → `JeeConnect`, puis cliquez sur **Ajouter un Appareil**.
 2. Donnez-lui un **nom** qui dit de quel appareil il s'agit, par exemple « Téléphone de Léa ».
 3. Choisissez son **objet parent**, cochez **Activer**, et choisissez l'**utilisateur** Jeedom de la personne qui s'en servira.
 4. Cliquez sur **Sauvegarder**. Le QR code apparaît à droite.
