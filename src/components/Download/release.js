@@ -16,6 +16,8 @@ const FILES = {
   macos: /^JeeConnect-.+-macos-universal\.(dmg|zip)$/,
   deb: /^JeeConnect-.+-linux-x64\.deb$/,
   targz: /^JeeConnect-.+-linux-x64\.tar\.gz$/,
+  debPi: /^JeeConnect-.+-linux-arm64\.deb$/,
+  targzPi: /^JeeConnect-.+-linux-arm64\.tar\.gz$/,
   sums: /^SHA256SUMS\.txt$/,
 };
 

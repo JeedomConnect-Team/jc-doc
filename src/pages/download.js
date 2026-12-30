@@ -170,10 +170,11 @@ function Devices({ system, release }) {
         </Card>
 
         <Card
-          icon="linux" title="Linux" needs="64 bits (x86-64)" isHere={system === 'linux'}
+          icon="linux" title="Linux" needs={release.files.debPi ? 'PC 64 bits, Raspberry Pi 4 ou plus récent' : '64 bits (x86-64)'} isHere={system === 'linux'}
           buttons={release.files.targz || release.files.deb ? <>
             <FileButton release={release} file="deb">.deb</FileButton>
             <FileButton release={release} file="targz" isPlain>.tar.gz</FileButton>
+            {release.files.debPi && <FileButton release={release} file="debPi" isPlain>Raspberry Pi</FileButton>}
           </> : <FileButton release={release} file="deb">.deb</FileButton>}
         >
           <p>Un paquet pour Debian, Ubuntu et Mint, une archive pour les autres.</p>
