@@ -6,18 +6,18 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './showcase.module.css';
 
 const FORUM = 'https://community.jeedom.com/t/montrez-vos-creations-sur-lappli/58184';
-const PREFS = '/docs/documentation/app/preferences';
+const APP = '/docs/documentation/app';
 const WIDGETS = '/docs/documentation/widgets/types';
 
 const PHONES = [
-  ['night', 'Nuit étoilée', <>Des vignettes, une image de fond et des <Link to={`${PREFS}/interface/theme`}>tuiles transparentes</Link>.</>],
-  ['lagoon', 'Lagon', <>La piscine sur une seule page, avec des <Link to={`${PREFS}/interface/theme`}>tuiles très arrondies</Link>.</>],
+  ['night', 'Nuit étoilée', <>Des vignettes, une image de fond et des <Link to={`${APP}/apparence/theme`}>tuiles transparentes</Link>.</>],
+  ['lagoon', 'Lagon', <>La piscine sur une seule page, avec des <Link to={`${APP}/apparence/theme`}>tuiles très arrondies</Link>.</>],
   ['energy', 'Énergie', <>Thème sombre et accent doré autour du widget <Link to={`${WIDGETS}/energy`}>Énergie</Link>.</>],
   ['pastel', 'Chambre d\'enfant', <>Palette de <Link to={`/docs/documentation/widgets/apparence`}>couleurs douces</Link> sur un fond pastel.</>],
-  ['cinema', 'Soirée cinéma', <>Un <Link to="/docs/documentation/app/interface/backgroundPicker">dégradé</Link> violet, la télécommande et la lumière tamisée.</>],
+  ['cinema', 'Soirée cinéma', <>Un <Link to={`${APP}/apparence/arriere-plans`}>dégradé</Link> violet, la télécommande et la lumière tamisée.</>],
   ['kitchen', 'Cuisine', <>Minuteurs, électroménager et tons chauds, <Link to={`${WIDGETS}/timer`}>compte à rebours</Link> compris.</>],
   ['classic', 'Style classique', <>Les images et les curseurs de toujours, avec le <Link to={`/docs/documentation/widgets/apparence`}>style Classique</Link>.</>],
-  ['winter', 'Noël', <>Un fond pour les fêtes et ses <Link to={`${PREFS}/interface/pref-background`}>flocons animés</Link>.</>],
+  ['winter', 'Noël', <>Un fond pour les fêtes et ses <Link to={`${APP}/apparence/fond-ecran#animations`}>flocons animés</Link>.</>],
   ['family', 'Famille', <>Qui est là, l'<Link to={`${WIDGETS}/calendar`}>agenda</Link> du jour et la voiture sur la carte.</>],
   ['security', 'Sécurité', <>La <Link to={`${WIDGETS}/camera`}>caméra</Link>, l'alarme et les serrures, en vert sur fond noir.</>],
   ['mono', 'Monochrome', <>Une <Link to={`/docs/documentation/widgets/apparence`}>palette unie</Link>, des angles droits et rien de trop.</>],
@@ -37,7 +37,7 @@ const VIEWS = [
 
 const SCREENS = [
   ['plan', 1920, 1200, 'Le plan de la maison', 'Une image de votre plan en fond, et chaque widget posé dans sa pièce.',
-    `${PREFS}/menusWidgets/advancedGrid`, 'La grille avancée'],
+    `${APP}/mise-en-page/grille-avancee`, 'La grille avancée'],
   ['desk', 2160, 1290, 'Sur l\'ordinateur', 'Les menus à gauche, trois cartes par ligne et le bilan d\'énergie en pleine largeur.',
     '/download', 'Télécharger pour ordinateur'],
   ['rooms', 1770, 1185, 'Une page par pièce', 'L\'application la prépare toute seule, avec les widgets rangés par famille.',

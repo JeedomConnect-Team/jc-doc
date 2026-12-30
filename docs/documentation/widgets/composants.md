@@ -11,7 +11,7 @@ Un **composant** est un élément tout simple : un texte, une image, un bouton..
 </Figures>
 
 :::tip
-Pour superposer des composants, passez la page en [grille avancée](/docs/documentation/app/preferences/menusWidgets/advancedGrid).
+Pour superposer des composants, passez la page en [grille avancée](/docs/documentation/app/mise-en-page/grille-avancee).
 :::
 
 ## Les 7 composants

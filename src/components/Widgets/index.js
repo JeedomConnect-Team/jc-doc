@@ -2,6 +2,7 @@ import React from 'react';
 import clsx from 'clsx';
 import Heading from '@theme/Heading';
 import Link from '@docusaurus/Link';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import WidgetIcon from '@site/src/components/WidgetIcon';
 import Icon from './Icon';
@@ -55,10 +56,12 @@ export function Options({ children }) {
   return <div className={styles.options}>{children}</div>;
 }
 
-/** Une option du widget ; son explication (markdown) en contenu */
-export function Option({ name, type, required, generic, children }) {
+/** Une option ou un réglage ; son explication (markdown) en contenu. `id` : ancre, si un lien y mène */
+export function Option({ name, type, required, generic, id, children }) {
+  const { collectAnchor } = useBrokenLinks();
+  if (id) collectAnchor(id);
   return (
-    <div className={styles.option}>
+    <div className={styles.option} id={id}>
       <div className={styles.optionHead}>
         <strong>{name}</strong>
         {required && <span className={clsx(styles.tag, styles.tagRequired)}>Obligatoire</span>}

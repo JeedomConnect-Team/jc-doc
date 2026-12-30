@@ -1,11 +1,13 @@
 ---
 title: Scénarios
-sidebar_position: 3
 ---
 
 La page **Scénarios** montre tous les scénarios de Jeedom, rangés dans leurs groupes. Vous n'avez pas besoin de créer un widget pour chacun.
 
-<img src="../../../../img/app/pageScenarios.png" width="300" /> <img src="../../../../img/app/pageScenario.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageScenarios.png" alt="Les groupes de scénarios" width="300px">Les groupes de scénarios</Figure>
+  <Figure src="/img/app/pageScenario.png" alt="La grande vue d'un scénario" width="300px">La grande vue d'un scénario</Figure>
+</Figures>
 
 :::info
 Cette page demande l'option **Accès scénarios** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).
@@ -24,7 +26,9 @@ En style [Classique](/docs/documentation/widgets/apparence), les groupes sont de
 
 Touchez deux fois le scénario pour ouvrir sa [page de détails](/docs/documentation/app/pages/details) (ou utilisez le bouton en haut à droite de la grande vue).
 
-<img src="../../../../img/app/pageScenarioDetails.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageScenarioDetails.png" alt="La page de détails d'un scénario" width="300px" />
+</Figures>
 
 La partie **Réglages** contient :
 

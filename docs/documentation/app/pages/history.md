@@ -1,11 +1,13 @@
 ---
 title: Historique
-sidebar_position: 13
 ---
 
 L'**historique** montre l'évolution d'une valeur dans le temps : température, consommation, ouverture d'une porte...
 
-<img src="../../../../img/app/pageHistory.png" width="300" /> <img src="../../../../img/app/pageHistoryTable.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageHistory.png" alt="Le graphique" width="300px">Le graphique</Figure>
+  <Figure src="/img/app/pageHistoryTable.png" alt="La table des valeurs" width="300px">La table des valeurs</Figure>
+</Figures>
 
 Il s'affiche en bas de la [page de détails](/docs/documentation/app/pages/details) d'un widget. Il s'ouvre aussi en touchant une valeur de cette page, ou un événement de la [Timeline](/docs/documentation/app/pages/timeline).
 

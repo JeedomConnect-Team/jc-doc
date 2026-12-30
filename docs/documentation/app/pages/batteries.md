@@ -1,11 +1,13 @@
 ---
 title: Batteries
-sidebar_position: 6
 ---
 
 La page **Batteries** montre le niveau de tous les équipements sur pile de Jeedom, les plus urgents d'abord.
 
-<img src="../../../../img/app/pageBatteries.png" width="300" /> <img src="../../../../img/app/pageBattery.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageBatteries.png" alt="La page Batteries" width="300px">La page Batteries</Figure>
+  <Figure src="/img/app/pageBattery.png" alt="Le détail d'une batterie" width="300px">Le détail d'une batterie</Figure>
+</Figures>
 
 ## Repérer les piles à changer
 

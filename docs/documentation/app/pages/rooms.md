@@ -1,11 +1,13 @@
 ---
 title: Pièces
-sidebar_position: 2
 ---
 
 La page **Pièces** range vos widgets selon les pièces de Jeedom (ses objets), sans rien configurer. Glissez vers la gauche ou vers la droite pour passer d'une pièce à l'autre.
 
-<img src="../../../../img/app/pageRooms.png" width="300" /> <img src="../../../../img/app/pageRoom.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageRooms.png" alt="Toutes les pièces" width="300px">Toutes les pièces</Figure>
+  <Figure src="/img/app/pageRoom.png" alt="Une pièce" width="300px">Une pièce</Figure>
+</Figures>
 
 ## Toute la maison
 

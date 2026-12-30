@@ -1,11 +1,12 @@
 ---
 title: Notifications
-sidebar_position: 1
 ---
 
 La page **Notifications** garde les notifications reçues sur l'appareil, les plus récentes en premier, rangées par jour. Vous pouvez y relire un message, revoir une photo ou répondre à une question de Jeedom.
 
-<img src="../../../../img/app/pageNotifications.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageNotifications.png" alt="La page Notifications" width="300px" />
+</Figures>
 
 Elle réunit les notifications de tous vos Jeedom, si vous en avez [plusieurs](/docs/documentation/app/multiJeedom). L'ouvrir marque toutes les notifications comme lues, et la pastille disparaît.
 

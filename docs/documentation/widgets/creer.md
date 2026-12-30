@@ -93,7 +93,7 @@ La copie n'existe qu'une fois **sauvegardée**.
 
 ## L'ajouter à une page
 
-Un widget qui vient d'être créé n'est pas encore affiché. Ajoutez-le au [contenu d'une page](/docs/documentation/app/preferences/menusWidgets/menus#contenu-dune-page) dans l'application, ou à l'un des emplacements de **Configurer l'appareil** dans le plugin.
+Un widget qui vient d'être créé n'est pas encore affiché. Ajoutez-le au [contenu d'une page](/docs/documentation/app/mise-en-page/contenu) dans l'application, ou à l'un des emplacements de **Configurer l'appareil** dans le plugin.
 
 ## Modifier ou supprimer {#supprimer}
 

@@ -1,22 +1,25 @@
 ---
 title: Sauvegarde et restauration
-sidebar_position: 9
 ---
 
-<img src="../../../../img/app/prefBackup.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/prefBackup.png" alt="La carte Sauvegarde et restauration" width="360px" />
+</Figures>
 
 Les réglages de l'application sont enregistrés sur l'appareil. La sauvegarde en envoie une copie **dans Jeedom**, avec l'équipement utilisé : pratique avant de changer de téléphone ou de réinstaller l'application.
 
 ## Sauvegarder
 
-<img src="../../../../img/app/backupDialog.png"  width="350" />
+<Figures>
+  <Figure src="/img/app/backupDialog.png" alt="Le contenu de la sauvegarde" width="330px" />
+</Figures>
 
 Donnez un nom à la sauvegarde (la date et l'heure par défaut) et choisissez son contenu :
 
 - **Préférences de l'appli** : tous les réglages, les raccourcis d'application, les raccourcis rapides et la liste des Jeedom connectés ;
 - **Paramètres de géolocalisation** ;
 - **Historique des notifications** ;
-- **Mise en page des grilles** : la disposition des [grilles avancées](/docs/documentation/app/preferences/menusWidgets/advancedGrid).
+- **Mise en page des grilles** : la disposition des [grilles avancées](/docs/documentation/app/mise-en-page/grille-avancee).
 
 Les menus, les widgets et leurs personnalisations n'y sont pas : ils sont déjà dans le plugin, donc dans les sauvegardes de Jeedom.
 

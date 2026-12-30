@@ -1,6 +1,7 @@
 ---
 title: Les widgets
 sidebar_label: Vue d'ensemble
+pagination_label: Les widgets
 description: "Ce qu'est un widget, où le créer, et par où commencer."
 ---
 
@@ -64,7 +65,8 @@ Le même widget peut prendre plusieurs formes sur une page.
 
 - **Vignette** et **Carte** : la version compacte, et celle qui montre plus de détails. Un bouton de la barre du haut passe toute la page de l'une à l'autre.
 - **Grand widget** (toutes les commandes sur la page) et **Pleine largeur** (une carte sur toute la ligne) se choisissent widget par widget, avec le réglage [Affichage forcé](./reglages.md#affichage-force).
-- Avec la [grille avancée](/docs/documentation/app/preferences/menusWidgets/advancedGrid), vous donnez à chaque widget la taille et la place que vous voulez.
+- **Combien par ligne ?** Voir la [grille standard](/docs/documentation/app/mise-en-page/grille-standard#nombre-par-ligne).
+- Avec la [grille avancée](/docs/documentation/app/mise-en-page/grille-avancee), vous donnez à chaque widget la taille et la place que vous voulez.
 
 Deux autres vues s'ouvrent en touchant le widget :
 
@@ -79,7 +81,7 @@ Une page peut contenir trois sortes d'éléments :
 |---|---|
 | **Widget** | Un appareil ou une fonction, déjà mis en forme : icône, nom, état, commandes, page de détails |
 | **[Composant](./composants.md)** | Un élément brut : un texte, une image, un bouton... À vous de le placer et de l'habiller |
-| **Groupe** | Un bloc dépliable qui en contient d'autres, à créer dans [le contenu d'une page](/docs/documentation/app/preferences/menusWidgets/menus#contenu-dune-page) |
+| **Groupe** | Un bloc dépliable qui en contient d'autres, à créer dans [le contenu d'une page](/docs/documentation/app/mise-en-page/contenu) |
 
 :::note
 Ne confondez pas le **groupe** d'une page, qui range des éléments, et les widgets de groupe comme [Groupe lumières](./types/group-light.md), qui commandent plusieurs appareils ensemble.

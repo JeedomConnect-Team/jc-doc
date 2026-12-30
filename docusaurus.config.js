@@ -9,10 +9,23 @@ import { widgets } from './src/data/widgets.json';
 const DOCS = '/docs/documentation';
 const redirects = [
   ...widgets.map(({ type }) => ({ from: `${DOCS}/plugin/types/widgets/${type}`, to: `${DOCS}/widgets/types/${type}` })),
-  { from: [`${DOCS}/plugin/types/widgets`, `${DOCS}/plugin/types/types`], to: `${DOCS}/widgets` },
+  { from: ['', '/widgets', '/types'].map((page) => `${DOCS}/plugin/types${page}`), to: `${DOCS}/widgets` },
   { from: `${DOCS}/plugin/types/composants`, to: `${DOCS}/widgets/composants` },
   { from: `${DOCS}/app/preferences/interface/widgetStyle`, to: `${DOCS}/widgets/apparence` },
   { from: `${DOCS}/app/preferences/menusWidgets/widgets`, to: `${DOCS}/widgets/creer` },
+  ...[
+    ['preferences/interface/pref-background', 'apparence/fond-ecran'],
+    ['preferences/interface/headerBar', 'apparence/barre-du-haut'],
+    ['preferences/interface/menuOptions', 'apparence/menus'],
+    ['preferences/interface/widgetOptions', 'apparence/widgets'],
+    ['preferences/interface/theme', 'apparence/theme'],
+    ['preferences/interface/display', 'apparence/ecran'],
+    ['interface/backgroundPicker', 'apparence/arriere-plans'],
+    ['preferences/menusWidgets/menus', 'mise-en-page/menus'],
+    ['preferences/menusWidgets/advancedGrid', 'mise-en-page/grille-avancee'],
+    ['home/intro', 'interface'],
+    ['intro', 'connexion'],
+  ].map(([from, to]) => ({ from: `${DOCS}/app/${from}`, to: `${DOCS}/app/${to}` })),
 ];
 
 /** @type {import('@docusaurus/types').Config} */

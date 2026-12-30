@@ -74,7 +74,7 @@ Ce que vous masquez dans **Grand widget** l'est sur la page et dans la page de d
 Dans **Carte**, **Centrer le contenu** place au centre ce qui est sous le titre : boutons des modes, actions, résumé d'une pièce...
 
 :::note Réglages du style Classique
-Quelques réglages n'existent qu'en style Classique : `Slider`, `Jauge`, `Slider Intensité`, `Slider Temp. blanc`, et le [style des vignettes](/docs/documentation/app/preferences/interface/widgetOptions#style-des-widgets). Ils sont conservés si vous passez au style Dynamique, et inversement.
+Quelques réglages n'existent qu'en style Classique : `Slider`, `Jauge`, `Slider Intensité`, `Slider Temp. blanc`, et le [style des vignettes](/docs/documentation/app/apparence/widgets#style-des-widgets). Ils sont conservés si vous passez au style Dynamique, et inversement.
 :::
 
 ## Les autres pages de l'application {#pages}

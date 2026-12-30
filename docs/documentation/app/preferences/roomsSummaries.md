@@ -1,9 +1,10 @@
 ---
 title: Pièces et résumés
-sidebar_position: 6
 ---
 
-<img src="../../../../img/app/prefRooms.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/prefRooms.png" alt="La carte Pièces et résumés" width="360px" />
+</Figures>
 
 Ces deux listes font partie de la [configuration de l'appareil](/docs/documentation/plugin/equipment/deviceConfig) : les modifier ici ou dans le plugin revient au même.
 

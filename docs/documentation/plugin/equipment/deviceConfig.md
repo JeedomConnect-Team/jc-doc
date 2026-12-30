@@ -75,11 +75,11 @@ Deux variables sont disponibles : `#value#` et `#total#` :
 
  ![](/img/plugin/assistantBackground.png)
 
- Dans cette section, vous pouvez configurer l'arrière plan général de l'application. Plus d'options sont disponibles dans [l'application](/docs/documentation/app/preferences/interface/pref-background).
+ Dans cette section, vous pouvez configurer l'arrière plan général de l'application. Plus d'options sont disponibles dans [l'application](/docs/documentation/app/apparence/fond-ecran).
 
 ## Météo
 
-Choisissez ici un de vos widgets [Météo](/docs/documentation/widgets/types/weather) : la météo s'affiche alors avec l'[horloge de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#afficher-lhorloge). Le widget n'a pas besoin d'être placé dans un menu. Ce choix se fait aussi [dans l'application](/docs/documentation/app/preferences/interface/headerBar#météo-de-lhorloge).
+Choisissez ici un de vos widgets [Météo](/docs/documentation/widgets/types/weather) : la météo s'affiche alors avec l'[horloge de la barre du haut](/docs/documentation/app/apparence/barre-du-haut#afficher-lhorloge). Le widget n'a pas besoin d'être placé dans un menu. Ce choix se fait aussi [dans l'application](/docs/documentation/app/apparence/barre-du-haut#météo-de-lhorloge).
 
 ## Batteries
 

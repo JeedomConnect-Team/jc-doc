@@ -1,11 +1,13 @@
 ---
 title: Timeline
-sidebar_position: 5
 ---
 
 La page **Timeline** raconte ce qui s'est passé dans la maison, jour par jour : une porte ouverte, une lampe allumée, un scénario lancé.
 
-<img src="../../../../img/app/pageTimeline.png" width="300" /> <img src="../../../../img/app/pageTimelineItem.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageTimeline.png" alt="La page Timeline" width="300px">La page Timeline</Figure>
+  <Figure src="/img/app/pageTimelineItem.png" alt="Le détail d'un événement" width="300px">Le détail d'un événement</Figure>
+</Figures>
 
 ## Mettre la timeline en place
 

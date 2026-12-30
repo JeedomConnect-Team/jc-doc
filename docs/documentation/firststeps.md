@@ -150,24 +150,28 @@ Pour changer l'apparence de tous les widgets en une fois (style, couleurs), voir
 
 ## 5. Modifier la mise en page
 
-:::info
-Par défaut, l'application place les widgets les uns après les autres de façon ordonnée.  
-Si vous souhaitez modifier la taille d'un widget et le positionner à l'endroit où vous le souhaitez, il est nécessaire de passer le menu en mode `grille avancée`
-:::
+L'application range les widgets toute seule, les uns après les autres : c'est la **grille standard**.
 
-1. Dans un menu de l’application, faites un **clic long sur le menu** (haut/bas) où vous souhaitez placer vous-même les widgets.
-2. Choisissez **Éditer ce menu**
-3. En face du champ **Mode de grille**, choisissez **Avancée**
-4. Sauvegarder
-5. Faites maintenant un **clic long à l'intérieur de la page en dehors d’un widget**.
-6. Choisissez **Éditer la grille**.
-7. Vous pourrez :
-   - Déplacer les widgets
-   - Les redimensionner
-   - Les verrouiller pour éviter qu’ils bougent
+- Pour **changer l'ordre**, faites un appui long sur un widget, puis choisissez **Déplacer ce widget**.
+- Pour passer des **cartes aux vignettes**, utilisez le bouton **Affichage** de la barre du haut.
+
+Pour choisir vous-même la place et la taille de chaque widget, passez la page en **grille avancée** :
+
+1. Faites un **appui long sur le menu** de la page, puis choisissez **Editer ce menu**.
+2. Dans **Mode de grille**, choisissez **Avancée**, puis enregistrez.
+3. Faites un **appui long sur le fond de la page**, en dehors d'un widget, puis choisissez **Editer la grille**.
+4. Faites glisser un widget pour le déplacer, ou touchez-le puis tirez l'un de ses coins pour changer sa taille.
+5. Touchez le fond de la page pour terminer.
+
+:::tip
+Quelle grille choisir, et comment en tirer le meilleur ? Voir [Choisir sa grille](/docs/documentation/app/mise-en-page/grilles).
+:::
 
 ---
 
 ## Aller plus loin
 
-*À venir : création de vues, utilisation des caméras, scénarios, notifications avancées, widgets conditionnels...*
+- [Organiser ses pages](/docs/documentation/app/mise-en-page) : menus, onglets, groupes et grilles
+- [Changer l'apparence](/docs/documentation/app/apparence) : thème, fond d'écran, barre du haut
+- [Les pages toutes faites](/docs/documentation/app/pages/overview) : pièces, scénarios, batteries, notifications...
+- [Géolocalisation](/docs/documentation/integration/geoloc) et [notifications](/docs/documentation/integration/notifications)

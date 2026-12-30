@@ -1,33 +1,29 @@
 ---
-title: Vue d'ensemble
-sidebar_position: 0
+title: Préférences
+sidebar_label: Vue d'ensemble
+pagination_label: Préférences
+description: "Tous les réglages de l'application, dans l'ordre de l'écran."
 ---
 
-Les **Préférences** s'ouvrent depuis le [menu principal](/docs/documentation/app/home/intro#menu-principal) de l'application. Elles regroupent les réglages de l'application, carte par carte. Ce tableau suit l'ordre de l'écran :
+Les **Préférences** s'ouvrent depuis le [menu principal](../interface.md#menu-principal). Elles sont rangées en cartes ; ce tableau suit l'ordre de l'écran.
 
-| Carte | Contenu | Documentation |
-|---|---|---|
-| **Connexion et données** | Jeedom connectés, sessions, données téléchargées, images perso | [Connexions et sessions](/docs/documentation/app/preferences/connectionData/connection), [Gestion des données](/docs/documentation/app/preferences/connectionData/dataManagement) |
-| **Thème et interface** | Couleurs, fond d'écran, barre du haut, apparence des menus et des widgets, orientation | [Thème et couleurs](/docs/documentation/app/preferences/interface/theme), [Fond d'écran](/docs/documentation/app/preferences/interface/pref-background), [Barre du haut](/docs/documentation/app/preferences/interface/headerBar), [Options des menus](/docs/documentation/app/preferences/interface/menuOptions), [Options des widgets](/docs/documentation/app/preferences/interface/widgetOptions), [Apparence des widgets](/docs/documentation/widgets/apparence), [Écran](/docs/documentation/app/preferences/interface/display) |
-| **Menus et widgets** | Créer et modifier les menus, les widgets et les composants, grille avancée | [Menus et pages](/docs/documentation/app/preferences/menusWidgets/menus), [Widgets](/docs/documentation/widgets), [Composants](/docs/documentation/widgets/composants), [Grille avancée](/docs/documentation/app/preferences/menusWidgets/advancedGrid) |
-| **Comportement** | Vibration, appui sur les icônes, session au démarrage | [Comportement](/docs/documentation/app/preferences/behavior) |
-| **Sécurité** | Authentification, sessions protégées, verrouillage de l'interface | [Sécurité](/docs/documentation/app/preferences/security) |
-| **Pièces et résumés** | Pièces et résumés visibles dans l'application | [Pièces et résumés](/docs/documentation/app/preferences/roomsSummaries) |
-| **Historique** | Affichage des courbes | [Historique](/docs/documentation/app/preferences/history) |
-| **Géolocalisation** | Zones et suivi de la position | [Géolocalisation](/docs/documentation/integration/geoloc) |
-| **Notifications** | Types de notifications, canaux | [Notifications](/docs/documentation/integration/notifications) |
-| **Service et actions** | Service Android, actions autorisées | [Service](/docs/documentation/integration/service) |
-| | Reconnaissance vocale | [Reconnaissance vocale](/docs/documentation/integration/speechRecognition) |
-| | Caméras hors LAN | [Caméra hors LAN](/docs/documentation/integration/cameraTurn) |
-| | Raccourcis d'application, raccourcis rapides | [Raccourcis](/docs/documentation/app/preferences/shortcuts) |
-| | Voiture | [Voiture](/docs/documentation/integration/car) |
-| **Sauvegarde et restauration** | Sauvegarder les réglages dans Jeedom | [Sauvegarde et restauration](/docs/documentation/app/preferences/backup) |
-| **Mises à jour** *(version APK)*, **Langue**, **Debug** | Mise à jour de l'application, langue, logs | [Langue, mises à jour et debug](/docs/documentation/app/preferences/misc) |
+| Carte | Ce que vous y trouvez |
+|---|---|
+| **Connexion et données** | [Connexions et sessions](./connectionData/connection.md) · [Gestion des données](./connectionData/dataManagement.md) |
+| **Thème et interface** | [Thème et couleurs](../apparence/theme.md) · [Fond d'écran](../apparence/fond-ecran.md) · [Barre du haut](../apparence/barre-du-haut.md) · [Options des menus](../apparence/menus.md) · [Options des widgets](../apparence/widgets.md) · [Apparence des widgets](/docs/documentation/widgets/apparence) · [Écran](../apparence/ecran.md) |
+| **Menus et widgets** | [Menus](../mise-en-page/menus.md) · [Widgets](/docs/documentation/widgets/creer) · [Composants](/docs/documentation/widgets/composants) · [Grille avancée](../mise-en-page/grilles.md#changer) |
+| **Comportement** | [Vibration, appui sur les icônes, session au démarrage](./behavior.md) |
+| **Sécurité** | [Authentification, sessions protégées, verrouillage de l'interface](./security.md) |
+| **Pièces et résumés** | [Pièces et résumés affichés dans l'application](./roomsSummaries.md) |
+| **Historique** | [Affichage des courbes](./history.md) |
+| **Géolocalisation** | [Lieux et suivi de la position](/docs/documentation/integration/geoloc) |
+| **Notifications** | [Types de notifications, canaux](/docs/documentation/integration/notifications) |
+| **Service et actions** | [Service Android et actions autorisées](/docs/documentation/integration/service) · [Reconnaissance vocale](/docs/documentation/integration/speechRecognition) · [Caméras hors LAN](/docs/documentation/integration/cameraTurn) · [Raccourcis](./shortcuts.md) · [Voiture](/docs/documentation/integration/car) |
+| **Sauvegarde et restauration** | [Copier les réglages dans Jeedom](./backup.md) |
+| **Mises à jour**, **Langue**, **Debug** | [Mise à jour de l'application, langue, logs](./misc.md) |
 
-:::info Ce qui s'applique à cet appareil, ce qui est partagé
-- Les réglages de l'application (thème, comportement, sécurité, raccourcis...) sont enregistrés **sur l'appareil**. La [sauvegarde](/docs/documentation/app/preferences/backup) permet d'en garder une copie dans Jeedom.
-- Les menus, le contenu des pages, les pièces, les résumés et les notifications sont enregistrés **dans le plugin**, dans l'équipement de l'appareil. Vous pouvez aussi les modifier depuis l'[assistant du plugin](/docs/documentation/plugin/equipment/deviceConfig).
-- Les widgets et les composants sont **communs à tous les appareils**.
+Certaines lignes n'apparaissent pas chez vous ? Elles sont réservées à un type d'appareil, aux administrateurs de Jeedom, ou n'ont de sens qu'avec plusieurs sessions.
+
+:::info
+La plupart de ces réglages sont propres à cet appareil. Le tableau [Ce qui est partagé, ce qui ne l'est pas](../index.md#partage) fait le point.
 :::
-
-Selon l'appareil et votre configuration, certaines lignes n'apparaissent pas : elles sont réservées à Android, à la version APK, aux administrateurs Jeedom, ou n'ont de sens qu'avec plusieurs sessions.

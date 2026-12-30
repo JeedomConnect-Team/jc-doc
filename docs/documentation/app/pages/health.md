@@ -1,11 +1,13 @@
 ---
 title: Santé
-sidebar_position: 7
 ---
 
 La page **Santé** répond à une question : est-ce que Jeedom et ses plugins fonctionnent bien ? Elle reprend les tests de la page `Santé` de Jeedom et montre d'abord ce qui ne va pas.
 
-<img src="../../../../img/app/pageHealth.png" width="300" /> <img src="../../../../img/app/pageHealth2.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageHealth.png" alt="La page Santé" width="300px">La page Santé</Figure>
+  <Figure src="/img/app/pageHealth2.png" alt="La suite de la page Santé" width="300px">La suite de la page Santé</Figure>
+</Figures>
 
 ## Le résumé
 
@@ -31,7 +33,9 @@ Si tout va bien, la partie **À vérifier** n'apparaît pas.
 
 Touchez un plugin pour voir l'état de son démon, son dernier lancement, ses dépendances, son port et le résultat de ses tests.
 
-<img src="../../../../img/app/pageHealthPlugin.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageHealthPlugin.png" alt="Le détail d'un plugin" width="300px" />
+</Figures>
 
 Un administrateur peut agir sur le démon :
 
@@ -40,5 +44,5 @@ Un administrateur peut agir sur le démon :
 - **Arrêter**, seulement si sa gestion automatique est désactivée dans Jeedom. Sinon, Jeedom le relancerait aussitôt.
 
 :::note
-« Démon inutilisé » pour le plugin Jeedom Connect est normal : son démon ne sert que si un équipement utilise le websocket.
+« Démon inutilisé » pour le plugin JeedomConnect est normal : son démon ne sert que si un équipement utilise le websocket.
 :::

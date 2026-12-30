@@ -1,11 +1,8 @@
 ---
 title: Sessions et multi Jeedom
-sidebar_position: 5
 ---
 
-# Sessions et multi Jeedom
-
-Jeedom Connect sait :
+JeeConnect sait :
 
 - afficher **plusieurs mises en page** (des *sessions*) sur un même téléphone, et passer de l'une à l'autre en deux appuis : une session pour tous les jours, une pour les vacances, une plus simple à prêter aux enfants...
 - se connecter à **plusieurs Jeedom** : la maison, le chalet, le bureau, un Jeedom de test...
@@ -70,14 +67,14 @@ Dans le plugin, choisissez d'abord la session dans la liste **Sessions**. Les bo
 - **Importer** : demande dans quelle session importer, une session existante ou une nouvelle.
 - **Copier vers** : copie la session entière vers d'autres équipements. Elle remplace, après confirmation, leur session du même nom (majuscules et espaces ignorés), ou crée une nouvelle session de ce nom. L'option *Inclure les perso* copie aussi les personnalisations.
 
-Dans l'application, le **mode édition** modifie toujours la session affichée.
+Dans l'application, tout ce que vous modifiez (menus, pages, personnalisations, grilles) concerne la session affichée.
 
 ### Changer de session
 
 Le **sélecteur de sessions** liste les sessions de chaque Jeedom connecté. Il s'ouvre :
 
 - depuis le **menu** (icône en haut à gauche) : avec plusieurs sessions, la ligne « Connecté sur » affiche le nom de la session et ouvre le sélecteur ;
-- depuis le bouton **Sessions** de la barre du haut, à cocher dans `Préférences` → [Boutons de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#boutons-de-la-barre-du-haut) (il n'apparaît que s'il y a un choix) ;
+- depuis le bouton **Sessions** de la barre du haut, à cocher dans `Préférences` → [Boutons de la barre du haut](/docs/documentation/app/apparence/barre-du-haut#boutons-de-la-barre-du-haut) (il n'apparaît que s'il y a un choix) ;
 - depuis `Préférences` → `Connexions et sessions`, en appuyant sur une session.
 
 Après le changement, l'application revient à la première page de la session choisie.
@@ -100,7 +97,7 @@ Pour changer de session automatiquement (par exemple une tablette qui passe sur 
 | Menus du bas et du haut, pages | Les widgets eux-mêmes (définis dans le plugin) |
 | Place des widgets dans les pages et les groupes | Les commandes de l'équipement |
 | Personnalisations des widgets | Les notifications |
-| Disposition des grilles avancées (enregistrée sur le téléphone) | La géolocalisation et les zones |
+| Disposition des [grilles avancées](./mise-en-page/grille-avancee.md) (enregistrée sur le téléphone) | La géolocalisation et les zones |
 | | Le mot de passe de l'équipement |
 
 :::note
@@ -192,10 +189,9 @@ La session ne contient qu'une **référence** au widget : le widget et ses comma
 
 ### Ajouter un widget d'un autre Jeedom
 
-1. Dans l'application, passez en **mode édition**.
-2. Ajoutez un widget à une page, ou à un groupe.
-3. En haut de la liste des widgets, choisissez le **Jeedom** : « Ce Jeedom » ou un autre Jeedom connecté.
-4. Cochez les widgets voulus et validez.
+1. Dans l'application, ouvrez [le contenu de la page](./mise-en-page/contenu.md#ajouter) ou du groupe, puis touchez **Widgets**.
+2. En haut de la liste, choisissez le **Jeedom** : « Ce Jeedom » ou un autre Jeedom connecté.
+3. Cochez les widgets voulus et validez, puis enregistrez avec la disquette.
 
 Ce Jeedom doit être joignable à ce moment-là. Pour un utilisateur non administrateur, la liste propose les widgets de la dernière mise en page de ce Jeedom vue sur ce téléphone.
 

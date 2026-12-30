@@ -1,11 +1,12 @@
 ---
 title: Connexions et sessions
-sidebar_position: 1
 ---
 
 `Préférences` → **Connexions et sessions** montre à quels Jeedom l'application est connectée, et permet de choisir la session affichée.
 
-<img src="../../../../../img/app/connections.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/connections.png" alt="Connexions et sessions" width="360px" />
+</Figures>
 
 ## Jeedom connectés
 
@@ -39,7 +40,9 @@ Seul un administrateur de Jeedom peut ajouter, renommer ou supprimer des session
 
 ### Informations sur la connexion
 
-<img src="../../../../../img/app/connection1.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/connection1.png" alt="Les informations de la connexion" width="360px" />
+</Figures>
 
 Le bouton <img src="https://fonts.gstatic.com/s/i/materialicons/qr_code/v12/24px.svg" width="20" zoom="false" /> télécharge sur votre appareil le QR code de connexion à l'équipement. Il donne accès à votre Jeedom : ne le partagez pas.
 
@@ -53,7 +56,9 @@ Le bouton <img src="https://fonts.gstatic.com/s/i/materialicons/qr_code/v12/24px
 
 ### Paramètres de connexion
 
-<img src="../../../../../img/app/connection2.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/connection2.png" alt="Les réglages de la connexion" width="360px" />
+</Figures>
 
 Pour un Jeedom qui n'est pas affiché, la page propose aussi **Afficher ce Jeedom**, mais pas *Changer d'équipement*.
 

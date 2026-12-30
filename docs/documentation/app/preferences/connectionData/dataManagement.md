@@ -1,32 +1,48 @@
 ---
 title: Gestion des données
-sidebar_position: 2
+description: "Recharger la configuration et les données de Jeedom, gérer ses images, vider le cache."
 ---
 
+L'application garde une copie de ce qu'elle reçoit de Jeedom, pour s'ouvrir plus vite. `Préférences` → **Gestion des données** permet de la mettre à jour ou de l'effacer.
 
-<img src="../../../../../img/app/dataManagement.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/dataManagement.png" alt="Gestion des données" width="360px" />
+</Figures>
 
-### Recharger la configuration
+:::tip Une modification faite dans Jeedom n'apparaît pas ?
+- Un menu, une page ou un widget : **Recharger la configuration**.
+- Un objet, un équipement, une commande ou un scénario : **Recharger les données**.
+:::
 
-Force le rechargement de la [configuration de l'équipement](/docs/documentation/plugin/equipment/deviceConfig).
+<Options>
+<Option name="Recharger la configuration">
 
-### Recharger les données
+Relit les menus, les pages et les widgets de l'[équipement](/docs/documentation/plugin/equipment/deviceConfig). Toucher le logo, en haut du menu principal, fait la même chose.
 
-Permet de recharger les données de l'installation Jeedom : Objets, équipements, commandes et scénarios.
+</Option>
+<Option name="Recharger les données">
 
-### Rechargement auto
+Relit la liste des objets, des équipements, des commandes et des scénarios de Jeedom.
 
-Permet de recharger automatiquement les données de façon périodique, tous les X jours, semaines ou mois (ou jamais).  
-Le rechargement s'effectue uniquement au démarrage de l'application, lorsque la condition de périodicité est valide.
+</Option>
+<Option name="Rechargement auto">
 
-### Gestion des images
+Recharge les données tous les X jours, semaines ou mois, ou jamais. Cela se fait à l'ouverture de l'application, quand le délai est écoulé.
 
-Affiche vos images perso, celles que vous pouvez choisir pour les widgets et les fonds d'écran. Le bouton **+** en ajoute une depuis votre appareil, la corbeille supprime celles que vous sélectionnez.
+</Option>
+<Option name="Gestion des images">
 
-### Vider le cache
+Vos propres images, celles que vous choisissez pour les widgets, les menus et les fonds. **+** en ajoute une depuis votre appareil, la corbeille supprime celles que vous sélectionnez.
 
-Permet de vider le cache de l'application (mais pas la base de données). Il contient en particulier une copie des images persos.
+</Option>
+<Option name="Vider le cache">
 
-### Paramètres système
+Efface les fichiers temporaires, dont la copie de vos images. Vos réglages sont conservés, et les images sont téléchargées à nouveau quand il le faut.
 
-Permet d'accéder à la configuration système de l'application.
+</Option>
+<Option name="Paramètres système">
+
+Ouvre la page de JeeConnect dans les réglages de l'appareil : autorisations, notifications, batterie...
+
+</Option>
+</Options>

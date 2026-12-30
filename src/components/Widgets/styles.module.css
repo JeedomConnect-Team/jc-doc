@@ -114,6 +114,7 @@
 }
 
 .option {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   gap: 0.25rem 1.25rem;
@@ -154,6 +155,10 @@
 .optionBody {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.optionBody table {
+  overflow-wrap: break-word;
 }
 
 .optionBody > * {

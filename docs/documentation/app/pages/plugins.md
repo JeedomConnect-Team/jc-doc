@@ -1,11 +1,13 @@
 ---
 title: Plugins
-sidebar_position: 8
 ---
 
 La page **Plugins** liste les plugins installés dans Jeedom, avec leurs mises à jour en premier.
 
-<img src="../../../../img/app/pagePlugins.png" width="300" /> <img src="../../../../img/app/pagePlugin.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pagePlugins.png" alt="La page Plugins" width="300px">La page Plugins</Figure>
+  <Figure src="/img/app/pagePlugin.png" alt="Le détail d'un plugin" width="300px">Le détail d'un plugin</Figure>
+</Figures>
 
 ## Le résumé
 

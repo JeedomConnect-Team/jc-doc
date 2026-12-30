@@ -1,11 +1,13 @@
 ---
 title: Page de détails
-sidebar_position: 12
 ---
 
 Chaque widget a une **page de détails**, qui réunit tout ce que l'application sait de l'appareil.
 
-<img src="../../../../img/app/pageDetails.png" width="300" /> <img src="../../../../img/app/pageDetails2.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageDetails.png" alt="Page de détails d'un widget" width="300px">Page de détails d'un widget</Figure>
+  <Figure src="/img/app/pageDetails2.png" alt="La suite de la page de détails" width="300px">La suite de la page de détails</Figure>
+</Figures>
 
 ## L'ouvrir
 

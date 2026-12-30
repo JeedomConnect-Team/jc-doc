@@ -67,12 +67,12 @@ Plugin et application : mettez à jour les deux.
 **Affichage**
 
 - Horloge de la barre du haut : les deux styles sont redessinés, avec la date, et ne sont plus coupés. Les boutons ne passent plus sous l'horloge
-- La météo de l'horloge vient maintenant d'un de vos widgets Météo, quel que soit votre plugin météo, au choix dans l'application (Préférences → Barre du haut → Météo de l'horloge) ou dans le plugin. L'équipement choisi auparavant reste affiché tant que vous n'en changez pas ([plus d'infos](/docs/documentation/app/preferences/interface/headerBar#météo-de-lhorloge))
+- La météo de l'horloge vient maintenant d'un de vos widgets Météo, quel que soit votre plugin météo, au choix dans l'application (Préférences → Barre du haut → Météo de l'horloge) ou dans le plugin. L'équipement choisi auparavant reste affiché tant que vous n'en changez pas ([plus d'infos](/docs/documentation/app/apparence/barre-du-haut#météo-de-lhorloge))
 - Option « Affichage forcé » d'un widget : nouveau choix « Pleine largeur », une carte sur toute la ligne quel que soit le nombre de cartes par ligne
-- Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/preferences/interface/widgetOptions#cartes-par-ligne-portrait--cartes-par-ligne-paysage))
+- Options des widgets : nombre de cartes par ligne réglable séparément en portrait et en paysage (automatique, ou de 1 à 4 cartes quelle que soit la largeur de l'écran, par exemple 2 cartes sur un téléphone en portrait). Ces deux réglages remplacent « Nombre max vignettes par colonne » ([plus d'infos](/docs/documentation/app/apparence/widgets#cartes-par-ligne))
 - Fix composant Bouton : avec un arrière-plan « Aucun » ou transparent, un rectangle de la couleur du thème (noir en mode sombre) restait affiché derrière le bouton
 - Fix pages Pièces, Scénarios et Batteries : en paysage, le bord droit passait sous la barre de navigation ou l'encoche du téléphone
-- Fix grille avancée : un menu en mode de grille « Automatique » enregistré depuis le plugin ne suivait pas le réglage général « Grille avancée ». Si ce réglage est déjà activé chez vous, ces pages passent en grille avancée après la mise à jour ; pour en garder une en grille standard, choisissez « Standard » dans le mode de grille de son menu ([plus d'infos](/docs/documentation/app/preferences/menusWidgets/advancedGrid))
+- Fix grille avancée : un menu en mode de grille « Automatique » enregistré depuis le plugin ne suivait pas le réglage général « Grille avancée ». Si ce réglage est déjà activé chez vous, ces pages passent en grille avancée après la mise à jour ; pour en garder une en grille standard, choisissez « Standard » dans le mode de grille de son menu ([plus d'infos](/docs/documentation/app/mise-en-page/grille-avancee))
 
 **Jeedom Connect dans la voiture**
 

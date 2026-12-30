@@ -42,7 +42,7 @@ La version du plugin est disponible sur la page de `configuration` du plugin :
 <img src='../../img/JC_pluginVersion.gif' width='30%' />  
 <br/>
 La version de l'application est affichée dans le menu principal, `A propos` (avec celle du plugin) :  
-<img src='../../img/app/about.png' width='30%' />  
+<img src='../../img/app/about.webp' width='30%' />  
 
 <br/>
 

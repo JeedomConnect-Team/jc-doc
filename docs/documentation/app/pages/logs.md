@@ -1,11 +1,12 @@
 ---
 title: Logs
-sidebar_position: 14
 ---
 
 Les **logs** sont les journaux techniques de Jeedom et de l'application. Ils servent surtout à comprendre un problème, ou à donner des précisions sur le forum.
 
-<img src="../../../../img/app/pageLog.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageLog.png" alt="Un log" width="300px" />
+</Figures>
 
 ## Les logs de Jeedom
 
@@ -26,7 +27,7 @@ Les logs des plugins sont réservés aux utilisateurs Jeedom qui ont le profil a
 
 L'application a aussi son propre log : connexions, erreurs, notifications... Activez-le d'abord dans `Préférences` → [Debug](/docs/documentation/app/preferences/misc#debug), puis reproduisez votre problème.
 
-Il s'ouvre au même endroit, avec **Accès aux logs**, ou avec le bouton **Logs** de la [barre du haut](/docs/documentation/app/preferences/interface/headerBar#boutons-de-la-barre-du-haut).
+Il s'ouvre au même endroit, avec **Accès aux logs**, ou avec le bouton **Logs** de la [barre du haut](/docs/documentation/app/apparence/barre-du-haut#boutons-de-la-barre-du-haut).
 
 Les lignes les plus récentes sont en haut. Les erreurs sont en rouge et les avertissements en jaune.
 

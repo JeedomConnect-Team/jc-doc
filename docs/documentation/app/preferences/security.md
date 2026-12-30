@@ -1,9 +1,10 @@
 ---
 title: Sécurité
-sidebar_position: 5
 ---
 
-<img src="../../../../img/app/prefSecurity.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/prefSecurity.png" alt="La carte Sécurité" width="360px" />
+</Figures>
 
 Ces réglages protègent l'application sur cet appareil. Pour protéger une commande en particulier (confirmation, mot de passe, empreinte), utilisez les options de la commande dans la configuration du widget.
 

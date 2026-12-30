@@ -1,6 +1,5 @@
 ---
 title: Programmations
-sidebar_position: 4
 slug: /documentation/integration/programmation
 ---
 
@@ -12,7 +11,9 @@ Quelques exemples :
 - rallumer le chauffage dimanche à 18 h 30, avant un retour de week-end ;
 - recevoir une notification quand la porte d'entrée s'ouvre.
 
-<img src="../../../img/app/pageAutomations.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageAutomations.png" alt="La liste des programmations" width="300px" />
+</Figures>
 
 :::info
 Cette page demande l'option **Accès Programmations** dans les [paramètres de l'équipement](/docs/documentation/plugin/equipment/add-equipment#la-partie-paramètres).
@@ -45,7 +46,9 @@ Touchez **+** dans la barre du haut. Donnez-lui un nom si vous le souhaitez : sa
 
 ### Quand : à une heure
 
-<img src="../../../img/app/pageAutomationTime.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageAutomationTime.png" alt="Une programmation à une heure" width="300px" />
+</Figures>
 
 Choisissez **À une heure**, puis la répétition :
 
@@ -68,7 +71,9 @@ Une programmation à exécuter une seule fois est supprimée ensuite. Activez **
 
 ### Quand : sur événement
 
-<img src="../../../img/app/pageAutomationEvent.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageAutomationEvent.png" alt="Une programmation sur événement" width="300px" />
+</Figures>
 
 Choisissez **Sur événement**, puis la commande à surveiller avec le bouton à droite du champ **Condition**.
 
@@ -96,6 +101,8 @@ C'est le plus rapide pour une action simple, comme éteindre une lampe ce soir �
 2. Choisissez l'heure ou l'événement, puis l'action.
 3. Touchez **Enregistrer**.
 
-<img src="../../../img/app/pageAutomationWidget.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageAutomationWidget.png" alt="Programmer depuis un widget" width="300px" />
+</Figures>
 
 **Plus d'options** ouvre l'écran complet, pour répéter la programmation ou lui ajouter d'autres actions.

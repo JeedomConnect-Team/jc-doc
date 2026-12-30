@@ -28,6 +28,31 @@ const widgetSection = {
   ],
 };
 
+/** Partie de l'application : une page d'ouverture, puis ses pages */
+const appPart = (label, index, items) => ({
+  type: 'category',
+  label,
+  link: { type: 'doc', id: doc(`app/${index}`) },
+  items: items.map((item) => (typeof item === 'string' ? doc(`app/${item}`) : item)),
+});
+const inside = (dir, pages) => pages.map((page) => `${dir}/${page}`);
+
+const appSection = appPart("L'application", 'index', [
+  'connexion',
+  'interface',
+  appPart('Organiser ses pages', 'mise-en-page/index',
+    inside('mise-en-page', ['menus', 'contenu', 'grilles', 'grille-standard', 'grille-avancee'])),
+  appPart("Changer l'apparence", 'apparence/index',
+    inside('apparence', ['theme', 'fond-ecran', 'barre-du-haut', 'menus', 'widgets', 'ecran', 'arriere-plans'])),
+  appPart('Les pages toutes faites', 'pages/overview',
+    inside('pages', ['notifications', 'rooms', 'scenarios', 'programmation', 'timeline', 'batteries', 'health', 'plugins',
+      'messages', 'webInterface', 'appLauncher', 'details', 'history', 'logs'])),
+  appPart('Préférences', 'preferences/overview',
+    inside('preferences', ['connectionData/connection', 'connectionData/dataManagement', 'behavior', 'security',
+      'roomsSummaries', 'history', 'shortcuts', 'backup', 'misc'])),
+  'multiJeedom',
+]);
+
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 module.exports = {
   // Sidebar principal
@@ -36,7 +61,7 @@ module.exports = {
     doc('firststeps'),
     widgetSection,
     { type: 'category', label: 'Le plugin', items: auto('plugin') },
-    { type: 'category', label: "L'application", items: auto('app') },
+    appSection,
     { type: 'category', label: 'Intégration', items: auto('integration') },
     doc('faq'),
   ],

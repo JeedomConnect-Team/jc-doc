@@ -1,6 +1,5 @@
 ---
 title: Langue, mises à jour et debug
-sidebar_position: 10
 ---
 
 ## Mises à jour *(APK Android et ordinateurs)* {#updates}
@@ -19,7 +18,9 @@ Langue de l'application : **Automatique** (celle de l'appareil), français, angl
 
 ## Debug
 
-<img src="../../../../img/app/prefDebug.png"  width="400" />
+<Figures>
+  <Figure src="/img/app/prefDebug.png" alt="La carte Debug" width="360px" />
+</Figures>
 
 ### Activer les logs
 

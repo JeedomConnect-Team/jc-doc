@@ -1,11 +1,15 @@
 ---
-title: Vue d'ensemble
-sidebar_position: 0
+title: Les pages toutes faites
+sidebar_label: Vue d'ensemble
+pagination_label: Les pages toutes faites
+description: "Notifications, pièces, scénarios, batteries, santé... : les pages qui n'ont besoin d'aucun widget."
 ---
 
-En plus de vos menus, l'application a des pages toutes faites, qui n'ont besoin d'aucun widget. Elles s'ouvrent depuis le [menu principal](/docs/documentation/app/home/intro#menu-principal).
+En plus de vos menus, l'application a des pages toutes faites, qui n'ont besoin d'aucun widget. Elles s'ouvrent depuis le [menu principal](/docs/documentation/app/interface#menu-principal).
 
-<img src="../../../../img/app/mainMenu.png" width="300" />
+<Figures>
+  <Figure src="/img/app/mainMenu.png" alt="Le menu principal" width="300px" />
+</Figures>
 
 | Page | À quoi elle sert | Condition |
 |---|---|---|
@@ -27,7 +31,7 @@ Trois autres pages s'ouvrent depuis les précédentes ou depuis un widget : la [
 
 ## Ouvrir une page plus vite
 
-- **Barre du haut** : ajoutez un bouton pour les pages que vous utilisez souvent, dans `Préférences` → [Barre du haut](/docs/documentation/app/preferences/interface/headerBar#boutons-de-la-barre-du-haut).
+- **Barre du haut** : ajoutez un bouton pour les pages que vous utilisez souvent, dans `Préférences` → [Barre du haut](/docs/documentation/app/apparence/barre-du-haut#boutons-de-la-barre-du-haut).
 - **Raccourcis** : certaines pages s'ouvrent aussi depuis un [raccourci](/docs/documentation/app/preferences/shortcuts) ou depuis une [notification](/docs/documentation/integration/notifications#les-options-disponibles).
 
 ## Les pastilles

@@ -1,11 +1,13 @@
 ---
 title: Messages
-sidebar_position: 9
 ---
 
 La page **Messages** affiche le centre de messages de Jeedom : les erreurs et les avertissements des plugins, des scénarios et de Jeedom lui-même, rangés par jour.
 
-<img src="../../../../img/app/pageMessages.png" width="300" /> <img src="../../../../img/app/pageMessage.png" width="300" />
+<Figures>
+  <Figure src="/img/app/pageMessages.png" alt="La page Messages" width="300px">La page Messages</Figure>
+  <Figure src="/img/app/pageMessage.png" alt="Un message en entier" width="300px">Un message en entier</Figure>
+</Figures>
 
 :::note
 Ne la confondez pas avec la page [Notifications](/docs/documentation/app/pages/notifications), qui garde ce que Jeedom a envoyé à cet appareil.
