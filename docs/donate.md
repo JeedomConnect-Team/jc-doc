@@ -1,13 +1,19 @@
-# Nous soutenir
+---
+title: Nous soutenir
+description: "Offrir un café à l'équipe de JeeConnect, ou l'aider autrement."
+---
 
-Vous trouvez le plugin génial ?  
-Sans JC (pour les intimes) vous ne seriez pas resté sur Jeedom ?  
-Vous avez conscience du nombre d'heures et de jours passés à développer/corriger/améliorer l'application ?  
-Vous avez simplement envie de nous dire "merci" ?  
-  
-Pour nous soutenir "financièrement" parlant, vous pouvez nous offrir un café/cocktail (ou deux, ou mille ! :) ) :  
+Le plugin et l'application sont **gratuits**, et le resteront.
 
-<a href="https://ko-fi.com/tomitomas" target="_blank"><img src="../img/support.png" width='20%' zoom="false"/></a>
+Si JeeConnect vous rend service et que vous avez envie de nous dire merci, vous pouvez nous offrir un café (ou deux, ou mille) :
 
-Ou bien
-<a href="https://www.paypal.me/JeedomConnect" target="_blank"><img src="https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png" width='20%' zoom="false"/></a>
+<LinkCards>
+  <LinkCard to="https://ko-fi.com/tomitomas" icon="coffee-outline" title="Ko-fi">Offrir un café</LinkCard>
+  <LinkCard to="https://www.paypal.me/JeedomConnect" icon="heart-outline" title="PayPal">Faire un don du montant de votre choix</LinkCard>
+</LinkCards>
+
+## Aider autrement {#autrement}
+
+- **Partagez vos idées** et signalez les bugs sur le [forum](/docs/help).
+- **Montrez vos pages** : elles donnent des idées aux autres, comme les [exemples de la communauté](/docs/tutorials#communaute).
+- **Laissez un avis** sur le Play Store ou l'App Store.

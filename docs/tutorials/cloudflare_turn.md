@@ -1,87 +1,101 @@
 ---
 id: cloudflare_turn
-title: Caméra hors LAN en WebRTC (relais TURN Cloudflare)
-sidebar_position: 12
+title: Relais Cloudflare pour les caméras
+description: "Créer gratuitement un relais TURN chez Cloudflare, pour voir ses caméras en temps réel loin de chez soi."
 ---
 
-## À quoi sert cette configuration ?
+Un **relais** permet de voir en temps réel, loin de chez vous, les caméras qui utilisent l'option **Flux vidéo optimisé (go2rtc)**. Ce guide explique comment en créer un chez Cloudflare, gratuit jusqu'à **1000 Go par mois**.
 
-Les widgets caméra utilisant l'option **"Flux vidéo optimisé (go2rtc)"** peuvent afficher le flux en **WebRTC** (faible latence, quasi instantané) même lorsque vous n'êtes pas sur le réseau local de votre Jeedom. Pour cela, il faut un **relais TURN** : un service qui permet à votre téléphone et à votre Jeedom de se joindre malgré les box/routeurs qui bloquent les connexions directes entrantes.
-
-JeedomConnect utilise le service **Cloudflare Realtime TURN**, gratuit jusqu'à **1000 Go de données relayées par mois** (largement suffisant pour un usage personnel).
-
-:::info
-Cette configuration est **facultative**. Sans elle, les caméras hors LAN continuent de fonctionner normalement, simplement avec un flux vidéo un peu moins réactif (mode MSE).
+:::info C'est facultatif
+Sans relais, ces caméras s'affichent déjà hors de chez vous, avec un léger retard et sans micro. Il existe aussi un abonnement, sans compte à créer : [comparer les solutions](../documentation/integration/cameraTurn.md#choix).
 :::
 
-Ce tutoriel couvre l'option **gratuite** (votre propre compte Cloudflare). Si vous ne souhaitez pas créer de compte Cloudflare, un **abonnement géré** (avec essai gratuit sans carte bancaire) existe aussi - voir la page [Caméra hors LAN (relais TURN)](../documentation/integration/cameraTurn.md) pour comparer les deux options.
+## Ce qu'il vous faut {#prerequis}
 
-## Pré-requis
+- Un **compte Cloudflare**, gratuit, créé à l'étape 1.
+- Un **moyen de paiement** (carte bancaire ou PayPal), que Cloudflare demande pour activer le service. Il n'est débité que si vous dépassez les 1000 Go du mois.
 
-- Un compte Cloudflare (gratuit)
-- Une carte bancaire à renseigner lors de l'activation du service (**demandée par Cloudflare, mais non débitée** tant que vous restez sous le palier gratuit de 1000 Go/mois)
+## 1. Créer un compte Cloudflare {#compte}
 
-:::warning
-Si vous ne souhaitez donner aucune carte bancaire à Cloudflare, cette fonctionnalité n'est malheureusement pas utilisable pour l'instant - les caméras hors LAN resteront en mode MSE.
+Inscrivez-vous sur [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up), avec votre adresse e-mail ou un compte Google, Apple ou GitHub.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_1.png" alt="La page d'inscription de Cloudflare" width="320px" />
+</Figures>
+
+## 2. Ouvrir la page des relais {#serveur}
+
+Dans le menu de gauche, dépliez **Realtime**, puis cliquez sur **TURN Server**.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_2.png" alt="Le menu Realtime, puis TURN Server" width="720px" />
+</Figures>
+
+La page est vide pour l'instant : cliquez sur **Créer**.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_3.png" alt="La page Serveur TURN et son bouton Créer" width="640px" />
+</Figures>
+
+## 3. Activer le service {#activer}
+
+La première fois, Cloudflare présente Realtime et son volume gratuit. Cliquez sur **Commencer**.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_4.png" alt="La présentation de Realtime" width="600px" />
+</Figures>
+
+Indiquez ensuite votre moyen de paiement. Le total à payer affiché est de **0,00 $**.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_5.png" alt="Le moyen de paiement demandé par Cloudflare" width="640px" />
+</Figures>
+
+## 4. Créer le relais {#creer}
+
+Donnez-lui un nom, par exemple `jeedomconnect`, puis cliquez sur **Créer**.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_6.png" alt="Le nom de l'application TURN" width="440px" />
+</Figures>
+
+Cloudflare affiche les deux informations à recopier : l'**ID de jeton TURN** et le **Jeton d'API**.
+
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_7.png" alt="L'ID de jeton TURN et le Jeton d'API" width="420px" />
+</Figures>
+
+:::danger Copiez le jeton d'API tout de suite
+Il n'est affiché **qu'une seule fois**. Si vous le perdez, il faut créer un nouveau relais. Ne le partagez avec personne.
 :::
 
-## Étape 1 - Créer un compte Cloudflare
+## 5. L'utiliser dans JeeConnect {#jeeconnect}
 
-Rendez-vous sur [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) et inscrivez-vous (email/mot de passe, ou via Google/Apple/GitHub).
+<Tabs>
+<TabItem value="plugin" label="Dans le plugin" default>
 
-<img src="../../img/tutorials/cloudflare_turn_1.png" width="50%" />
+Page de gestion du plugin → **Services de streaming**, partie **TURN**.
 
-## Étape 2 - Accéder au serveur TURN
+<Figures>
+  <Figure src="/img/tutorials/cloudflare_turn_8.png" alt="Les identifiants Cloudflare dans le plugin" width="760px" />
+</Figures>
 
-Une fois connecté au dashboard, dans le menu de gauche, dépliez **Realtime** puis cliquez sur **TURN Server**.
+</TabItem>
+<TabItem value="app" label="Dans l'application">
 
-<img src="../../img/tutorials/cloudflare_turn_2.png" width="80%" />
+`Préférences` → **Caméras hors LAN**. Les champs portent les mêmes noms, sans le mot « Cloudflare ».
 
-Vous arrivez sur la page **Serveur TURN**, vide pour l'instant. Cliquez sur **Créer**.
+</TabItem>
+</Tabs>
 
-<img src="../../img/tutorials/cloudflare_turn_3.png" width="80%" />
+<Steps>
 
-## Étape 3 - Activer Realtime
+1. Choisissez le mode **Gratuit - mon propre compte Cloudflare**.
+2. **Cloudflare Turn Key ID** : collez l'**ID de jeton TURN**.
+3. **Cloudflare API Token** : collez le **Jeton d'API**.
+4. Enregistrez, puis vérifiez avec **Tester mes identifiants** (**Tester l'accès** dans l'application).
+5. Cliquez sur **Redémarrer go2rtc**, pour que le nouveau relais soit utilisé.
 
-Si c'est la première fois que vous utilisez un produit Realtime, une page de présentation s'affiche, rappelant le palier gratuit de **1000 Go par mois**. Cliquez sur **Commencer**.
+</Steps>
 
-<img src="../../img/tutorials/cloudflare_turn_4.png" width="60%" />
-
-Cloudflare vous demande ensuite un moyen de paiement (carte bancaire ou PayPal) pour activer le service.
-
-<img src="../../img/tutorials/cloudflare_turn_5.png" width="70%" />
-
-:::info
-Ce moyen de paiement ne sera débité que si vous dépassez le palier gratuit de 1000 Go/mois.
-:::
-
-## Étape 4 - Créer votre application TURN
-
-Donnez un nom à votre application TURN (par exemple `jeedomconnect`), puis cliquez sur **Créer**.
-
-<img src="../../img/tutorials/cloudflare_turn_6.png" width="60%" />
-
-Cloudflare affiche alors les deux informations dont vous avez besoin : l'**ID de jeton TURN** et le **Jeton d'API**.
-
-<img src="../../img/tutorials/cloudflare_turn_7.png" width="70%" />
-
-:::danger
-Le **Jeton d'API** n'est affiché **qu'une seule fois**, à cet instant. Copiez-le immédiatement dans un endroit sûr - si vous le perdez, il faudra créer une nouvelle application TURN pour en obtenir un autre.
-:::
-
-## Étape 5 - Renseigner les identifiants dans JeedomConnect
-
-Rendez-vous sur la page `Gestion` du plugin JeedomConnect, cliquez sur **Services de streaming**, jusqu'à la section décrivant le relais TURN Cloudflare :
-
-<img src="../../img/tutorials/cloudflare_turn_8.png" width="80%" />
-
-Renseignez :
-
-- **Cloudflare Turn Key ID** : l'**ID de jeton TURN** récupéré à l'étape précédente
-- **Cloudflare API Token** : le **Jeton d'API** récupéré à l'étape précédente
-
-Cliquez sur **Sauvegarder**, puis sur le bouton **Tester mes identifiants** juste en dessous : un message vert confirme que tout est correctement configuré.
-
----
-
-C'est terminé ! Vos widgets caméra en mode "Flux vidéo optimisé (go2rtc)" utiliseront désormais le relais Cloudflare automatiquement lorsque vous consultez une caméra hors de votre réseau local.
+C'est terminé : hors de chez vous, vos caméras passent d'elles-mêmes par le relais. Pour l'essayer, coupez le Wi-Fi de votre téléphone et ouvrez une caméra.

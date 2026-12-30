@@ -1,122 +1,123 @@
 ---
 id: connection
 title: Connexion HTTP/Websocket
-sidebar_position: 2
+description: "Choisir entre http, polling et websocket, et mettre en place le websocket pas à pas."
 ---
 
-## Quelle est la différence entre connexion HTTP, Websocket et Polling ?
+L'application peut recevoir les changements de Jeedom de trois façons. **Celle d'origine, le http, convient dans la plupart des cas** : si tout fonctionne chez vous, vous n'avez rien à changer.
 
-Avec Jeedom Connect, il est possible d'établir la connexion entre votre appareil et le plugin de trois façons différentes :
+## Quelle connexion choisir ? {#choix}
 
-- **Http** : Au lancement de l'application, une connexion Http de type Source Event Server est établie avec le plugin. Cette connexion est persistente mais uni-directionnelle : de Jeedom **vers** votre appareil. Les actions de votre appareil vers Jeedom sont des requêtes Http uniques utilisant le protocole JSON RPC.
-Ce mode de connexion ne necéssite aucune configuration particulière.
-- **Polling** : Lorsque les états ont du mal à être rafraichi, vous pouvez utiliser cette option. Ici c'est l'application qui lance une connexion vers le plugin pour forcer la récupération des informations de façon régulière. Cette option est plus que conseillée lorsque vous utilisez les DNS Jeedom (incompatible avec `websocket`).
-- **Websocket** : La connexion websocket est quant à elle bi-directionnelle. Elle nécessite néanmoins une configuration de votre réseau pour être utilisée en dehors de votre réseau local. Il est possible de faire une redirection de port sur votre routeur (méthode simple) ou bien de configurer votre serveur proxy ou le serveur Apache de votre Jeedom (utilisateurs avancés, incompatible avec `polling`).
+| | Http | Polling | Websocket |
+|---|---|---|---|
+| **Principe** | Jeedom envoie les changements à l'application | L'application demande les changements à Jeedom, chaque seconde | Une seule liaison, dans les deux sens |
+| **À régler** | Rien | Une case à cocher | Votre réseau, pour l'extérieur |
+| **DNS Jeedom** | Selon les cas | ✅ | ❌ |
+| **Démon du plugin** | Inutile | Inutile | Nécessaire |
+| **À choisir** | Par défaut | Si les états ne se mettent pas à jour tout seuls, ou avec les DNS Jeedom | Pour la liaison la plus rapide et la plus stable |
 
-Le Websocket offre une connexion **plus stable et plus performante** que la connexion Http.
+Le polling et le websocket ne vont pas ensemble : activer l'un empêche d'activer l'autre.
 
-## Quelles modifications sont à faire pour obtenir une connexion en Websocket ?  
+### Activer le polling {#polling}
 
-### Pré-requis
+Dans l'application, `Préférences` → **Connexions et sessions** → votre Jeedom → **Connexion par polling**. La même option existe dans le plugin, sur la [page de l'équipement](/docs/documentation/plugin/equipment/reglages#connexion).
 
-Ce qu’il va nous falloir pour l’utilisation du websocket :  
+La suite de cette page ne concerne que le **websocket**.
 
-- avoir un nom de domaine qui est redirigé vers son IP publique
-- ouvrir un port sur sa box pour que la communication soit faite avec jeedom
+## Avant de commencer {#prerequis}
 
-:::warning
-Je vous laisse vous renseigner sur le net pour connaitre les risques d’avoir un port ouvert depuis l’extérieur
+Pour utiliser le websocket **à la maison seulement**, passez directement à l'[étape 3](#plugin). Pour l'utiliser aussi **à l'extérieur**, il vous faut :
+
+- un **nom de domaine** qui mène à votre box ;
+- l'accès à l'interface de votre box, pour y **ouvrir un port**.
+
+:::warning Ouvrir un port n'est pas anodin
+Un port ouvert est visible de tout Internet. Renseignez-vous sur les risques avant de continuer, et gardez Jeedom à jour.
 :::
 
-### Etape 1 - Créer un nom de domaine
+## 1. Obtenir un nom de domaine {#domaine}
 
-Il existe tout un tas de façon d'avoir un nom de domaine.
+Si votre Jeedom a déjà une adresse à lui (`mamaison.exemple.fr`), utilisez-la et passez à l'étape 2.
 
-- Soit simplement en acheter un ultra personnalisable en ".fr", ".com" ou pleins d'autres choses (pour quelques euros par an)
-- Soit utiliser des services gratuits qui existent sur le net :arrow_right: c'est celui que je vais utiliser ici.
+Sinon, vous pouvez en acheter une, pour quelques euros par an, ou passer par un service gratuit. Voici un exemple avec [No-IP](https://my.noip.com/) :
 
-Je vais utiliser les services de [No IP](https://my.noip.com/)
+<Steps>
 
-une fois que vous avez créé un compte, cliquez sur
+1. Créez un compte, puis ouvrez **No-IP Hostnames** → **Create Hostname**.
+2. **Hostname** : le nom de votre choix, par exemple `mamaison`.
+3. **Domain** : l'un des domaines gratuits, par exemple `ddns.net`.
+4. **Record Type** : laissez `DNS Host (A)`.
+5. **IPv4 Address** : l'adresse Internet de votre box. Elle est déjà remplie si vous êtes chez vous.
+6. Validez : `mamaison.ddns.net` mène maintenant à votre box.
 
-1. no-ip hostnames
-2. create hostname
-3. remplissez les informations demandées à l'écran :
-   - hostname : le nom que vous allez utilisez :arrow_right: ici j'ai choisi `websocketJC`
-   - domain : ce qui va être utilisé comme adresse, il y a plusieurs choix possibles. certains gratuits, d'autres non ! :arrow_right: ici je garde le choix par défaut `ddns.net`
-   - record type : on le laisse sur `DNS Host (A)`
-   - IPv4 Address : elle est normalement déjà pré-rempli avec votre IP Public. (à vérifier et modifier si nécessaire)
+</Steps>
 
-Validez.
-A partir de maintenant, vous avez une adresse internet `websocketJC.ddns.net` qui est redirigée vers votre adresse IP.
-
-:::info
-Le nom de domaine que vous venez de créer est disponible gratuitement pendant 30 jours seulement.  
-Sans action de votre part après ce délai, il est supprimé ; pensez à cliquer sur le bouton "renouveller" 1 fois par mois (directement sur leur site)
+:::info À renouveler tous les 30 jours
+Le nom gratuit de No-IP est supprimé si vous ne le confirmez pas une fois par mois, sur leur site.
 :::
 
----
+## 2. Rediriger un port de la box {#port}
 
-### Etape 2 - Créer une redirection de port
+La box doit savoir à qui transmettre ce qu'elle reçoit : ici, à Jeedom, sur le port du websocket (`8090` à l'origine). Dans l'interface de votre box, ajoutez une **redirection de port**.
 
-La redirection de port va permettre à votre routeur de savoir gérer les informations qui lui arrivent.  
-En gros : lorsque je reçois une demande sur le port X il faut renvoyer cette demande sur la machine Y et sur le port Z.
+<Figures>
+  <Figure src="/img/tutorials/websocket_1.png" alt="Une redirection de port sur une Freebox" width="420px">Exemple sur une Freebox</Figure>
+</Figures>
 
-Ici ce qu'on va vouloir faire c'est lui dire :
-> lorsque tu reçois une demande sur le port X, renvoie cette demande sur mon jeedom sur le port 8090.
+| Champ | Valeur | Dans l'exemple |
+|---|---|---|
+| **IP de destination** | L'adresse de Jeedom sur votre réseau local | `192.168.0.14` |
+| **Protocole** | TCP | `TCP` |
+| **Port de début** et **port de fin** | Le port ouvert sur Internet, au choix | `12365` |
+| **Port de destination** | Le port websocket du plugin | `8090` |
 
-*Le port `8090` est le port configuré par défaut pour JeedomConnect. Si jamais ce port est déjà utilisé sur votre installation vous pouvez en choisir un autre :arrow_right: pensez à le modifier dans l'écran de configuration du plugin.*
+Ce qui arrive sur le port `12365` de la box est maintenant transmis au port `8090` de Jeedom.
 
-Connectez vous à l'interface administrateur de votre box/routeur et indiquez la redirection à faire.
+:::tip Vous avez déjà un proxy ?
+Avec un serveur proxy, ou le serveur Apache de Jeedom, vous pouvez y faire passer le websocket sans ouvrir de port supplémentaire. Cette solution est réservée aux utilisateurs avancés.
+:::
 
-Sur une freebox : (mais les infos sont sensiblement pareil sur toutes les box)
+## 3. Indiquer les adresses au plugin {#plugin}
 
-<img src="../../img/tutorials/websocket_1.png" width="50%" />
+Dans Jeedom : `Plugins` → `Communication` → `Jeedom Connect` → **Configuration**.
 
-J'indique :  
+<Figures>
+  <Figure src="/img/plugin/config-access.webp" alt="Les adresses et les ports dans la configuration du plugin" width="700px" />
+</Figures>
 
-- IP de destination : `192.168.0.14`  :arrow_right: là où il y a mon jeedom ! (à personnaliser donc :) )  
-- Protocole : `TCP`  
-- Port de début et port de fin : `12365`  :arrow_right: à vous de définir le numéro de port "exotique" que vous souhaitez utiliser  
-- Port de destination : `8090` :arrow_right: c'est le port websocket utilisé par JeedomConnect  
+| Champ | À indiquer | Dans l'exemple |
+|---|---|---|
+| **Port Websocket JC** | Le port de destination de l'étape 2 | `8090` |
+| **Adresse websocket externe** | `ws://`, votre nom de domaine et le port ouvert sur la box | `ws://mamaison.ddns.net:12365` |
+| **Adresse websocket interne** | `ws://`, l'adresse locale de Jeedom et le port du plugin | `ws://192.168.0.14:8090` |
 
-Sauvegarder.  
-A partir de maintenant, chaque demande reçue sur le port `12365` de ma box sera automatiquement transférée vers le port `8090` sur l'ip `192.168.0.14` de mon réseau.
+Cliquez sur **Sauvegarder**, puis fermez et rouvrez l'application pour qu'elle reçoive ces adresses.
 
-### Etape 3 - Configuration sur le plugin JC
+## 4. Activer le websocket {#activer}
 
-La prochaine étape consiste à donner l'ensemble des ces informations à JeedomConnect, de façon à ce que les connexions puissent correctement avoir lieu.
+Le websocket s'active **appareil par appareil**.
 
-Rendez vous sur la page `Configuration` du plugin :  
-<img src="../../img/tutorials/websocket_2.png"  />  
+<Steps>
 
-Renseignez le champ `Adresse externe websocket` avec les informations du nom de domaine que vous avez précédemment créé ainsi que le numéro de port que vous avez choisi :arrow_right: dans cet exemple ça nous donne : `ws://websocketJC.ddns.net:12365`
+1. Dans l'application, ouvrez `Préférences` → **Connexions et sessions**, puis touchez votre Jeedom.
+2. Activez **Connexion par websocket**. Le démon du plugin démarre de lui-même.
 
-Vous pouvez également renseignez le champs `Adresse interne websocket` avec vos informations locales (et donc sans la redirection de port cette fois) :arrow_right: pour moi ca sera `ws://192.168.0.14:8090`
+</Steps>
 
-Pensez également à vérifier que le `Port d'écoute du websocket` est bien le même que celui que vous avez indiqué lors de la création de la redirection du votre box :arrow_right: par défaut le `8090`
+<Figures>
+  <Figure src="/img/app/connection2.png" alt="Les réglages de la connexion dans l'application" width="360px" />
+</Figures>
 
-Cliquez sur le bouton `Sauvegarder`
-Assurez vous que le démon est bien `OK`  
-<img src="../../img/tutorials/websocket_3.png" width="70%" />  
+Vous pouvez aussi cocher **Activer la connexion par Websocket** dans le plugin, sur la [page de l'équipement](/docs/documentation/plugin/equipment/reglages#connexion). Regénérez alors son QR code avant de l'utiliser pour un nouvel appareil.
 
-### Etape 4 - Configuration de l'équipement JC
+## 5. Vérifier {#verifier}
 
-Le plus gros de la configuration vient d'être réalisée.
-Il faut maintenant définir si un équipement JC doit utiliser le websocket ou pas.  
-<img src="../../img/tutorials/websocket_4.png" width="40%" />  
-Pour cela, sélectionnez un de vos équipement créé sous JC, et cochez la case `Activer la connexion par Websocket`, puis Sauvegarder.
+Toujours dans **Connexions et sessions**, la page de votre Jeedom affiche le **type de connexion** `WebSocket` et l'**adresse** utilisée : l'adresse interne en Wi-Fi à la maison, l'externe ailleurs. Coupez le Wi-Fi de votre téléphone pour essayer la seconde.
 
-Si vous utilisez la connexion par QR Code, alors il faut en créer un nouveau  :arrow_right: clic sur `Regénérer le QR Code`, puis `Sauvegarder` à nouveau.
+| Problème | À vérifier |
+|---|---|
+| Aucune connexion, même à la maison | Le démon du plugin est démarré, en haut de sa page de configuration. Il ne peut l'être que si un équipement au moins utilise le websocket |
+| Le démon indique « Address already in use » | [La réponse dans la FAQ](/docs/documentation/faq#qAddressUsed) |
+| Connexion à la maison, pas à l'extérieur | L'adresse externe, le port de la redirection, et que le nom de domaine existe toujours |
 
-Vous pouvez maintenant aller sur votre téléphone et scannez le qr code.
-Une fois connectée, vous devriez retrouver vos informations de connexion dans le menu de l'application :  
-<img src="../../img/tutorials/websocket_5.png" width="40%" />  
-
-ou si vous êtes connectés en wifi, vos informations locales :  
-<img src="../../img/tutorials/websocket_6.png" width="40%" />  
-
----
-
-Vous avez donc maintenant des remontées d'informations et mise à jour de vos commandes beaucoup plus rapidement !  
-Il ne vous reste plus qu'à profiter de votre nouvelle configuration ! 😁
+Pour revenir en arrière, désactivez **Connexion par websocket** : l'application repasse en http.

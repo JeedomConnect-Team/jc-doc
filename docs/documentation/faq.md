@@ -1,207 +1,187 @@
 ---
-sidebar_position: 6
+title: FAQ
+description: "Les réponses aux questions les plus fréquentes sur l'application et le plugin."
 ---
 
-# FAQ
+Les questions les plus fréquentes, par thème. Si quelque chose ne marche pas dans Jeedom, voyez aussi le tableau [Quelque chose ne marche pas](./plugin/outils.md#depannage).
 
-## Comment télécharger l'application ? {#qOU}
+## Installation et mises à jour {#installation}
 
-L'application est disponible sur vos Store :
-<a href="https://play.google.com/store/apps/details?id=com.jeedomconnect.app" target="_blank"><img src="../../img/playstore.png" width='10%'/></a>  
-<a href="https://apps.apple.com/us/app/jeeconnect/id1566533727" target="_blank"><img src="../../img/applestore.png" width='10%'/></a>  
+### Comment télécharger l'application ? {#qOU}
 
-Pour un ordinateur (Windows, macOS, Linux) ou la version APK d'Android, passez par la page [Téléchargement](/download).
+- **Téléphone ou tablette** : sur le [Play Store](https://play.google.com/store/apps/details?id=com.jeedomconnect.app) pour Android, sur l'[App Store](https://apps.apple.com/app/id1566533727) pour iPhone et iPad.
+- **Ordinateur** (Windows, macOS, Linux) et **version APK** d'Android : sur la page [Téléchargement](/download).
 
-<br/>
+La version APK contient quelques fonctions que le Play Store n'accepte pas, comme les SMS ou le nombre de pas : [la comparaison](./intro.md#features).
 
-## Quelle est la différence entre connexion HTTP, Websocket et Polling ? {#qConnexion}  
+### « Cette application requiert une version plus récente du plugin » {#qVersion}
 
-Avec JeeConnect, il est possible d'établir la connexion entre votre appareil et le plugin de trois façons différentes :
+Le plugin et l'application sortent ensemble, avec le **même numéro de version**. Ce message indique que l'un des deux est en retard :
 
-- **Http** : Au lancement de l'application, une connexion Http de type Source Event Server est établie avec le plugin. Cette connexion est persistente mais uni-directionnelle : de Jeedom **vers** votre appareil. Les actions de votre appareil vers Jeedom sont des requêtes Http uniques utilisant le protocole JSON RPC.
-Ce mode de connexion ne necéssite aucune configuration particulière.
-- **Polling** : Lorsque les états ont du mal à être rafraichi, vous pouvez utiliser cette option. Ici c'est l'application qui lance une connexion vers le plugin pour forcer la récupération des informations de façon régulière. Cette option est plus que conseillée lorsque vous utilisez les DNS Jeedom (incompatible avec `websocket`).
-- **Websocket** : La connexion websocket est quant à elle bi-directionnelle. Elle nécessite néanmoins une configuration de votre réseau pour être utilisée en dehors de votre réseau local. Il est possible de faire une redirection de port sur votre routeur (méthode simple) ou bien de configurer votre serveur proxy ou le serveur Apache de votre Jeedom (utilisateurs avancés, incompatible avec `polling`).
+| Message | À faire |
+|---|---|
+| L'application requiert une version plus récente **du plugin** | Mettre à jour le plugin, dans le centre de mise à jour de Jeedom. Un administrateur peut aussi accepter la mise à jour proposée par l'application |
+| Le plugin requiert une version plus récente **de l'application** | Mettre à jour l'application, depuis votre Store ou la page [Téléchargement](/download) |
 
-Le Websocket offre une connexion **plus stable et plus performante** que la connexion Http.
+Les deux versions sont affichées dans l'application, menu principal → **A propos**.
 
-<br/>
+<Figures>
+  <Figure src="/img/app/about.webp" alt="La fenêtre A propos, avec les versions de l'application et du plugin" width="280px" />
+</Figures>
 
-## L'application m'indique "Cet équipement utilise un ancien format de configuration. Veuillez effectuer la migration" {#qMigration}  
+### J'étais bêta-testeur, que dois-je faire ? {#qBeta}
 
-La migration était une étape nécessaire lors de l'utilisation de la version 0.18.0, elle n'est donc plus à utiliser.  
-Si vous voyez cette erreur, c'est que le fichier de configuration de votre équipement est corrompu (mauvaise manip, mauvais import, .. ). Récupérez une ancienne sauvegarde de Jeedom et dézipper-là pour restaurer le fichier de configuration en question (disponible dans `plugins/JeedomConnect/data/configs/<apiKey de l'équipement>.json` )
+Il n'y a plus de version bêta depuis la 1.31.0 : les nouveautés arrivent directement dans la version publiée, la même pour tout le monde. Vos réglages sont conservés.
 
-<br/>
+| Vous utilisiez | À faire |
+|---|---|
+| **Le plugin** (Market Jeedom) | Rien : le canal bêta reçoit la même version que le canal stable. Vous pouvez repasser en stable dans le centre de mise à jour de Jeedom |
+| **Android** (Play Store) | Rien. Vous pouvez quitter le [programme de test](https://play.google.com/apps/testing/com.jeedomconnect.app), ce n'est pas obligatoire |
+| **iPhone** (TestFlight) | Installer l'application depuis l'[App Store](https://apps.apple.com/app/id1566533727) : elle remplace la version TestFlight, qui n'est plus mise à jour |
+| **L'APK Android** (GitHub) | Rien : il est toujours publié sur [GitHub](https://github.com/JeedomConnect-Team/JeedomConnect/releases) |
 
-## J'ai l'erreur suivante "Cette application requiert une version plus récente du plugin" {#qVersion}
+## Connexion {#connexion}
 
-Le plugin installé sur Jeedom est plus ancien que ce que demande l'application : mettez le plugin à jour depuis le Market Jeedom. Le message inverse (« Le plugin installé requiert une version plus récente de l'application ») demande de mettre à jour l'application depuis votre Store. Plugin et application sortent ensemble, avec le même numéro de version.
+### Quelle est la différence entre http, polling et websocket ? {#qConnexion}
 
-La version du plugin est disponible sur la page de `configuration` du plugin :  
-<img src='../../img/JC_pluginVersion.gif' width='30%' />  
-<br/>
-La version de l'application est affichée dans le menu principal, `A propos` (avec celle du plugin) :  
-<img src='../../img/app/about.webp' width='30%' />  
+Ce sont trois façons pour l'application de recevoir les changements de Jeedom.
 
-<br/>
+- **Http** : le mode d'origine. Il ne demande aucun réglage et convient dans la plupart des cas.
+- **Polling** : à activer si les états ne se mettent pas à jour tout seuls, ou si vous utilisez les DNS Jeedom.
+- **Websocket** : le plus rapide et le plus stable, mais il faut configurer votre réseau pour s'en servir à l'extérieur. Impossible avec les DNS Jeedom.
 
-## J'étais bêta-testeur, que dois-je faire ?{#qBeta}
+Le tutoriel [Connexion HTTP/Websocket](/docs/tutorials/connection) les compare et explique comment changer.
 
-Il n'y a plus de version bêta depuis la 1.31.0 : toutes les nouveautés arrivent directement dans la version publiée, la même pour tout le monde. Vos réglages sont conservés.
+### « Un autre appareil utilise cet équipement » {#qDetacher}
 
-- **Plugin (Market Jeedom)** : rien à faire. Le canal bêta reçoit exactement la même version que le canal stable ; vous pouvez repasser en stable dans le centre de mise à jour de Jeedom, ou laisser tel quel.
-- **Android (Play Store)** : rien à faire, la mise à jour arrive normalement. Vous pouvez quitter le programme de test depuis <a href="https://play.google.com/apps/testing/com.jeedomconnect.app" target="_blank">cette page</a>, ce n'est pas obligatoire.
-- **iPhone (TestFlight)** : la version TestFlight n'est plus mise à jour et finira par expirer. Installez l'application depuis l'<a href="https://apps.apple.com/app/id1566533727" target="_blank">App Store</a> : elle remplace la version TestFlight. L'application vous le propose aussi au démarrage.
-- **APK Android (GitHub)** : la version complète hors Store reste publiée sur <a href="https://github.com/JeedomConnect-Team/JeedomConnect/releases" target="_blank">GitHub</a>, avec le même numéro de version que les Stores.
+Un équipement ne sert qu'à **un appareil à la fois**. Deux possibilités :
 
-<br/>
+- **c'est un nouvel appareil, en plus de l'autre** : [créez-lui son équipement](./plugin/equipment/addEquipment.md#creer) dans le plugin ;
+- **il remplace l'autre**, ou vous avez réinstallé l'application : détachez l'ancien. L'application le propose aux administrateurs ; sinon, c'est le bouton **Détacher** sur la [page de l'équipement](./plugin/equipment/addEquipment.md#changer).
 
-## Je ne vois pas la batterie d'un de mes équipements sur JC, pourquoi ? {#qBattery}  
+### « Votre fichier de configuration n'est pas valide » {#qMigration}
 
-Seules les batteries disponibles sur la page `index.php?v=d&p=eqAnalyse` de votre jeedom sont remontées dans JeedomConnect.  
-Si votre batterie n'apparait pas sur cette page, alors elle n'apparaitra pas sur JeedomConnect !  
+Le fichier qui contient les menus et les widgets de l'équipement est abîmé, par exemple après l'import d'un mauvais fichier. Les anciennes versions affichaient « Cet équipement utilise un ancien format de configuration ».
 
-Comment l'ajouter ? Rapprochez-vous du développeur du plugin utilisé par votre équipement afin qu'il fasse en sorte que la batterie soit visible sur la page indiquée plus haut ;)
+- **Vous avez un export de la configuration** : [importez-le](./plugin/equipment/addEquipment.md#copier) dans l'équipement.
+- **Sinon**, ouvrez une sauvegarde de Jeedom d'avant le problème, et remettez en place le fichier `plugins/JeedomConnect/data/configs/<clé API de l'équipement>.json`.
 
-## Comment « vider le cache » ou « supprimer les données » ? {#qVideCache}  
+## Widgets et affichage {#affichage}
 
-<img src='../../img/JC_videt_cache.gif' width='20%' />  
+### Quelle différence entre éditer et personnaliser un widget ? {#qEditCustom}
 
-1. Appui long sur l’icone 'JeedomConnect' (sur votre bureau ou dans la liste de toutes vos applications disponibles)
-2. Clic sur le petit `i`
-3. Sélection 'Stockage'
-4. Au choix (en fonction de ce que vous avez à faire!) : 'Vider le cache' et/ou 'Supprimer les données'
+| | Editer | Personnaliser |
+|---|---|---|
+| **Change** | Le widget : son nom, ses commandes, ses options | Son apparence : couleurs, tailles, éléments masqués |
+| **Pour** | Tous vos appareils | Cet appareil seulement |
+| **Exemple** | Choisir une autre commande pour allumer la lampe | Mettre l'icône en jaune sur votre téléphone |
 
-## Quelles différences entre l'édition et la personnalisation d'un widget ? {#qEditCustom}  
+En cas de différence, c'est la personnalisation qui l'emporte. En savoir plus : [Les widgets](/docs/documentation/widgets) et [Personnaliser un widget](/docs/documentation/widgets/apparence#personnaliser).
 
-- **Editer** change le widget **pour tous vos appareils**. Par exemple, vous choisissez une autre commande pour allumer une lampe : tous vos téléphones l'utilisent. Le changement est visible aussi dans le plugin.
-- **Personnaliser** change son apparence **sur cet appareil seulement**. Par exemple, vous mettez en jaune l'icône d'une fenêtre fermée sur le téléphone de l'un, elle reste bleue sur celui de l'autre. Ces réglages passent avant ceux du widget, et ne sont pas visibles dans le plugin.
+### Comment afficher une date ou une heure à ma façon ? {#qDatetime}
 
-En savoir plus : [Les widgets](/docs/documentation/widgets) et [Personnaliser un widget](/docs/documentation/widgets/apparence#personnaliser).
+Avec une [fonction](/docs/documentation/widgets/textes-dynamiques#fonctions) dans le texte du widget : la page donne les formats et des exemples à recopier.
 
-## Lors de ma première utilisation une pop-up me demande de "Sélectionner une application de l'écran d'accueil", que dois-je faire ? {#qSetLauncher}  
+### Je ne vois pas la batterie d'un de mes équipements {#qBattery}
 
-Cette option est principalement utilisée pour les appareils qui ne serviront qu'à faire de la domotique (par exemple une tablette murale pour gérer votre domotique). Le launcher ou 'application de l'écran d'accueil' permet de définir JeedomConnect comme votre nouveau bureau.  
-Vous n'aurez donc plus accès à la page d'accueil de votre terminal tel que vous la connaissez avec toutes vos applications, mais votre page principale sera dorénavant JeedomConnect
+La page [Batteries](/docs/documentation/app/pages/batteries) montre les mêmes équipements que Jeedom, dans `Analyse` → `Équipements`.
 
-<img src='../../img/set_launcher.jpg' width='20%' />  
+- **Il n'est pas non plus dans Jeedom** : c'est le plugin de cet équipement qui ne donne pas le niveau de sa batterie. Demandez à son développeur.
+- **Il est dans Jeedom** : vérifiez qu'il est **activé**.
 
-## Mon téléphone reste "bloqué" sur JeedomConnect. Comment retirer le mode launcher ? {#qLauncher}  
+### Comment configurer le widget Caméra ? {#qCamera}
 
-Si vous souhaitez retirer le mode launcher de votre téléphone, il vous suffit d'aller dans le menu "Application d'accueil"  (le chemin peut différer selon votre modèle du téléphone)  
-`Paramètres du téléphone (par la barre du haut/roue crantée) / Applications / Applications par défaut / Application d’accueil`
+Indiquez l'adresse du flux de la caméra, et activez **Flux vidéo optimisé (go2rtc)** : l'image est fluide à la maison, et s'affiche aussi à l'extérieur, sans ouvrir de port sur votre box.
 
-<img src='../../img/reset_launcher.png' width='20%' />  
+- Tous les champs sont expliqués sur la page du [widget Caméra](/docs/documentation/widgets/types/camera).
+- Pour le temps réel et le micro loin de chez vous, voyez [Caméras hors LAN](./integration/cameraTurn.md).
+- Vous avez Frigate ? Il a son [propre widget](/docs/documentation/widgets/types/frigate).
 
-## Comment configurer le widget Caméra ? {#qCamera}  
+## Géolocalisation {#geolocalisation}
 
-Le plus simple est d'activer l'option **Flux vidéo optimisé (go2rtc)** du widget : le flux est fluide sur votre réseau local et s'affiche aussi depuis l'extérieur, sans redirection de port vers la caméra (un [relais TURN](/docs/documentation/integration/cameraTurn), facultatif, le rend alors plus réactif). Toutes les options sont décrites sur la page du [widget Caméra](/docs/documentation/widgets/types/camera).
+### Les cartes s'ouvrent sur Paris, comment changer ? {#qCarteParis}
 
-Sans cette option, l'application lit directement le flux ou les photos de la caméra, avec les champs suivants :
+Indiquez la **latitude** et la **longitude** de votre maison dans la [configuration du plugin](./plugin/configuration.md#localisation). Sans elles, le plugin prend la position enregistrée dans Jeedom, et à défaut Paris.
 
-<img src='../../img/widget_camera.png' width='50%' />  
+### L'entrée dans un lieu est détectée en retard, pourquoi ? {#qGeofenceDelay}
 
-en jaune :  
-ce sont des données qui sont utilisées pour remplacer des informations saisies sur les champs `url de flux` et `url de snapshot` (champs 1 et/ou champs 2)  
+C'est le téléphone, et non l'application, qui surveille les lieux. Pour économiser la batterie, il ne vérifie la position que de temps en temps : quelques minutes de retard sont normales.
 
-en rouge : les informations pour récupérer un flux vidéo.  
-il faut uniquement remplir l’un des deux champs :  
-soit indiquer directement l’url à utiliser pour avoir la vidéo  
-OU  
-soit indiquer la commande qui renverra l’url à utiliser pour voir la vidéo  
-*Si vous souhaitez accèder au flux vidéo depuis l'extérieur, une possibilité est de faire des redirections de port pour rendre le flux rtsp accessible depuis l'extérieur (à vos risques et périls donc :) [un exemple ici](https://community.jeedom.com/t/camera-ezviz-c6n-url-snapshot/63957/2) )*
+Pour une action qui ne peut pas attendre, comme ouvrir un portail, [activez le tracking](/docs/documentation/integration/geoloc#geofencingTracking).
 
-en vert :  
-si la configuration mise pour la vidéo (en rouge!) est accessible depuis l’extérieur : à décocher  
-si la configuration n’est accessible que sur le réseau local : à cocher  
+## Téléphone et tablette Android {#android}
 
-en bleu : les informations pour prendre une photo.  
-il faut uniquement remplir l’un des deux champs :  
-soit indiquer directement l’url à utiliser pour prendre une photo  
-OU  
-soit indiquer la commande qui renverra l’url à utiliser pour prendre la photo  
+### Android demande de choisir une application d'accueil {#qSetLauncher}
 
-en rose :  
-permet de réduire le nombre de photos reçues ainsi que la qualité  
+L'application d'accueil (*launcher*) est l'écran qui s'affiche quand vous touchez le bouton Accueil. JeeConnect peut le remplacer : c'est utile sur une **tablette murale**, qui ne sert qu'à la domotique.
+
+**Sur votre téléphone, gardez l'application d'accueil d'origine** et choisissez **Toujours**.
+
+### JeeConnect s'affiche à la place de mon écran d'accueil {#qLauncher}
+
+JeeConnect a été choisi comme application d'accueil. Pour revenir à la vôtre, ouvrez les paramètres d'Android : `Applications` → `Applications par défaut` → **Application d'accueil**, puis choisissez celle d'origine. Le chemin change un peu d'un modèle à l'autre : cherchez « accueil » dans les paramètres si vous ne le trouvez pas.
+
+### Comment vider le cache ou supprimer les données ? {#qVideCache}
+
+- **Vider le cache** efface les fichiers temporaires, sans toucher à vos réglages. Dans l'application : `Préférences` → [Gestion des données](./app/preferences/connectionData/dataManagement.md) → **Vider le cache**.
+- **Supprimer les données** remet l'application comme à l'installation. Faites d'abord une [sauvegarde](./app/preferences/backup.md), puis passez par Android : appui long sur l'icône de JeeConnect → **Infos** (ou **i**) → `Stockage` → **Supprimer les données**. Il faudra vous reconnecter à Jeedom.
+
+## Plugin {#plugin}
+
+### Le message « A lire » revient à chaque ouverture du plugin {#qWarning}
+
+Cette fenêtre explique comment demander de l'aide sur le forum. Elle ne disparaît que si vous avez confirmé l'avoir lue :
+
+<Steps>
+
+1. Lisez le message : les boutons n'apparaissent qu'au bout de quelques secondes.
+2. Cliquez sur **J'ai lu et je le ferai. Promis juré**. Les boutons changent de place à chaque fois : lisez avant de cliquer.
+
+</Steps>
+
+Fermer la fenêtre autrement, ou cliquer sur un autre bouton, la fait revenir.
+
+### Le démon indique « Address already in use » {#qAddressUsed}
+
+Le port du démon est déjà pris, le plus souvent par un ancien démon mal arrêté.
+
+- **Le plus simple** : redémarrez Jeedom.
+- **Si cela recommence**, un autre programme utilise ce port : [changez celui du plugin](./plugin/configuration.md#websocket).
+- **Aucun de vos appareils n'utilise le websocket ?** Le démon ne sert à rien : [désactivez-le](./plugin/configuration.md#démon).
 
 <details>
-  <summary>un exemple</summary>  
+<summary>Arrêter l'ancien démon sans redémarrer Jeedom</summary>
 
-<img src='../../img/widget_camera_exemple.png' width='50%' />  
-<br/>  
-url de flux : j’ai indiqué une IP locale => la caméra n’est pas visible depuis l’extérieur de mon domicile  
-DONC je coche la case LAN  <br/><br/>
+Réservé aux utilisateurs avancés : arrêter le mauvais processus peut bloquer Jeedom.
 
-l’utilisateur et le mot de passe seront automatiquement remplacés dans les url de flux et de snapshot  <br/><br/>
+<Steps>
 
-quand je suis en wifi => je vois la vidéo en direct  <br/>
-quand je suis en 4G => je reçois une photo toutes les 5 sec, avec une qualité de 70%<br/>
+1. Dans Jeedom, ouvrez `Réglages` → `Système` → `Configuration` → `OS/DB`, puis l'**administration système**.
+2. Cherchez qui utilise le port (`8090` à l'origine) :
+
+   ```bash
+   sudo netstat -tulpn | grep LISTEN | grep 8090
+   ```
+
+3. La ligne trouvée se termine par le numéro et le nom du processus, par exemple `7476/python3`.
+4. Si c'est bien `python3`, arrêtez-le, avec **votre** numéro :
+
+   ```bash
+   sudo kill -9 7476
+   ```
+
+5. Redémarrez le démon, en haut de la page de configuration du plugin.
+
+</Steps>
+
 </details>
 
-## J'ai un message "A lire" qui n'arrête pas de s'afficher. Comment le masquer définitivement ? {#qWarning}  
+## Aide et soutien {#aide}
 
-<br/>
-<img src='../../img/warningMessage.png' width='30%' />  
+### Je ne trouve pas la réponse à mon problème {#qForum}
 
-rassurez-vous, il n’y a AUCUN bug sur cette fenêtre, si elle réapparait systématiquement c'est que vous faites mal quelque chose :)  
+Venez poser votre question sur le forum : la page [Besoin d'aide ?](/docs/help) explique comment créer un message déjà rempli avec les informations de votre installation.
 
-Devant le nombre de fois où nous sommes obligés de (re)demander d’avoir les infos sur votre installation, j’ai mis en place une petite fenêtre d’information « A lire » qui s’affichera lorsque vous irez sur la page principale du plugin :  
+### J'aime l'application, comment vous aider ? {#qDon}
 
-Pour infos :  
-
-- les 4 boutons sur le bas ne sont initialement pas présents, et s’afficheront 10 sec après que la fenêtre ait été affichée (pile poil le temps de vous laisser lire !)
-- si vous cliquez en dehors de la fenêtre pour la fermer ou cliquez sur un « mauvais » bouton => le message se réaffichera dans la journée, à l’infini...  
-- si vous lisez correctement & entièrement l’info et que vous appuyez sur le bon bouton, la fenêtre n’apparaitra plus dans la journée. Par contre ... 2 nouveaux « rappels » suivront sur les 2 jours suivants, juste pour être sûr que c’était pas un coup de chance et que vous avez bien lu :) :)
-
---> du coup le 1er qui me dit qu’il n’avait pas vu l’info, devra ma payer un cocktail ! :D
-
-le process peut-être un peu chiant, j’en suis désolé, mais pas plus enquiquinant que moi qui suit sans cesse obligé de demander les infos 1 sujet sur 2 !
-après tout… il n’y a pas de raison qu’il n’y ait que moi qui ait la partie chiante :D :D :D  
-
-bonne lecture, et attention à vos clics !  
-
-## Les cartes de geofence et de localisation sont centrées sur Paris par défaut, comment changer ? {#qCarteParis}  
-
-Les différentes cartes se centrent sur la position définie sur la page configuration du plugin JC.  
-Si ces informations ne sont pas renseignées, nous prenons alors les coordonnées de votre Jeedom (`Réglages / Systèmes / Configuration / Coordonnées`). Dans le cas où ces dernières ne sont pas indiquées, alors par défaut nous centrons sur Paris.
-
-## Mes zones de geofencing se mettent à jour en retard, pourquoi ? {#qGeofenceDelay}  
-
-C'est le système du téléphone (Android ou iOS) qui surveille les zones, et il ne vérifie la position que de temps en temps pour économiser la batterie : un retard de plusieurs minutes est normal.  
-Pour une réaction rapide (ouvrir un portail en arrivant, par exemple), activez le tracking : [plus d'informations ici](/docs/documentation/integration/geoloc#geofencingTracking)
-
-## Comment formater une date/heure dans les widgets ? {#qDatetime}  
-
-Direction quelques exemples donnés [ici](/docs/documentation/widgets/textes-dynamiques#fonctions)
-
-## J'ai un message "Address already in use" au démarrage du démon, comment faire ? {#qAddressUsed}  
-
-Il y a deux options :
-
-1. La plus simple : redémarrez votre Jeedom
-2. La plus risquée : killez le processus qui utilise déjà ce port (il y a de forte chance que ce soit la précédent démon de JC qui ait mal été stoppé, mais il se peut que ce soit autre chose ... )  
-Allez dans `Réglages > Système > Configuration > OS/DB > Administration Système`  
-sur la nouvelle page qui s'affiche :
-  a. tapez la commande suivante `sudo netstat -tulpn | grep LISTEN | grep 8090` (si vous avez gardé le port `8090` par défaut, sinon changez le)  
-  b. validez avec `OK`  
-  c. trouvez la ligne qui correspond au port que vous recherchez  
-  d. notez le numéro de processus qui tourne --> ici le `7476`  
-Ensuite dans la barre (a) changer la commande et tappez `sudo kill -9 7476` (évidemment remplacez `7476` par le nombre que vous avez trouvé en (d))  
-Vous pouvez retourner sur la page configuration de JC pour redémarrer le démon
-
-<img src='../../img/JC_demon_address.png' width='50%' />  
-
-## Je trouve l'application géniale ! Comment vous aider ? {#qDon}  
-
-En partageant vos idées d'améliorations, vos suggestions et vos retours sur des bugs !
-Puisque ça a été demandé plusieurs fois, si vous souhaitez soutenir "financièrement" parlant, nous vous proposons de payer un café (ou deux, ou mille ! :) ) :  
-<a href="https://ko-fi.com/tomitomas" target="_blank"><img src="../../img/support.png" width='20%' zoom="false"/></a>
-
-Ou bien
-
-<a href="https://www.paypal.me/JeedomConnect" target="_blank"><img src="https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png" width='20%' zoom="false"/></a>
-
-## Je ne trouve pas de réponse à mon probleme dans la doc. Que faire ? {#qForum}  
-
-Suivez les indications postées dans [ce message](/docs/help) afin de créer un nouveau sujet sur le forum.
+En partageant vos idées et en signalant les bugs sur le forum. Et si vous souhaitez nous offrir un café, c'est sur la page [Nous soutenir](/docs/donate).

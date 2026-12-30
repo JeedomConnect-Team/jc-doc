@@ -1,24 +1,27 @@
 ---
 id: waze
-title: Waze
-sidebar_position: 8
+title: Temps de trajet avec Waze
+description: "Le temps de trajet vers vos destinations favorites, et les meilleurs itinéraires."
 ---
 
-## Y'a du traffic ?
+Combien de temps pour aller au bureau, là, maintenant ? Choisissez une destination : la page affiche les trois trajets les plus rapides et leur itinéraire. Waze s'ouvre d'un appui.
 
-Combien de temps pour aller au bureau ?  
-Quel meilleur itinéraire pour rentrer à la maison ?  
+<Figures>
+  <Figure src="/img/tutorials/waze.png" alt="Les temps de trajet et leur itinéraire" width="300px" />
+</Figures>
 
-Toutes les informations sur votre mobile, et un baculement facilement sur Waze pour avoir l'itinéraire
+## Ce qu'il vous faut {#prerequis}
 
-Voici un exemple de ce que vous pouvez faire :  
+Le plugin Jeedom **Waze In Time**, un scénario et un virtuel.
 
-<img src="../../img/tutorials/waze.png" width="30%" />
+## Comment faire ? {#comment}
 
-## Comment faire ?
+<LinkCards>
+  <LinkCard to="https://community.jeedom.com/t/tuto-integrer-de-maniere-dynamique-waze-in-time-a-jeedom-connect/85188" icon="forum-outline" title="Le tutoriel complet">Intégrer Waze In Time, sur le forum de Jeedom</LinkCard>
+</LinkCards>
 
-Rendez-vous sur [cette page](https://community.jeedom.com/t/tuto-integrer-de-maniere-dynamique-waze-in-time-a-jeedom-connect/85188)
+Une question ? Posez-la dans ce même sujet.
 
-:::info
-Un grand merci à Norbert pour ce super tuto !
+:::info Merci !
+Ce tutoriel a été écrit par Norbert, et partagé avec toute la communauté.
 :::

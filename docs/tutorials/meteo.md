@@ -1,23 +1,33 @@
 ---
 id: weather
-title: Météo
-sidebar_position: 3
+title: Page météo
+description: "Une page complète sur la météo : prévisions, pluie, alertes, qualité de l'air."
 ---
 
-## La météo à porter de main
+Toute la météo sur une seule page : le temps qu'il fait, les prévisions, le risque de pluie dans l'heure, les alertes, la qualité de l'air, le lever et le coucher du soleil.
 
-Vous souhaitez avoir une page avec différentes informations concernant la météo en cours et à venir ?  
+<Figures>
+  <Figure src="/img/tutorials/meteo.png" alt="Une page météo réalisée avec des widgets" width="300px" />
+</Figures>
 
-Voici un exemple de ce que vous pouvez faire :  
+Prenez-y ce qui vous plaît : chaque information est un widget, que vous pouvez enlever, ajouter ou déplacer.
 
-<img src="../../img/tutorials/meteo.png" width="40%" />
+:::tip Pour aller plus vite
+Le widget [Météo](/docs/documentation/widgets/types/weather) affiche à lui seul le temps actuel et les prévisions des prochains jours. Il se remplit en une fois à partir de votre plugin météo.
+:::
 
-Ceci n'est évidement qu'un exemple, vous avez entièrement la possibilité de ne pas créer/afficher certaine tuiles, d'en ajouter d'autres, de les disposer comme bon vous semble, ...  
+## Ce qu'il vous faut {#prerequis}
 
-## Comment faire ?
+Les plugins Jeedom **Météo France** et **Air Quality**.
 
-Rendez-vous sur [cette page](https://community.jeedom.com/t/tuto-creer-une-page-meteo-sur-jeedom-connect/77632)
+## Comment faire ? {#comment}
 
-:::info
-Un grand merci à Norbert pour ce super tuto !
+<LinkCards>
+  <LinkCard to="https://community.jeedom.com/t/tuto-creer-une-page-meteo-sur-jeedom-connect/77632" icon="forum-outline" title="Le tutoriel complet">Créer une page météo, sur le forum de Jeedom</LinkCard>
+</LinkCards>
+
+Une question ? Posez-la dans ce même sujet.
+
+:::info Merci !
+Ce tutoriel a été écrit par Norbert, et partagé avec toute la communauté.
 :::

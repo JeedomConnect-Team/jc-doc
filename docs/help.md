@@ -1,32 +1,42 @@
-# Besoin d'aide ?
+---
+title: Besoin d'aide ?
+description: "Demander de l'aide sur le forum, avec les informations de votre installation."
+---
 
-Vous butez sur un truc, ne savez pas comment faire ceci ou cela ...?  
-Pas de soucis, venez nous voir sur le forum et nous nous ferons un plaisir de vous aider !  
+Une question, un problème ? Regardez d'abord dans la [FAQ](/docs/documentation/faq). Si la réponse n'y est pas, venez nous voir sur le [forum de Jeedom](https://community.jeedom.com/tag/plugin-jeedomconnect).
 
-La seule demande pour qu'on vous réponde : **partagez vos informations de configuration** !!
+**Partagez toujours les informations de votre installation** : sans elles, nous ne pouvons pas vous répondre. Le plugin et l'application préparent le message pour vous, avec la bonne catégorie, les versions utilisées, l'état du démon et la liste de vos équipements.
 
-## Comment partager mes informations ?
+<Tabs>
+<TabItem value="plugin" label="Depuis Jeedom" default>
 
-Rien de plus simple, depuis la page principale du plugin, un bouton "Créer un post Community" existe.  
-Il suffit de cliquer dessus pour qu'un nouveau post soit créer sur le forum avec :
+Sur la page du plugin, à droite, cliquez sur **Créer un post Community**.
 
-- la bonne catégorie et le bon tag
-- ta version de jeedom
-- la version de php
-- si les dépendances sont à jour
-- des infos sur le démon
-- et enfin l'ensemble des informations attendues et nécessaires sur chacun de tes équipements
+<Figures>
+  <Figure src="/img/plugin/management.webp" alt="Le bouton Créer un post Community, à droite de la page du plugin" width="760px" />
+</Figures>
 
-c'est le minimum d'info qui nous est nécessaire pour que l'on puisse t'aider, et en un clic tout est fait
+</TabItem>
+<TabItem value="app" label="Depuis l'application">
 
-<img src="../img/help.png" />  
+Menu principal → **A propos** → **Obtenir de l'aide** → **Créer un post sur Community**.
 
-## Mais moi je suis sur mon mobile
+<Figures>
+  <Figure src="/img/app/about.webp" alt="La fenêtre A propos et son bouton Obtenir de l'aide" width="280px" />
+</Figures>
 
-Nous avons également prévu le coup 😄  
-Depuis l'application Mobile, il suffit d'aller dans `Menu > A propos > Obtenir de l'aide > Créer un post sur community`
+</TabItem>
+</Tabs>
 
-De la même manière : un brouillon de sujet est créé sur le forum avec l'ensemble des informations nécessaires
+Le forum s'ouvre sur un brouillon : complétez-le, puis publiez-le.
 
-<img src="../img/help2.png"  width="30%"/>  
-<img src="../img/help3.png" width="30%"/>  
+## Pour une réponse rapide {#conseils}
+
+- **Un sujet par problème**, avec un titre précis.
+- Ce que vous avez fait, ce que vous attendiez, et ce qui s'est passé.
+- Une **capture d'écran**, et l'appareil concerné.
+- Le [log du plugin](/docs/documentation/plugin/outils#logs) si le problème vient de Jeedom, ou celui de [l'application](/docs/documentation/app/pages/logs).
+
+:::warning
+Ne publiez jamais une clé API ni un QR code : ils donnent accès à votre Jeedom.
+:::
