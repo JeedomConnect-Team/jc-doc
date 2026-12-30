@@ -106,6 +106,7 @@ Plugin et application : mettez à jour les deux.
 - Fix menus modifiés pendant une courte coupure du réseau : le changement n'arrivait qu'à la connexion suivante
 - Fix connexion WebSocket : une adresse saisie avec `http://` ou `https://` dans le plugin est acceptée
 - Fix configuration illisible (plugin) : une erreur claire s'affiche dans l'application
+- Fix connexion WebSocket (plugin) : une valeur de commande avec un caractère invalide pouvait arrêter le démon et laisser l'application en « Mode hors connexion ». Le caractère est remplacé, et le log du plugin indique la commande concernée
 - Fix commande « Volume » du téléphone (plugin) : la valeur 0 était refusée
 
 **Widgets et éditeur**
