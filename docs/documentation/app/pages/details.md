@@ -12,7 +12,7 @@ Chaque widget a une **page de détails**, qui réunit tout ce que l'application 
 - En style **Dynamique** : touchez deux fois le widget, ou ouvrez sa grande vue puis touchez le bouton en haut à droite, à côté de la croix.
 - En style **Classique** : touchez le widget.
 
-Un appui peut faire autre chose si vous avez changé l'action du widget dans sa [personnalisation](/docs/documentation/app/preferences/interface/widgetStyle#personnaliser).
+Un appui peut faire autre chose si vous avez changé l'action du widget dans sa [personnalisation](/docs/documentation/widgets/apparence#personnaliser).
 
 ## Ce qu'elle contient
 

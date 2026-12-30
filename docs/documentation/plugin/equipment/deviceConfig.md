@@ -79,7 +79,7 @@ Deux variables sont disponibles : `#value#` et `#total#` :
 
 ## Météo
 
-Choisissez ici un de vos widgets [Météo](/docs/documentation/plugin/types/widgets/weather) : la météo s'affiche alors avec l'[horloge de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#afficher-lhorloge). Le widget n'a pas besoin d'être placé dans un menu. Ce choix se fait aussi [dans l'application](/docs/documentation/app/preferences/interface/headerBar#météo-de-lhorloge).
+Choisissez ici un de vos widgets [Météo](/docs/documentation/widgets/types/weather) : la météo s'affiche alors avec l'[horloge de la barre du haut](/docs/documentation/app/preferences/interface/headerBar#afficher-lhorloge). Le widget n'a pas besoin d'être placé dans un menu. Ce choix se fait aussi [dans l'application](/docs/documentation/app/preferences/interface/headerBar#météo-de-lhorloge).
 
 ## Batteries
 

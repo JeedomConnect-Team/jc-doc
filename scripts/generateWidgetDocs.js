@@ -1,53 +1,39 @@
 #!/usr/bin/env node
 /*
- * Génère une page de doc par widget (docs/documentation/plugin/types/widgets/<type>.md)
- * à partir du widgetsConfig.json de l'application / du plugin, ainsi que la
- * liste des widgets de la page d'index.
+ * Génère la partie automatique de la rubrique Widgets :
+ *   - docs/documentation/widgets/types/<type>.md : une fiche par type de widget
+ *   - src/data/widgets.json : le catalogue et le menu de gauche (sidebars.js)
+ * à partir du widgetsConfig.json de l'application / du plugin et des textes de scripts/widgetTexts.js.
  *
  * Usage :
  *   node scripts/generateWidgetDocs.js [chemin/widgetsConfig.json]
  *
- * Par défaut, lit ../JeedomConnect-App/src/widgets/widgetsConfig.json (même contenu
- * que core/config/widgetsConfig.json du plugin).
+ * Par défaut, lit ../JeeConnect/assets/config/widgetsConfig.json (même contenu que
+ * core/config/widgetsConfig.json du plugin).
  *
- * Icônes : static/img/widgets/<type>.svg, dessinées par le dépôt de l'application
- * (mêmes icônes que le style Dynamique) et affichées par src/components/WidgetIcon :
- *   python scripts/generateTypeIcons.py . ../jc-doc/static/img/widgets widgets
+ * Dans une fiche, seules les zones entre les marqueurs AUTO sont réécrites : HEADER en haut (à quoi sert le
+ * widget, captures, gestes), CONFIG en bas (options et variables). Ce qui est rédigé à la main entre les deux
+ * est conservé. Les champs title, sidebar_label, hide_title et description de l'en-tête sont aussi régénérés.
  *
- * Captures : static/img/widgets/shots/<type>-<vue>.webp, dimensions dans src/data/widgetShots.json,
- * affichées par src/components/WidgetShots. Un type absent de ce fichier n'a pas de captures.
- *
- * Seules les zones entre les marqueurs AUTO sont réécrites : tout ce qui est
- * rédigé à la main en dehors (présentation, captures, astuces…) est conservé.
- * Les champs title/sidebar_label/sidebar_position/description du front matter
- * sont aussi régénérés ; les autres clés ajoutées à la main sont conservées.
+ * Nouveau type de widget : ajouter ses textes et sa famille dans widgetTexts.js, puis
+ *   - son icône, static/img/widgets/<type>.svg, dessinée par le dépôt de l'application :
+ *       python scripts/generateTypeIcons.py . ../jc-doc/static/img/widgets widgets
+ *   - ses captures, static/img/widgets/shots/<type>-<vue>.webp, dimensions dans src/data/widgetShots.json
  */
 const fs = require('fs');
 const path = require('path');
+const { FAMILIES, CONTENT, TYPES, OPTIONS } = require('./widgetTexts');
 
 const ROOT = path.resolve(__dirname, '..');
-const configPath = path.resolve(process.argv[2] || path.join(ROOT, '../JeedomConnect-App/src/widgets/widgetsConfig.json'));
-const outDir = path.join(ROOT, 'docs/documentation/plugin/types/widgets');
-const staticImgDir = path.join(ROOT, 'static/img/widgets');
+const configPath = path.resolve(process.argv[2] || path.join(ROOT, '../JeeConnect/assets/config/widgetsConfig.json'));
+const outDir = path.join(ROOT, 'docs/documentation/widgets/types');
+const iconDir = path.join(ROOT, 'static/img/widgets');
 
-// Options décrites une seule fois sur la page d'index (section Gestion des widgets)
-const COMMON_OPTIONS = ['name', 'nameDisplayed', 'subtitle', 'image', 'statusImages', 'display'];
+// Options expliquées une seule fois, dans la page « Réglages communs »
+const COMMON_OPTIONS = ['name', 'nameDisplayed', 'subtitle', 'image', 'statusImages', 'display', 'moreWidgets',
+  'hideControlDevice', 'allowOnUnlock'];
 
-// Regroupement des widgets sur la page d'index. Un widget absent d'ici tombe dans "Autres".
-const FAMILIES = [
-  ['Éclairage et prises', ['single-light-switch', 'single-light-dim', 'single-light-color', 'group-light', 'plug', 'group-plug']],
-  ['Ouvrants', ['door', 'group-door', 'window', 'group-window', 'shutter', 'group-shutter', 'frontgate', 'garage']],
-  ['Capteurs', ['temperature', 'humidity', 'weather', 'air-quality', 'brightness', 'power', 'energy', 'tempo', 'counter', 'pir', 'group-pir']],
-  ['Chauffage, air et eau', ['thermostat', 'air-con', 'fan', 'humidifier', 'water-heater', 'valve']],
-  ['Sécurité', ['alarm', 'group-alarm', 'lock', 'siren', 'presence']],
-  ['Caméras et multimédia', ['camera', 'frigate', 'media-player', 'tv-remote', 'image', 'webview']],
-  ['Génériques', ['generic-info-binary', 'group-generic-info-binary', 'generic-info-numeric', 'generic-info-string',
-    'generic-switch', 'generic-slider', 'generic-action-other', 'generic-message', 'choices-list', 'mode', 'event']],
-  ['Historiques', ['history', 'group-history']],
-  ['Localisation', ['geoloc', 'group-geoloc']],
-  ['Résumés et favoris', ['widgets-summary', 'room', 'favorites']],
-  ['Autres', ['scenario', 'calendar', 'robot', 'timer', 'appLauncher']],
-];
+const COMMANDS = ['cmd', 'cmdList', 'scenario'];
 
 const CATEGORY_LABELS = {
   string: 'Texte',
@@ -58,7 +44,7 @@ const CATEGORY_LABELS = {
   ifImgs: 'Images sous conditions',
   binary: 'Case à cocher',
   widgets: 'Liste de widgets',
-  security: 'Sécurisation',
+  security: 'Sécurité',
   scenario: 'Scénario',
   color: 'Couleur',
 };
@@ -74,163 +60,158 @@ const SUBTYPE_LABELS = {
   color: 'couleur',
 };
 
-// Échappe un texte pour MDX (Docusaurus 3) et pour une cellule de tableau
-const esc = (s) => String(s ?? '')
+const NOTE = 'généré par scripts/generateWidgetDocs.js, ne pas modifier';
+
+const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''));
+
+const shots = readJson(path.join(ROOT, 'src/data/widgetShots.json'));
+const config = readJson(configPath);
+const widgets = config.widgets.filter((w) => !w.hide);
+const byType = Object.fromEntries(widgets.map((w) => [w.type, w]));
+
+// Échappe un texte pour MDX, sauf ce qui est déjà entre accents graves
+const esc = (s) => String(s ?? '').split(/(`[^`]*`)/).map((part, i) => (i % 2 ? part : part
   .replace(/&/g, '&amp;')
   .replace(/</g, '&lt;')
   .replace(/>/g, '&gt;')
   .replace(/\{/g, '&#123;')
   .replace(/\}/g, '&#125;')
-  .replace(/\|/g, '\\|')
-  .replace(/\r?\n/g, '<br/>');
+  .replace(/\r?\n/g, '<br/>'))).join('');
 
-const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^﻿/, ''));
+// Attribut JSX
+const attr = (name, value) => (value ? ` ${name}=${/["&\\]/.test(value) ? `{${JSON.stringify(value)}}` : `"${value}"`}` : '');
 
-const shots = readJson(path.join(ROOT, 'src/data/widgetShots.json'));
-const config = readJson(configPath);
-const widgets = config.widgets.filter((w) => !w.hide);
-const byType = Object.fromEntries(config.widgets.map((w) => [w.type, w]));
+const familyOf = (type) => FAMILIES.find((f) => f.types.includes(type)) ?? FAMILIES[FAMILIES.length - 1];
 
-const imgTag = (w, size) => `<WidgetIcon type="${w.type}" name="${esc(w.name)}" size={${size}} />`;
+const textsOf = (w) => ({ summary: w.description || '', ...TYPES[w.type] });
 
 const optionType = (o) => {
   // calendrier : on choisit des agendas, pas des commandes
   if (o.options?.source === 'calendar') return "Liste d'agendas";
-  let label = CATEGORY_LABELS[o.category] || o.category;
-  if (o.category === 'cmd' || o.category === 'cmdList') {
-    const parts = [o.type, o.subtype && (o.subtype in SUBTYPE_LABELS ? SUBTYPE_LABELS[o.subtype] : o.subtype)].filter(Boolean);
-    if (parts.length) label += ` ${parts.join(' ')}`;
-  }
-  return label;
+  const label = CATEGORY_LABELS[o.category] || o.category;
+  if (o.category !== 'cmd' && o.category !== 'cmdList') return label;
+  const subtype = o.subtype && (o.subtype in SUBTYPE_LABELS ? SUBTYPE_LABELS[o.subtype] : o.subtype);
+  return [label, o.type, subtype].filter(Boolean).join(' ');
 };
 
-const optionDescription = (o) => {
+const optionBody = (w, o) => {
   const parts = [];
-  if (o.description) parts.push(esc(o.description));
+  const text = OPTIONS[`${w.type}.${o.id}`] ?? OPTIONS[o.id] ?? o.description;
+  if (text) parts.push(esc(text));
   if (o.category === 'stringList' && o.choices?.length) {
-    const choices = o.choices.map((c) => esc(c.name) + (c.id === o.defaultChoice ? ' (par défaut)' : ''));
-    parts.push(`Choix : ${choices.join(', ')}`);
+    parts.push(`Choix : ${o.choices.map((c) => esc(c.name) + (c.id === o.defaultChoice ? ' (par défaut)' : '')).join(', ')}`);
   }
   if (o.whiteList?.length) {
-    const links = o.whiteList.map((t) => byType[t] && !byType[t].hide ? `[${esc(byType[t].name)}](./${t}.md)` : esc(t));
-    parts.push(`Widgets acceptés : ${links.join(', ')}`);
+    const links = o.whiteList.filter((t) => byType[t]).map((t) => `[${esc(byType[t].name)}](./${t}.md)`);
+    if (links.length) parts.push(`Widgets acceptés : ${links.join(', ')}`);
   }
-  if (o.generic_type) parts.push(`Type générique : \`${o.generic_type}\``);
-  return parts.join('<br/>');
+  return parts;
 };
 
-const renderHeader = (w) => [
-  '<!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->',
-  imgTag(w, 80),
-  '',
-  `> ${esc(w.description)}`,
-  ...(shots[w.type] ? ['', `<WidgetShots type="${w.type}" name="${esc(w.name)}" />`] : []),
-  '<!-- AUTO:HEADER:END -->',
-].join('\n');
+const renderOption = (w, o) => {
+  const generic = o.generic_type ? attr('generic', String(o.generic_type)) : '';
+  const open = `<Option${attr('name', o.name)}${attr('type', optionType(o))}${o.required ? ' required' : ''}${generic}>`;
+  const body = optionBody(w, o);
+  return body.length ? [open, '', ...body.flatMap((p) => [p, '']), '</Option>'] : [`${open}</Option>`];
+};
+
+const renderOptions = (w, options) => ['<Options>', '', ...options.flatMap((o) => [...renderOption(w, o), '']), '</Options>', ''];
+
+// Météo : les prévisions sont les mêmes commandes pour chacun des quatre jours
+const isForecast = (w, o) => w.type === 'weather' && /^day[1-9]/.test(o.id);
+
+const block = (name, lines) => [`<!-- AUTO:${name}:START - ${NOTE} -->`, ...lines, `<!-- AUTO:${name}:END -->`].join('\n');
+
+const renderHeader = (w) => {
+  const { summary, tap, drag, view, since } = textsOf(w);
+  const family = familyOf(w.type);
+  const viewAttr = attr(CONTENT.includes(w.type) ? 'page' : 'view', view);
+  return block('HEADER', [
+    `<WidgetHero type="${w.type}"${attr('name', w.name)}${attr('summary', summary)}${attr('family', family.label)} familyId="${family.id}"${attr('since', since)} />`,
+    ...(shots[w.type] ? ['', `<WidgetShots type="${w.type}"${attr('name', w.name)} />`] : []),
+    ...(tap || drag || view ? ['', `<AtGlance${attr('tap', tap)}${attr('drag', drag)}${viewAttr} />`] : []),
+  ]);
+};
 
 const renderConfig = (w) => {
-  const options = (w.options || []);
-  const common = COMMON_OPTIONS.filter((id) => options.some((o) => o.id === id))
-    .map((id) => `**${esc(options.find((o) => o.id === id).name)}**`);
-  const specific = options.filter((o) => !COMMON_OPTIONS.includes(o.id));
+  const options = w.options || [];
+  const own = options.filter((o) => !COMMON_OPTIONS.includes(o.id));
+  const commands = own.filter((o) => COMMANDS.includes(o.category));
+  const forecast = commands.filter((o) => isForecast(w, o));
+  const settings = own.filter((o) => !COMMANDS.includes(o.category));
 
-  const lines = ['<!-- AUTO:CONFIG:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->', '## Configuration', ''];
-  if (common.length) {
-    lines.push(`Options communes à tous les widgets (voir [Gestion des widgets](./index.md#gestionWidget)) : ${common.join(', ')}.`, '');
-  }
-  if (specific.length) {
-    lines.push('| Option | Type | Obligatoire | Description |', '|---|---|:---:|---|');
-    for (const o of specific) {
-      lines.push(`| **${esc(o.name)}** | ${esc(optionType(o))} | ${o.required ? 'Oui' : ''} | ${optionDescription(o)} |`);
+  const lines = ['## Configuration {#configuration}', ''];
+  if (commands.length) {
+    lines.push('### Commandes', '', ...renderOptions(w, commands.filter((o) => !forecast.includes(o))));
+    if (forecast.length) {
+      lines.push('<details>', '<summary>Prévisions des quatre prochains jours</summary>', '',
+        ...renderOptions(w, forecast), '</details>', '');
     }
-    lines.push('');
+  }
+  if (settings.length) lines.push('### Réglages', '', ...renderOptions(w, settings));
+  const common = COMMON_OPTIONS.map((id) => options.find((o) => o.id === id)).filter(Boolean);
+  if (common.length) {
+    lines.push(`${own.length ? 'Et comme' : 'Comme'} pour tous les widgets : ${common.map((o) => esc(o.name)).join(', ')}. Voir les [réglages communs](../reglages.md).`, '');
   }
   if (w.variables?.length) {
-    lines.push('## Variables pour textes dynamiques', '',
-      'Utilisables dans le nom, le sous-titre et les conditions (voir [Textes dynamiques](./index.md#textes-dynamiques)).', '',
-      '| Variable | Description |', '|---|---|');
-    for (const v of w.variables) lines.push(`| \`#${v.name}#\` | ${esc(v.descr)} |`);
+    lines.push('## Variables {#variables}', '',
+      'À écrire dans le nom, le sous-titre ou une condition : l\'application les remplace par leur valeur. Voir les [textes dynamiques](../textes-dynamiques.md).', '',
+      '| Variable | Valeur |', '|---|---|');
+    for (const v of w.variables) lines.push(`| \`#${v.name}#\` | ${esc(v.descr).replace(/\|/g, '\\|')} |`);
     lines.push('');
   }
-  lines.push('<!-- AUTO:CONFIG:END -->');
-  return lines.join('\n');
+  return block('CONFIG', lines);
 };
 
-const replaceBlock = (content, name, block) => {
+const replaceBlock = (content, name, text) => {
   const re = new RegExp(`<!-- AUTO:${name}:START[\\s\\S]*?<!-- AUTO:${name}:END -->`);
-  return re.test(content) ? content.replace(re, block) : null;
+  return re.test(content) ? content.replace(re, () => text) : null;
 };
 
-const GENERATED_FM_KEYS = ['title', 'sidebar_label', 'sidebar_position', 'description'];
+const GENERATED_FM_KEYS = ['title', 'sidebar_label', 'sidebar_position', 'description', 'hide_title'];
 
-const renderFrontMatter = (w, position, existing) => {
+const renderFrontMatter = (w, existing) => {
   const fm = [
     `title: ${JSON.stringify(w.name)}`,
-    `sidebar_label: ${JSON.stringify(w.name)}`,
-    `sidebar_position: ${position}`,
-    `description: ${JSON.stringify(w.description || '')}`,
+    'hide_title: true',
+    `description: ${JSON.stringify(textsOf(w).summary)}`,
   ];
   const kept = (existing || '').split(/\r?\n/)
     .filter((l) => l.trim() && !GENERATED_FM_KEYS.some((k) => l.startsWith(`${k}:`)));
   return `---\n${[...fm, ...kept].join('\n')}\n---`;
 };
 
-const writeWidgetPage = (w, position) => {
+const writeWidgetPage = (w) => {
   const file = path.join(outDir, `${w.type}.md`);
   const header = renderHeader(w);
   const conf = renderConfig(w);
-  let content;
-  if (fs.existsSync(file)) {
-    content = fs.readFileSync(file, 'utf8');
-    const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-    const body = fmMatch ? content.slice(fmMatch[0].length) : content;
-    content = renderFrontMatter(w, position, fmMatch?.[1]) + body;
-    content = replaceBlock(content, 'HEADER', header) ?? content;
-    const replaced = replaceBlock(content, 'CONFIG', conf);
-    content = replaced ?? `${content.trimEnd()}\n\n${conf}\n`;
-  } else {
-    content = `${renderFrontMatter(w, position)}\n\n${header}\n\n${conf}\n`;
-  }
-  fs.writeFileSync(file, content);
-};
-
-const renderIndexList = () => {
-  const lines = ['<!-- AUTO:LIST:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->'];
-  const placed = new Set();
-  const families = FAMILIES.map(([label, types]) => [label, types.filter((t) => byType[t] && !byType[t].hide)]);
-  const others = widgets.filter((w) => !FAMILIES.some(([, types]) => types.includes(w.type))).map((w) => w.type);
-  if (others.length) families.find(([label]) => label === 'Autres')[1].push(...others);
-
-  for (const [label, types] of families) {
-    if (!types.length) continue;
-    lines.push('', `### ${label}`, '', '| | Widget | Description |', '|:---:|---|---|');
-    for (const t of types) {
-      const w = byType[t];
-      placed.add(t);
-      lines.push(`| ${imgTag(w, 32)} | [${esc(w.name)}](./${t}.md) | ${esc(w.description)} |`);
-    }
-  }
-  lines.push('', '<!-- AUTO:LIST:END -->');
-  return lines.join('\n');
+  const existing = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const fmMatch = existing.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  let body = fmMatch ? existing.slice(fmMatch[0].length) : existing;
+  body = replaceBlock(body, 'HEADER', header) ?? `\n\n${header}\n${body}`;
+  body = replaceBlock(body, 'CONFIG', conf) ?? `${body.trimEnd()}\n\n${conf}\n`;
+  fs.writeFileSync(file, renderFrontMatter(w, fmMatch?.[1]) + body);
 };
 
 // --- Exécution ---
 fs.mkdirSync(outDir, { recursive: true });
+widgets.forEach(writeWidgetPage);
 
-const missingImgs = widgets.map((w) => `${w.type}.svg`).filter((f) => !fs.existsSync(path.join(staticImgDir, f)));
+const catalog = FAMILIES.flatMap((family) => widgets.filter((w) => familyOf(w.type) === family)
+  .sort((a, b) => family.types.indexOf(a.type) - family.types.indexOf(b.type))
+  .map((w) => {
+    const { summary, since } = textsOf(w);
+    return { type: w.type, name: w.name, summary, family: family.id, ...(since && { since }) };
+  }));
+fs.writeFileSync(path.join(ROOT, 'src/data/widgets.json'),
+  `${JSON.stringify({ families: FAMILIES.map(({ id, label }) => ({ id, label })), widgets: catalog }, null, 2)}\n`);
 
-const sorted = [...widgets].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
-sorted.forEach((w, i) => writeWidgetPage(w, i + 1));
-
-const indexFile = path.join(outDir, 'index.md');
-if (fs.existsSync(indexFile)) {
-  const content = fs.readFileSync(indexFile, 'utf8');
-  const updated = replaceBlock(content, 'LIST', renderIndexList());
-  if (updated === null) console.warn('index.md : marqueurs AUTO:LIST absents, liste non mise à jour');
-  else fs.writeFileSync(indexFile, updated);
-}
-
-console.log(`${widgets.length} pages de widgets générées dans ${path.relative(ROOT, outDir)}`);
-const missingShots = widgets.filter((w) => !shots[w.type]).map((w) => w.type);
-if (missingShots.length) console.warn(`Captures absentes de src/data/widgetShots.json : ${missingShots.join(', ')}`);
-if (missingImgs.length) console.warn(`Icônes absentes de static/img/widgets : ${missingImgs.join(', ')}`);
+console.log(`${widgets.length} fiches de widgets générées dans ${path.relative(ROOT, outDir)}`);
+const warn = (label, types) => types.length && console.warn(`${label} : ${types.join(', ')}`);
+const types = widgets.map((w) => w.type);
+warn('Textes absents de widgetTexts.js', types.filter((t) => !TYPES[t]));
+warn('Famille absente de widgetTexts.js', types.filter((t) => !FAMILIES.some((f) => f.types.includes(t))));
+warn('Captures absentes de src/data/widgetShots.json', types.filter((t) => !shots[t]));
+warn('Icônes absentes de static/img/widgets', types.filter((t) => !fs.existsSync(path.join(iconDir, `${t}.svg`))));
+warn('Options sans explication', widgets.flatMap((w) => (w.options || [])
+  .filter((o) => !COMMON_OPTIONS.includes(o.id) && !optionBody(w, o).length).map((o) => `${w.type}.${o.id}`)));

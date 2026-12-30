@@ -37,7 +37,7 @@ Deux styles d'horloge sont disponibles. Ils s'adaptent automatiquement aux modes
 
 ## Météo de l'horloge
 
-Choisissez ici un de vos widgets [Météo](/docs/documentation/plugin/types/widgets/weather) : ses conditions et sa température s'affichent avec l'horloge. Le widget n'a pas besoin d'être placé dans un menu. La croix retire la météo de l'horloge.
+Choisissez ici un de vos widgets [Météo](/docs/documentation/widgets/types/weather) : ses conditions et sa température s'affichent avec l'horloge. Le widget n'a pas besoin d'être placé dans un menu. La croix retire la météo de l'horloge.
 
 Ce réglage est enregistré dans Jeedom, il faut donc être connecté pour le changer. Il se fait aussi depuis la [configuration de l'appareil](/docs/documentation/plugin/equipment/deviceConfig#météo) du plugin.
 

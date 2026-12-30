@@ -1,6 +1,9 @@
 import MDXComponents from '@theme-original/MDXComponents';
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 import WidgetIcon from '@site/src/components/WidgetIcon';
 import WidgetShots from '@site/src/components/WidgetShots';
+import * as Widgets from '@site/src/components/Widgets';
 
 // Composants utilisables dans les pages sans import
-export default { ...MDXComponents, WidgetIcon, WidgetShots };
+export default { ...MDXComponents, Tabs, TabItem, WidgetIcon, WidgetShots, ...Widgets };

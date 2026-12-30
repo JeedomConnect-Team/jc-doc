@@ -75,24 +75,10 @@ Comment l'ajouter ? Rapprochez-vous du développeur du plugin utilisé par votre
 
 ## Quelles différences entre l'édition et la personnalisation d'un widget ? {#qEditCustom}  
 
-- Editer un widget :
-  - permet de modifier la configuration d’un widget.
-  - ces modifications impactent l’ENSEMBLE des équipements.
-  - ces modifications sont directement visibles depuis la page principale côté plugin
+- **Editer** change le widget **pour tous vos appareils**. Par exemple, vous choisissez une autre commande pour allumer une lampe : tous vos téléphones l'utilisent. Le changement est visible aussi dans le plugin.
+- **Personnaliser** change son apparence **sur cet appareil seulement**. Par exemple, vous mettez en jaune l'icône d'une fenêtre fermée sur le téléphone de l'un, elle reste bleue sur celui de l'autre. Ces réglages passent avant ceux du widget, et ne sont pas visibles dans le plugin.
 
->
-> exemple : je modifie la commande « ON » de ma lumière, tous mes équipements (mes téléphones) sont mis à jour avec cette nouvelle commande  
->
-
-- Personnaliser un widget :
-  - permet de personnaliser la configuration d’un widget sur UN équipement
-  - ces changements ne sont pas visibles côté plugin
-  - ces changements n’impactent pas tous les équipements, mais seulement celui sur lequel on fait le changement
-  - ces changements surchargent et sont prioritaires par rapport à la définition standard du widget
-
->
-> exemple : par défaut mon widget fenetre est configuré pour avoir une fenêtre fermée bleu. ma femme prefère le jaune (ca lui rappelle le soleil des vacances), sur son équipement je vais donc personnaliser le widget fenêtre pour modifier l’icone de fenetre fermée avec la couleur jaune. Cette fenêtre jaune sera uniquement appliquée sur son équipement à elle.  
->
+En savoir plus : [Les widgets](/docs/documentation/widgets) et [Personnaliser un widget](/docs/documentation/widgets/apparence#personnaliser).
 
 ## Lors de ma première utilisation une pop-up me demande de "Sélectionner une application de l'écran d'accueil", que dois-je faire ? {#qSetLauncher}  
 
@@ -110,7 +96,7 @@ Si vous souhaitez retirer le mode launcher de votre téléphone, il vous suffit 
 
 ## Comment configurer le widget Caméra ? {#qCamera}  
 
-Le plus simple est d'activer l'option **Flux vidéo optimisé (go2rtc)** du widget : le flux est fluide sur votre réseau local et s'affiche aussi depuis l'extérieur, sans redirection de port vers la caméra (un [relais TURN](/docs/documentation/integration/cameraTurn), facultatif, le rend alors plus réactif). Toutes les options sont décrites sur la page du [widget Caméra](/docs/documentation/plugin/types/widgets/camera).
+Le plus simple est d'activer l'option **Flux vidéo optimisé (go2rtc)** du widget : le flux est fluide sur votre réseau local et s'affiche aussi depuis l'extérieur, sans redirection de port vers la caméra (un [relais TURN](/docs/documentation/integration/cameraTurn), facultatif, le rend alors plus réactif). Toutes les options sont décrites sur la page du [widget Caméra](/docs/documentation/widgets/types/camera).
 
 Sans cette option, l'application lit directement le flux ou les photos de la caméra, avec les champs suivants :
 
@@ -187,7 +173,7 @@ Pour une réaction rapide (ouvrir un portail en arrivant, par exemple), activez 
 
 ## Comment formater une date/heure dans les widgets ? {#qDatetime}  
 
-Direction quelques exemples donnés [ici](/docs/documentation/plugin/types/widgets/index.md#momentjs)
+Direction quelques exemples donnés [ici](/docs/documentation/widgets/textes-dynamiques#fonctions)
 
 ## J'ai un message "Address already in use" au démarrage du démon, comment faire ? {#qAddressUsed}  
 

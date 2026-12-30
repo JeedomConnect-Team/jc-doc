@@ -1,0 +1,453 @@
+{
+  "families": [
+    {
+      "id": "eclairage",
+      "label": "Éclairage et prises"
+    },
+    {
+      "id": "ouvrants",
+      "label": "Volets, portes et fenêtres"
+    },
+    {
+      "id": "climat",
+      "label": "Chauffage, air et eau"
+    },
+    {
+      "id": "capteurs",
+      "label": "Capteurs"
+    },
+    {
+      "id": "energie",
+      "label": "Énergie"
+    },
+    {
+      "id": "securite",
+      "label": "Sécurité et présence"
+    },
+    {
+      "id": "multimedia",
+      "label": "Caméras et multimédia"
+    },
+    {
+      "id": "quotidien",
+      "label": "Au quotidien"
+    },
+    {
+      "id": "synthese",
+      "label": "Résumés, courbes et cartes"
+    },
+    {
+      "id": "generiques",
+      "label": "Génériques"
+    }
+  ],
+  "widgets": [
+    {
+      "type": "single-light-switch",
+      "name": "Lumière On/Off",
+      "summary": "Une lampe qui s'allume et s'éteint, sans réglage d'intensité.",
+      "family": "eclairage"
+    },
+    {
+      "type": "single-light-dim",
+      "name": "Lumière à variation",
+      "summary": "Une lampe dont vous réglez l'intensité, et si elle le permet la température du blanc.",
+      "family": "eclairage"
+    },
+    {
+      "type": "single-light-color",
+      "name": "Lumière de couleurs",
+      "summary": "Une lampe dont vous choisissez la couleur. Le widget prend la couleur de la lampe.",
+      "family": "eclairage"
+    },
+    {
+      "type": "group-light",
+      "name": "Groupe de lumières",
+      "summary": "Plusieurs lampes réunies, pour les commander ensemble ou une par une.",
+      "family": "eclairage"
+    },
+    {
+      "type": "plug",
+      "name": "Prise",
+      "summary": "Une prise commandée, avec la puissance de l'appareil branché dessus.",
+      "family": "eclairage"
+    },
+    {
+      "type": "group-plug",
+      "name": "Groupe de prises",
+      "summary": "Plusieurs prises réunies, pour les commander ensemble ou une par une.",
+      "family": "eclairage"
+    },
+    {
+      "type": "shutter",
+      "name": "Volet",
+      "summary": "Un volet roulant ou un store, avec sa position et ses lamelles s'il en a.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "group-shutter",
+      "name": "Groupe de volets",
+      "summary": "Plusieurs volets réunis, pour les ouvrir ou les fermer d'un geste.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "door",
+      "name": "Porte",
+      "summary": "Le contact d'une porte : ouverte ou fermée, et depuis quand.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "group-door",
+      "name": "Groupe de portes",
+      "summary": "Plusieurs portes en un seul widget : combien sont ouvertes, et lesquelles.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "window",
+      "name": "Fenêtre",
+      "summary": "Le contact d'une fenêtre : ouverte ou fermée, et depuis quand.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "group-window",
+      "name": "Groupe de fenêtres",
+      "summary": "Plusieurs fenêtres en un seul widget : combien sont ouvertes, et lesquelles.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "garage",
+      "name": "Porte de garage",
+      "summary": "Une porte de garage, avec une commande par sens ou une seule commande à impulsion.",
+      "family": "ouvrants",
+      "since": "2.0.0"
+    },
+    {
+      "type": "frontgate",
+      "name": "Portail coulissant",
+      "summary": "Un portail coulissant, avec une ouverture partielle pour les piétons s'il en a une.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "thermostat",
+      "name": "Thermostat",
+      "summary": "Un thermostat : température de la pièce, consigne et modes. Compatible avec le plugin Thermostat de Jeedom.",
+      "family": "climat"
+    },
+    {
+      "type": "air-con",
+      "name": "Climatiseur",
+      "summary": "Un climatiseur : marche, consigne, modes, ventilation et oscillation.",
+      "family": "climat"
+    },
+    {
+      "type": "fan",
+      "name": "Ventilation",
+      "summary": "Un ventilateur, une VMC, une hotte ou un purificateur : marche, vitesses, oscillation et modes.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "water-heater",
+      "name": "Chauffe-eau",
+      "summary": "Un chauffe-eau ou un ballon : température, eau chaude disponible, consigne, modes et consommation.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "humidifier",
+      "name": "Humidificateur",
+      "summary": "Un humidificateur ou un déshumidificateur : humidité, consigne, réservoir et modes.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "valve",
+      "name": "Vanne / arrosage",
+      "summary": "Une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "temperature",
+      "name": "Température",
+      "summary": "Une température, avec sa courbe des dernières 24 heures et ses extrêmes du jour.",
+      "family": "capteurs"
+    },
+    {
+      "type": "humidity",
+      "name": "Humidité",
+      "summary": "Un taux d'humidité, avec sa courbe des dernières 24 heures et ses extrêmes du jour.",
+      "family": "capteurs"
+    },
+    {
+      "type": "air-quality",
+      "name": "Qualité de l'air",
+      "summary": "La qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, monoxyde de carbone ou indice.",
+      "family": "capteurs",
+      "since": "2.0.0"
+    },
+    {
+      "type": "brightness",
+      "name": "Luminosité",
+      "summary": "Une luminosité en lux, avec sa courbe des dernières 24 heures et ses extrêmes du jour.",
+      "family": "capteurs"
+    },
+    {
+      "type": "energy",
+      "name": "Énergie",
+      "summary": "D'où vient l'électricité et où elle va : panneaux solaires, batterie, réseau et maison.",
+      "family": "energie",
+      "since": "2.0.0"
+    },
+    {
+      "type": "tempo",
+      "name": "Tarif Tempo",
+      "summary": "Le tarif Tempo d'EDF : couleur du jour et du lendemain, heures creuses et jours restants.",
+      "family": "energie",
+      "since": "2.0.0"
+    },
+    {
+      "type": "power",
+      "name": "Puissance",
+      "summary": "Une puissance en watts, avec sa courbe des dernières 24 heures et ses extrêmes du jour.",
+      "family": "energie"
+    },
+    {
+      "type": "alarm",
+      "name": "Alarme",
+      "summary": "Une alarme : armer, désarmer, choisir un mode, et voir si elle est déclenchée.",
+      "family": "securite"
+    },
+    {
+      "type": "group-alarm",
+      "name": "Groupe d'alarmes",
+      "summary": "Plusieurs alarmes réunies, pour les armer ou les désarmer ensemble.",
+      "family": "securite"
+    },
+    {
+      "type": "lock",
+      "name": "Serrure",
+      "summary": "Une serrure connectée, avec l'état de la porte, la batterie et la dernière personne passée.",
+      "family": "securite",
+      "since": "2.0.0"
+    },
+    {
+      "type": "siren",
+      "name": "Sirène",
+      "summary": "Une sirène : voir si elle sonne, l'arrêter, la déclencher ou la tester.",
+      "family": "securite",
+      "since": "2.0.0"
+    },
+    {
+      "type": "pir",
+      "name": "PIR",
+      "summary": "Un capteur de mouvement : au repos ou en alerte, et depuis quand.",
+      "family": "securite"
+    },
+    {
+      "type": "group-pir",
+      "name": "Groupe de PIR",
+      "summary": "Plusieurs capteurs de mouvement en un seul widget : combien sont en alerte, et lesquels.",
+      "family": "securite"
+    },
+    {
+      "type": "presence",
+      "name": "Présence",
+      "summary": "Qui est à la maison, et où sont les autres.",
+      "family": "securite",
+      "since": "2.0.0"
+    },
+    {
+      "type": "camera",
+      "name": "Caméra",
+      "summary": "Une caméra en direct : vidéo, son, enregistrement, orientation et micro.",
+      "family": "multimedia"
+    },
+    {
+      "type": "frigate",
+      "name": "Caméra Frigate",
+      "summary": "Une caméra gérée par Frigate : le direct, et l'historique de ce qu'elle a détecté.",
+      "family": "multimedia"
+    },
+    {
+      "type": "media-player",
+      "name": "Lecteur multimedia",
+      "summary": "Une enceinte, un ampli ou un lecteur : ce qui est joué, la pochette, la lecture et le volume.",
+      "family": "multimedia"
+    },
+    {
+      "type": "tv-remote",
+      "name": "Télécommande",
+      "summary": "La télécommande d'un téléviseur ou d'une box : navigation, volume, chaînes, lecture et sources.",
+      "family": "multimedia",
+      "since": "2.0.0"
+    },
+    {
+      "type": "image",
+      "name": "Image",
+      "summary": "Une image : fichier de Jeedom, adresse web, ou image donnée par une commande.",
+      "family": "multimedia"
+    },
+    {
+      "type": "webview",
+      "name": "Web View",
+      "summary": "Une page web dans l'application : un design ou le dashboard de Jeedom, ou n'importe quel site.",
+      "family": "multimedia"
+    },
+    {
+      "type": "scenario",
+      "name": "Scénario",
+      "summary": "Un scénario Jeedom : le lancer, et savoir quand il a tourné pour la dernière fois.",
+      "family": "quotidien"
+    },
+    {
+      "type": "mode",
+      "name": "Mode",
+      "summary": "Le mode en cours (Jour, Nuit, Vacances...) et un bouton par mode, par exemple avec le plugin Mode.",
+      "family": "quotidien"
+    },
+    {
+      "type": "weather",
+      "name": "Météo",
+      "summary": "La météo du moment et les prévisions des quatre prochains jours, à partir de votre plugin météo.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "calendar",
+      "name": "Agenda",
+      "summary": "Les événements d'un ou plusieurs agendas du plugin Agenda, à consulter et à modifier.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "robot",
+      "name": "Robot",
+      "summary": "Un robot aspirateur ou tondeuse : état, batterie, démarrage, retour à la base, pièces et programmes.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "timer",
+      "name": "Minuteur",
+      "summary": "Un minuteur de Jeedom ou d'un appareil : temps restant, pause, reprise et durées toutes prêtes.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "counter",
+      "name": "Compteur",
+      "summary": "Tout ce qui se compte : ajouter, enlever, remettre à zéro, et suivre un objectif.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "appLauncher",
+      "name": "Lanceur d'application",
+      "summary": "Un raccourci vers une autre application de votre téléphone Android.",
+      "family": "quotidien"
+    },
+    {
+      "type": "room",
+      "name": "Résumé de pièce",
+      "summary": "Les résumés Jeedom d'une pièce ou de toute la maison : lumières allumées, température, volets ouverts...",
+      "family": "synthese"
+    },
+    {
+      "type": "widgets-summary",
+      "name": "Résumé",
+      "summary": "Plusieurs widgets sur une seule carte, sous forme de petites icônes avec leur état.",
+      "family": "synthese"
+    },
+    {
+      "type": "favorites",
+      "name": "Favoris",
+      "summary": "Vos widgets préférés, en vignettes sur une seule carte.",
+      "family": "synthese"
+    },
+    {
+      "type": "history",
+      "name": "Historique",
+      "summary": "La courbe d'une commande historisée, avec ses statistiques et ses valeurs.",
+      "family": "synthese"
+    },
+    {
+      "type": "group-history",
+      "name": "Groupe d'historiques",
+      "summary": "Plusieurs courbes sur un même graphique, pour les comparer.",
+      "family": "synthese"
+    },
+    {
+      "type": "geoloc",
+      "name": "Géolocalisation",
+      "summary": "La position d'un téléphone, d'une voiture ou d'un traceur sur une carte.",
+      "family": "synthese"
+    },
+    {
+      "type": "group-geoloc",
+      "name": "Groupe de géolocalisation",
+      "summary": "Plusieurs positions sur une même carte : toute la famille d'un coup d'œil.",
+      "family": "synthese"
+    },
+    {
+      "type": "generic-switch",
+      "name": "Générique switch",
+      "summary": "Tout ce qui a une commande pour allumer, une pour éteindre et un état.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-slider",
+      "name": "Générique slider",
+      "summary": "Tout ce qui se règle avec un curseur, ou une heure à choisir.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-action-other",
+      "name": "Générique actions",
+      "summary": "Un ou plusieurs boutons, un par commande Jeedom.",
+      "family": "generiques"
+    },
+    {
+      "type": "choices-list",
+      "name": "Liste de choix",
+      "summary": "Une commande de type liste : le choix en cours, et les autres à portée de doigt.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-info-numeric",
+      "name": "Générique numérique",
+      "summary": "N'importe quel nombre : niveau, débit, pression, consommation...",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-info-binary",
+      "name": "Générique binaire",
+      "summary": "N'importe quel état en 0 ou 1, avec vos propres textes.",
+      "family": "generiques"
+    },
+    {
+      "type": "group-generic-info-binary",
+      "name": "Groupe de génériques binaires",
+      "summary": "Plusieurs états en 0 ou 1 en un seul widget : combien sont actifs, et lesquels.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-info-string",
+      "name": "Générique texte",
+      "summary": "N'importe quel texte donné par Jeedom.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-message",
+      "name": "Générique message",
+      "summary": "Un champ pour écrire un message et l'envoyer à une commande : annonce vocale, SMS, notification...",
+      "family": "generiques"
+    },
+    {
+      "type": "event",
+      "name": "Evénement",
+      "summary": "Un champ pour changer vous-même la valeur d'une commande info.",
+      "family": "generiques"
+    }
+  ]
+}

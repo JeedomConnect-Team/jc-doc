@@ -28,5 +28,5 @@ La période affichée à l'ouverture se choisit dans `Préférences` → `Histor
 - **Table** : la liste des valeurs avec leur date.
 
 :::tip
-Pour garder un graphique visible sur une page, ou comparer plusieurs courbes, utilisez les widgets [Historique](/docs/documentation/plugin/types/widgets/history) et [Groupe d'historiques](/docs/documentation/plugin/types/widgets/group-history).
+Pour garder un graphique visible sur une page, ou comparer plusieurs courbes, utilisez les widgets [Historique](/docs/documentation/widgets/types/history) et [Groupe d'historiques](/docs/documentation/widgets/types/group-history).
 :::

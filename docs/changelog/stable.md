@@ -21,7 +21,7 @@ Plugin et application : mettez à jour les deux.
 
 **Nouveau : widgets dynamiques**
 
-- Un nouveau style de widgets : toucher un widget ouvre une grande vue avec toutes ses commandes, glisser dessus règle l'intensité d'une lampe ou la position d'un volet, toucher son icône allume ou éteint. C'est le nouveau style par défaut : une présentation s'affiche après la mise à jour, et vous pouvez garder ou retrouver le style Classique à tout moment dans Préférences → Thème et interface → Apparence des widgets ([plus d'infos](/docs/documentation/app/preferences/interface/widgetStyle))
+- Un nouveau style de widgets : toucher un widget ouvre une grande vue avec toutes ses commandes, glisser dessus règle l'intensité d'une lampe ou la position d'un volet, toucher son icône allume ou éteint. C'est le nouveau style par défaut : une présentation s'affiche après la mise à jour, et vous pouvez garder ou retrouver le style Classique à tout moment dans Préférences → Thème et interface → Apparence des widgets ([plus d'infos](/docs/documentation/widgets/apparence))
 - Couleurs par famille de widgets (éclairage, chauffage, ouvrants...) : trois palettes, ou votre propre couleur pour une famille ou un seul widget
 - Pages Pièces, Scénarios, Batteries, Santé, Plugins, Messages, Timeline et détails d'un widget redessinées pour ce style. Les pages [Batteries](/docs/documentation/app/pages/batteries), [Santé](/docs/documentation/app/pages/health) et [Plugins](/docs/documentation/app/pages/plugins) montrent d'abord ce qui est à surveiller ou à mettre à jour, et la page [Messages](/docs/documentation/app/pages/messages) range les messages par jour, avec un filtre par plugin. La page [Timeline](/docs/documentation/app/pages/timeline) montre l'activité des dernières 24 heures et reprend l'icône et l'état de vos widgets
 - Une commande avec confirmation s'envoie en glissant un curseur, à la place de la fenêtre OK / Annuler
@@ -40,29 +40,29 @@ Plugin et application : mettez à jour les deux.
 
 **17 nouveaux widgets**
 
-- [Serrure](/docs/documentation/plugin/types/widgets/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
-- [Porte de garage](/docs/documentation/plugin/types/widgets/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
-- [Sirène](/docs/documentation/plugin/types/widgets/siren) : déclencher, arrêter, tester, avec la batterie. Toucher son icône l'arrête, mais ne la déclenche jamais
-- [Météo](/docs/documentation/plugin/types/widgets/weather) : température, conditions, humidité, vent, pluie, soleil et prévisions des 4 prochains jours. Dans le plugin, « Création automatique » remplit le widget depuis votre équipement météo grâce aux types génériques
-- [Énergie](/docs/documentation/plugin/types/widgets/energy) : d'où vient et où va l'électricité entre les panneaux solaires, la batterie, le réseau et la maison, avec le bilan du jour (production, soutirage, injection, autoconsommation, autonomie). Fonctionne aussi avec un compteur seul
-- [Tarif Tempo](/docs/documentation/plugin/types/widgets/tempo) : la couleur du jour et celle de demain (bleu, blanc, rouge), les heures creuses ou pleines en cours et les jours restants de la saison, à partir des plugins Rte Ecowatt Tempo ou EDF Tempo, ou de votre Linky
-- [Qualité de l'air](/docs/documentation/plugin/types/widgets/air-quality) : CO2, particules, COV, CO et indice ATMO ou AQI, chacun sur son échelle de couleurs, avec le niveau de la plus mauvaise mesure
-- [Ventilation](/docs/documentation/plugin/types/widgets/fan) : ventilateur ou VMC, avec les vitesses, l'oscillation et les modes
-- [Chauffe-eau](/docs/documentation/plugin/types/widgets/water-heater) : température, consigne, eau chaude disponible, modes et consommation
-- [Humidificateur](/docs/documentation/plugin/types/widgets/humidifier) ou déshumidificateur : humidité, consigne, réservoir à remplir ou à vider, modes
-- [Vanne / arrosage](/docs/documentation/plugin/types/widgets/valve) : ouvrir, fermer, ouvrir pendant une durée, avec le débit, le volume et l'humidité du sol
-- [Présence](/docs/documentation/plugin/types/widgets/presence) : qui est à la maison, avec la photo ou les initiales de chacun et le lieu des absents
-- [Minuteur](/docs/documentation/plugin/types/widgets/timer) : temps restant qui défile, démarrer, mettre en pause, reprendre, annuler
-- [Compteur](/docs/documentation/plugin/types/widgets/counter) : ajouter, enlever, remettre à zéro, avec un objectif
-- [Télécommande](/docs/documentation/plugin/types/widgets/tv-remote) : navigation, volume, chaînes, lecture, clavier numérique et raccourcis
-- [Agenda](/docs/documentation/plugin/types/widgets/calendar) : les événements du plugin Agenda de Jeedom, avec plusieurs agendas dans un même widget, et une page complète : planning, jour, 3 jours, semaine, mois et détail de chaque événement. Les administrateurs peuvent y ajouter, modifier et supprimer des événements
-- [Robot](/docs/documentation/plugin/types/widgets/robot) aspirateur ou tondeuse : état, batterie, démarrer, mettre en pause, renvoyer à la base, localiser, pièces, programmes et modes, avec le robot qui se déplace dans la grande vue
+- [Serrure](/docs/documentation/widgets/types/lock) : verrouiller, déverrouiller, ouvrir la porte si la serrure le permet, avec l'état de la porte, la batterie et le dernier utilisateur
+- [Porte de garage](/docs/documentation/widgets/types/garage) : ouvrir, arrêter, fermer, ou une seule commande à impulsion, avec l'ouverture ou la fermeture en cours
+- [Sirène](/docs/documentation/widgets/types/siren) : déclencher, arrêter, tester, avec la batterie. Toucher son icône l'arrête, mais ne la déclenche jamais
+- [Météo](/docs/documentation/widgets/types/weather) : température, conditions, humidité, vent, pluie, soleil et prévisions des 4 prochains jours. Dans le plugin, « Création automatique » remplit le widget depuis votre équipement météo grâce aux types génériques
+- [Énergie](/docs/documentation/widgets/types/energy) : d'où vient et où va l'électricité entre les panneaux solaires, la batterie, le réseau et la maison, avec le bilan du jour (production, soutirage, injection, autoconsommation, autonomie). Fonctionne aussi avec un compteur seul
+- [Tarif Tempo](/docs/documentation/widgets/types/tempo) : la couleur du jour et celle de demain (bleu, blanc, rouge), les heures creuses ou pleines en cours et les jours restants de la saison, à partir des plugins Rte Ecowatt Tempo ou EDF Tempo, ou de votre Linky
+- [Qualité de l'air](/docs/documentation/widgets/types/air-quality) : CO2, particules, COV, CO et indice ATMO ou AQI, chacun sur son échelle de couleurs, avec le niveau de la plus mauvaise mesure
+- [Ventilation](/docs/documentation/widgets/types/fan) : ventilateur ou VMC, avec les vitesses, l'oscillation et les modes
+- [Chauffe-eau](/docs/documentation/widgets/types/water-heater) : température, consigne, eau chaude disponible, modes et consommation
+- [Humidificateur](/docs/documentation/widgets/types/humidifier) ou déshumidificateur : humidité, consigne, réservoir à remplir ou à vider, modes
+- [Vanne / arrosage](/docs/documentation/widgets/types/valve) : ouvrir, fermer, ouvrir pendant une durée, avec le débit, le volume et l'humidité du sol
+- [Présence](/docs/documentation/widgets/types/presence) : qui est à la maison, avec la photo ou les initiales de chacun et le lieu des absents
+- [Minuteur](/docs/documentation/widgets/types/timer) : temps restant qui défile, démarrer, mettre en pause, reprendre, annuler
+- [Compteur](/docs/documentation/widgets/types/counter) : ajouter, enlever, remettre à zéro, avec un objectif
+- [Télécommande](/docs/documentation/widgets/types/tv-remote) : navigation, volume, chaînes, lecture, clavier numérique et raccourcis
+- [Agenda](/docs/documentation/widgets/types/calendar) : les événements du plugin Agenda de Jeedom, avec plusieurs agendas dans un même widget, et une page complète : planning, jour, 3 jours, semaine, mois et détail de chaque événement. Les administrateurs peuvent y ajouter, modifier et supprimer des événements
+- [Robot](/docs/documentation/widgets/types/robot) aspirateur ou tondeuse : état, batterie, démarrer, mettre en pause, renvoyer à la base, localiser, pièces, programmes et modes, avec le robot qui se déplace dans la grande vue
 - Aussi disponibles dans la voiture et les contrôles d'appareils Android (pour la sirène : l'arrêt seulement ; pour la météo : la température et les conditions actuelles ; pour l'énergie : les puissances du moment ; pour Tempo : les couleurs et la période en cours ; pour la ventilation, le chauffe-eau, l'humidificateur, la vanne et la télécommande : marche / arrêt seulement ; pour le robot : démarrer et retour à la base ; pour la qualité de l'air, la présence, le minuteur et le compteur : affichage seul ; pour l'agenda : l'événement en cours ou le prochain). Serrure et porte de garage sont aussi proposées dans les tuiles des réglages rapides
 - Un téléphone resté sur une version plus ancienne de l'application affiche ces widgets comme un interrupteur (serrure, sirène), un portail (porte de garage), une température (météo), une puissance (énergie), un texte (Tempo, agenda, robot) ou, pour les autres, un interrupteur ou une simple valeur
 
 **Volet : store à lamelles**
 
-- Le widget [Volet](/docs/documentation/plugin/types/widgets/shutter#store-à-lamelles) peut aussi régler l'inclinaison des lamelles d'un store : au curseur, ou avec deux boutons ouvrir / fermer
+- Le widget [Volet](/docs/documentation/widgets/types/shutter#store-à-lamelles) peut aussi régler l'inclinaison des lamelles d'un store : au curseur, ou avec deux boutons ouvrir / fermer
 
 **Affichage**
 
@@ -211,9 +211,9 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 
 **Caméras et Frigate**
 
-- Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](/docs/documentation/plugin/types/widgets/frigate#enregistrement-a-la-demande))
-- Widget Caméra : audio bidirectionnel (micro) avec le flux vidéo optimisé (go2rtc), merci à mael-chouteau ([plus d'infos](/docs/documentation/plugin/types/widgets/camera#audio-bidirectionnel))
-- Widgets Caméra et Frigate : le port de go2rtc (`1984` par défaut) se règle dans la configuration du plugin, pour les installations où un autre programme l'utilise déjà (go2rtc de Frigate ou de Home Assistant sur la même machine). Ce conflit, signalé maintenant par un message du plugin, donnait environ 30 secondes de chargement puis le snapshot à la place de la vidéo ([plus d'infos](/docs/documentation/plugin/types/widgets/frigate#flux-vidéo))
+- Widget Frigate : enregistrement à la demande, bouton démarrer / arrêter et point rouge clignotant sur l'image pendant l'enregistrement, sur tous les appareils connectés ([documentation](/docs/documentation/widgets/types/frigate#enregistrement-a-la-demande))
+- Widget Caméra : audio bidirectionnel (micro) avec le flux vidéo optimisé (go2rtc), merci à mael-chouteau ([plus d'infos](/docs/documentation/widgets/types/camera#audio-bidirectionnel))
+- Widgets Caméra et Frigate : le port de go2rtc (`1984` par défaut) se règle dans la configuration du plugin, pour les installations où un autre programme l'utilise déjà (go2rtc de Frigate ou de Home Assistant sur la même machine). Ce conflit, signalé maintenant par un message du plugin, donnait environ 30 secondes de chargement puis le snapshot à la place de la vidéo ([plus d'infos](/docs/documentation/widgets/types/frigate#flux-vidéo))
 - go2rtc du plugin : son serveur RTSP, inutilisé, est désactivé (il prenait le port `8554` du restream de Frigate), et l'arrêt de go2rtc n'arrête plus un autre go2rtc de la machine
 
 **Géolocalisation**
@@ -236,8 +236,8 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - Performances : application plus fluide et moins gourmande (enregistrement des données, affichage des widgets, page Scénarios plus rapide à ouvrir, mémoire), historiques téléchargés une seule fois puis seulement complétés, historiques en arrière-plan des widgets allégés
 - Websocket ou polling activé / désactivé dans le plugin : l'application s'en aperçoit et se reconnecte avec le bon type de connexion
 - Erreurs de l'application envoyées dans le log du plugin : elles indiquent maintenant la page affichée, la version de l'application et l'endroit de l'erreur, pour pouvoir les corriger
-- Plugin : les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d'une commande, confirmation de suppression d'un équipement, graphe des liens), pour les commandes, scénarios et équipements qu'ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat ([plus d'infos](/docs/documentation/plugin/types/widgets/#utilise-par))
-- Plugin : nouvel outil « Remplacer des commandes » (Plus d'options) qui remplace un équipement ou des commandes dans tous les widgets et leurs personnalisations, ce que l'outil « Remplacer » de Jeedom ne fait pas. Il retrouve aussi les commandes supprimées encore utilisées par des widgets ([documentation](/docs/documentation/plugin/types/widgets/#remplacer))
+- Plugin : les widgets Jeedom Connect apparaissent dans les listes « Utilisé par » de Jeedom (configuration avancée d'une commande, confirmation de suppression d'un équipement, graphe des liens), pour les commandes, scénarios et équipements qu'ils utilisent. Le lien ouvre directement le widget dans le plugin. Merci à dcat ([plus d'infos](/docs/documentation/widgets/commandes-jeedom#utilise-par))
+- Plugin : nouvel outil « Remplacer des commandes » (Plus d'options) qui remplace un équipement ou des commandes dans tous les widgets et leurs personnalisations, ce que l'outil « Remplacer » de Jeedom ne fait pas. Il retrouve aussi les commandes supprimées encore utilisées par des widgets ([documentation](/docs/documentation/widgets/commandes-jeedom#remplacer))
 - Widget Webview : le tirer pour rafraîchir (Android) ne recharge plus la page quand on remonte dans une page qui défile dans un bloc interne (designs Jeedom, Home Assistant, Grafana...)
 - Abonnement : une erreur de vérification n'est plus affichée comme « aucun abonnement », et un abonnement expiré n'apparaît plus comme actif
 - Historiques : libellés des jours alignés avec les barres
@@ -271,7 +271,7 @@ Plugin et application : mettez à jour les deux.
 
 **Caméras et Frigate**
 
-- Nouveau widget **Caméra Frigate** : direct, historique des événements avec filtres et timeline, lecture et téléchargement des clips et snapshots ([plus d'infos](/docs/documentation/plugin/types/widgets/frigate))
+- Nouveau widget **Caméra Frigate** : direct, historique des événements avec filtres et timeline, lecture et téléchargement des clips et snapshots ([plus d'infos](/docs/documentation/widgets/types/frigate))
 - **Audio bidirectionnel** : parlez depuis le micro du téléphone vers le haut-parleur de la caméra (caméras compatibles, via Frigate)
 - **Accès aux caméras depuis l'extérieur du réseau local**, sans configuration réseau ([plus d'infos](/docs/documentation/integration/cameraTurn))
 - Bouton son sur les widgets caméra, avec une option pour démarrer le son automatiquement

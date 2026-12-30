@@ -18,7 +18,7 @@ Cette page demande l'option **Accès scénarios** dans les [paramètres de l'éq
 - **Voir un scénario** : touchez le reste de sa carte. La grande vue indique son état et son dernier lancement, avec un grand bouton pour le lancer ou l'arrêter.
 - **Cartes ou vignettes** : le bouton de la barre du haut change la taille d'affichage.
 
-En style [Classique](/docs/documentation/app/preferences/interface/widgetStyle), les groupes sont des volets à déplier et les scénarios ont l'apparence des widgets classiques.
+En style [Classique](/docs/documentation/widgets/apparence), les groupes sont des volets à déplier et les scénarios ont l'apparence des widgets classiques.
 
 ## Désactiver un scénario ou lire ses logs
 
@@ -32,5 +32,5 @@ La partie **Réglages** contient :
 - **Logs d'exécution**, pour ouvrir son [log](/docs/documentation/app/pages/logs).
 
 :::tip
-Pour garder un scénario à portée de main sur une page, créez un widget [Scénario](/docs/documentation/plugin/types/widgets/scenario). Pour le lancer à une heure choisie, utilisez une [programmation](/docs/documentation/integration/programmation).
+Pour garder un scénario à portée de main sur une page, créez un widget [Scénario](/docs/documentation/widgets/types/scenario). Pour le lancer à une heure choisie, utilisez une [programmation](/docs/documentation/integration/programmation).
 :::

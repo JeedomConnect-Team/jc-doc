@@ -7,20 +7,20 @@ import styles from './showcase.module.css';
 
 const FORUM = 'https://community.jeedom.com/t/montrez-vos-creations-sur-lappli/58184';
 const PREFS = '/docs/documentation/app/preferences';
-const WIDGETS = '/docs/documentation/plugin/types/widgets';
+const WIDGETS = '/docs/documentation/widgets/types';
 
 const PHONES = [
   ['night', 'Nuit étoilée', <>Des vignettes, une image de fond et des <Link to={`${PREFS}/interface/theme`}>tuiles transparentes</Link>.</>],
   ['lagoon', 'Lagon', <>La piscine sur une seule page, avec des <Link to={`${PREFS}/interface/theme`}>tuiles très arrondies</Link>.</>],
   ['energy', 'Énergie', <>Thème sombre et accent doré autour du widget <Link to={`${WIDGETS}/energy`}>Énergie</Link>.</>],
-  ['pastel', 'Chambre d\'enfant', <>Palette de <Link to={`${PREFS}/interface/widgetStyle`}>couleurs douces</Link> sur un fond pastel.</>],
+  ['pastel', 'Chambre d\'enfant', <>Palette de <Link to={`/docs/documentation/widgets/apparence`}>couleurs douces</Link> sur un fond pastel.</>],
   ['cinema', 'Soirée cinéma', <>Un <Link to="/docs/documentation/app/interface/backgroundPicker">dégradé</Link> violet, la télécommande et la lumière tamisée.</>],
   ['kitchen', 'Cuisine', <>Minuteurs, électroménager et tons chauds, <Link to={`${WIDGETS}/timer`}>compte à rebours</Link> compris.</>],
-  ['classic', 'Style classique', <>Les images et les curseurs de toujours, avec le <Link to={`${PREFS}/interface/widgetStyle`}>style Classique</Link>.</>],
+  ['classic', 'Style classique', <>Les images et les curseurs de toujours, avec le <Link to={`/docs/documentation/widgets/apparence`}>style Classique</Link>.</>],
   ['winter', 'Noël', <>Un fond pour les fêtes et ses <Link to={`${PREFS}/interface/pref-background`}>flocons animés</Link>.</>],
   ['family', 'Famille', <>Qui est là, l'<Link to={`${WIDGETS}/calendar`}>agenda</Link> du jour et la voiture sur la carte.</>],
   ['security', 'Sécurité', <>La <Link to={`${WIDGETS}/camera`}>caméra</Link>, l'alarme et les serrures, en vert sur fond noir.</>],
-  ['mono', 'Monochrome', <>Une <Link to={`${PREFS}/interface/widgetStyle`}>palette unie</Link>, des angles droits et rien de trop.</>],
+  ['mono', 'Monochrome', <>Une <Link to={`/docs/documentation/widgets/apparence`}>palette unie</Link>, des angles droits et rien de trop.</>],
   ['forest', 'Jardin', <>Tondeuse, arrosage et <Link to={`${WIDGETS}/air-quality`}>qualité de l'air</Link> dans la brume du matin.</>],
 ];
 
@@ -117,7 +117,7 @@ export default function Showcase() {
               <h2>Grandes vues</h2>
               <p className={styles.intro}>
                 Un appui sur un widget, et toutes ses commandes sont là.{' '}
-                <Link to={`${PREFS}/interface/widgetStyle`}>Découvrir le style Dynamique</Link>
+                <Link to={`/docs/documentation/widgets/apparence`}>Découvrir le style Dynamique</Link>
               </p>
               <div className={styles.views}>
                 {VIEWS.map(([name, height, alt]) => <Shot key={name} name={`view-${name}`} width={720} height={height} alt={alt} />)}

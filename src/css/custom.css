@@ -75,3 +75,30 @@
   display: block;
   margin: 0 auto;
 }
+
+/* Rubrique Widgets : tableaux sans quadrillage */
+[class*='docs-doc-id-documentation/widgets'] .markdown table {
+  border-collapse: collapse;
+}
+
+[class*='docs-doc-id-documentation/widgets'] .markdown table :is(tr, th, td) {
+  border: 0;
+  background: none;
+}
+
+[class*='docs-doc-id-documentation/widgets'] .markdown table tr {
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+[class*='docs-doc-id-documentation/widgets'] .markdown table thead tr {
+  border-bottom-width: 2px;
+}
+
+[class*='docs-doc-id-documentation/widgets'] .markdown table th {
+  text-align: left;
+}
+
+[class*='docs-doc-id-documentation/widgets'] .markdown table :is(th, td) {
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}

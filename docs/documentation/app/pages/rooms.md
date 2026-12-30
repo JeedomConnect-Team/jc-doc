@@ -17,7 +17,7 @@ Le premier onglet montre le résumé global de Jeedom, puis une carte par pièce
 - **Tout éteindre / Tout allumer** agit sur toutes les lumières de la pièce, **Tout fermer / Tout ouvrir** sur tous ses volets. Les prises et les portails ne sont jamais concernés. Si l'une des commandes demande une confirmation, un curseur à glisser remplace les boutons.
 - **Les widgets** sont ensuite rangés par famille : éclairage, ouvrants, climat, prises et interrupteurs, sécurité...
 
-En style [Classique](/docs/documentation/app/preferences/interface/widgetStyle), le premier onglet ne montre que les résumés de Jeedom, et les widgets d'une pièce ne sont pas rangés par famille.
+En style [Classique](/docs/documentation/widgets/apparence), le premier onglet ne montre que les résumés de Jeedom, et les widgets d'une pièce ne sont pas rangés par famille.
 
 ## Choisir les pièces et les résumés
 

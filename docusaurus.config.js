@@ -2,6 +2,18 @@
 // Note: type annotations allow type checking and IDEs autocompletion
 
 import { themes as prismThemes } from 'prism-react-renderer';
+import { widgets } from './src/data/widgets.json';
+
+// Adresses d'avant la rubrique Widgets. L'application et le plugin déjà installés ouvrent
+// plugin/types/widgets/<type>, plugin/types/widgets et plugin/types/composants : à garder.
+const DOCS = '/docs/documentation';
+const redirects = [
+  ...widgets.map(({ type }) => ({ from: `${DOCS}/plugin/types/widgets/${type}`, to: `${DOCS}/widgets/types/${type}` })),
+  { from: [`${DOCS}/plugin/types/widgets`, `${DOCS}/plugin/types/types`], to: `${DOCS}/widgets` },
+  { from: `${DOCS}/plugin/types/composants`, to: `${DOCS}/widgets/composants` },
+  { from: `${DOCS}/app/preferences/interface/widgetStyle`, to: `${DOCS}/widgets/apparence` },
+  { from: `${DOCS}/app/preferences/menusWidgets/widgets`, to: `${DOCS}/widgets/creer` },
+];
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -35,6 +47,7 @@ const config = {
 
   plugins: [
     require.resolve('docusaurus-plugin-image-zoom'),
+    ['@docusaurus/plugin-client-redirects', { redirects }],
   ],
 
   presets: [

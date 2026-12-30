@@ -11,8 +11,7 @@ L'objectif est de vous apprendre à :
 - Connecter l'application JeeConnect à cet équipement
 - Créer vos premiers menus (bas et haut)
 - Créer vos premiers widgets et les intégrer à l’équipement
-- Éditer les widgets
-- Personnaliser les widgets
+- Modifier et personnaliser les widgets
 - Modifier la mise en page
 
 ---
@@ -106,11 +105,17 @@ Vous venez de créer deux menus bas (indispensables pour l’affichage) et un me
 
 ### Étape 2 : Créer un widget
 
-1. Depuis la page principale du plugin, cliquez sur **Ajouter un widget**.
-2. Choisissez un type de widget : **Lumière ON/OFF**, **Température**, etc.
+Un [widget](/docs/documentation/widgets) représente quelque chose de votre maison : une lampe, une température, un scénario...
+
+1. Depuis la page principale du plugin, cliquez sur **Ajouter un Widget**.
+2. Choisissez un type : **Lumière On/Off**, **Température**, etc. Le [catalogue](/docs/documentation/widgets/catalogue) les présente tous.
 3. Donnez-lui un nom.
-4. Associez les **commandes Jeedom**.
+4. Associez les **commandes Jeedom**. Celles qui sont marquées d'une étoile sont obligatoires.
 5. Cliquez sur **Sauvegarder**.
+
+:::tip
+**Création automatique** remplit le widget à votre place, à partir des types génériques de vos commandes. Un widget peut aussi être créé dans l'application : voir [Créer un widget](/docs/documentation/widgets/creer).
+:::
 
 ### Étape 3 : Ajouter le widget depuis l’appareil
 
@@ -126,45 +131,24 @@ Si le widget n’apparaît pas tout de suite dans l’application, ouvrez le men
 
 ---
 
-## 4. Éditer les widgets
+## 4. Modifier les widgets
 
-1. Sur l'application mobile, faites un **clic long** sur un widget.
-2. Choisissez **Éditer ce widget**.
-3. Modifiez :
-   - Nom
-   - Icônes
-   - Autres paramètres disponibles
-4. Cliquez sur **Sauvegarder**.
-5. Vérifiez les changements dans le plugin Jeedom.
+Dans l'application, un **appui long** sur un widget ouvre son menu. Il propose deux façons de le modifier :
 
-:::warning[Édition = tous les équipements !]
-Ces modifications s’appliquent **à tous les équipements utilisant ce widget**.  
-Certaines options sont visibles uniquement dans l'application.
-:::
+| | Ce que vous changez | Appareils concernés |
+|---|---|---|
+| **Editer ce widget** | Son nom, son image, ses commandes, ses [réglages](/docs/documentation/widgets/reglages) | **Tous** ceux qui utilisent ce widget |
+| **Personnaliser ce widget** | Son [apparence](/docs/documentation/widgets/apparence#personnaliser) : couleurs, tailles, éléments à masquer | **Celui-ci** seulement |
 
----
-
-## 5. Personnaliser les widgets
-
-1. Dans l'application, faites un **clic long** sur un widget.
-2. Sélectionnez **Personnaliser ce widget**.
-3. Modifiez :
-   - Nom, images, couleurs
-   - Format d’affichage, disposition
-4. Cliquez sur **Sauvegarder**.
+Terminez par **Sauvegarder**.
 
 :::tip
-Pour changer l'apparence de tous les widgets en une fois (style, couleurs), voir [Apparence des widgets](/docs/documentation/app/preferences/interface/widgetStyle).
-:::
-
-:::warning[Personnalisation = 1 équipement !]
-Ces personnalisations sont **spécifiques à l’équipement mobile** sur lequel vous faites ces modifications.  
-L'ensemble de vos autres équipements JC ne sera pas touché par cette personnalisation.
+Pour changer l'apparence de tous les widgets en une fois (style, couleurs), voir [Apparence des widgets](/docs/documentation/widgets/apparence).
 :::
 
 ---
 
-## 6. Modifier la mise en page
+## 5. Modifier la mise en page
 
 :::info
 Par défaut, l'application place les widgets les uns après les autres de façon ordonnée.  
