@@ -32,7 +32,7 @@ Trois autres pages s'ouvrent depuis les précédentes ou depuis un widget : la [
 ## Ouvrir une page plus vite
 
 - **Barre du haut** : ajoutez un bouton pour les pages que vous utilisez souvent, dans `Préférences` → [Barre du haut](/docs/documentation/app/apparence/barre-du-haut#boutons-de-la-barre-du-haut).
-- **Raccourcis** : certaines pages s'ouvrent aussi depuis un [raccourci](/docs/documentation/app/preferences/shortcuts) ou depuis une [notification](/docs/documentation/integration/notifications#les-options-disponibles).
+- **Raccourcis** : certaines pages s'ouvrent aussi depuis un [raccourci](/docs/documentation/app/preferences/shortcuts) ou depuis une [notification](/docs/documentation/integration/notifications/envoyer#options).
 
 ## Les pastilles
 

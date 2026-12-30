@@ -16,7 +16,7 @@ Pour un ordinateur (Windows, macOS, Linux) ou la version APK d'Android, passez p
 
 ## Quelle est la différence entre connexion HTTP, Websocket et Polling ? {#qConnexion}  
 
-Avec Jeedom Connect, il est possible d'établir la connexion entre votre appareil et le plugin de trois façons différentes :
+Avec JeeConnect, il est possible d'établir la connexion entre votre appareil et le plugin de trois façons différentes :
 
 - **Http** : Au lancement de l'application, une connexion Http de type Source Event Server est établie avec le plugin. Cette connexion est persistente mais uni-directionnelle : de Jeedom **vers** votre appareil. Les actions de votre appareil vers Jeedom sont des requêtes Http uniques utilisant le protocole JSON RPC.
 Ce mode de connexion ne necéssite aucune configuration particulière.

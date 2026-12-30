@@ -204,7 +204,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - **Nouveau** : vos widgets favoris sur l'écran de la voiture, avec leur état en temps réel et leurs icônes, rangés par pièce, par type ou selon les menus de l'application ([plus d'infos](/docs/documentation/integration/car))
 - Apple CarPlay sur iPhone
 - Android Auto sur les téléphones Android ; les réglages fins (consigne, intensité, volume, position des volets, curseurs) n'y sont accessibles qu'à l'arrêt
-- **Voitures avec Android intégré** (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone. Connexion en scannant un QR code avec le téléphone (ou manuellement, à l'arrêt), notifications reçues directement par la voiture ([plus d'infos](/docs/documentation/integration/car#voitures-avec-android-intégré))
+- **Voitures avec Android intégré** (Android Automotive OS, « Google intégré ») : une application Jeedom Connect dédiée, installée depuis le Play Store de la voiture et utilisable sans téléphone. Connexion en scannant un QR code avec le téléphone (ou manuellement, à l'arrêt), notifications reçues directement par la voiture ([plus d'infos](/docs/documentation/integration/car/connecter#android-integre))
 - Lumières (marche / arrêt et intensité), prises, portail, volets, scénarios, modes, listes de choix, alarme, thermostat, climatiseur, curseurs, lecteur multimédia et groupes de widgets se pilotent depuis l'écran de la voiture ; les actions protégées par un code n'y sont pas disponibles
 - Réglages dans « Préférences → Voiture » de l'application, ou dans le plugin sur la page de l'équipement (« Voiture → Configurer »)
 - Notifications : nouvelle option « Dans la voiture », dans l'application ou dans le plugin, pour afficher aussi une notification sur l'écran de la voiture
@@ -218,7 +218,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 
 **Géolocalisation**
 
-- Une position ancienne (gardée en cache par le téléphone), reçue dans le désordre ou trop imprécise ne change plus l'état des zones : elle est seulement ajoutée à l'historique. Corrige des sorties de zone fantômes, surtout sur iOS ([plus d'infos](/docs/documentation/integration/geoloc#positions))
+- Une position ancienne (gardée en cache par le téléphone), reçue dans le désordre ou trop imprécise ne change plus l'état des zones : elle est seulement ajoutée à l'historique. Corrige des sorties de zone fantômes, surtout sur iOS ([plus d'infos](/docs/documentation/integration/geoloc/positions))
 - Une position envoyée en retard (sans réseau) met à jour les commandes sans déclencher de changement de zone
 - Les entrées / sorties de zone signalées par le téléphone sont appliquées même quand la position qui les accompagne est imprécise (elles étaient ignorées au-delà de 50 m de précision)
 - Les valeurs sont historisées à leur date réelle, y compris l'activité et la batterie
@@ -230,7 +230,7 @@ Plus de version bêta : toutes les nouveautés arrivent désormais directement d
 - Nouvel écran de connexion : QR code mis en avant, adresse, compte et équipement en trois étapes, code de double authentification dans l'écran, progression de la connexion. Un équipement attaché à un autre appareil est détaché directement pour un administrateur
 - Préférences : nouvelle option « Garder l'écran allumé » (Thème et interface), qui empêche la mise en veille tant que l'application est au premier plan
 - Version APK (GitHub) : un APK par type de processeur, bien plus léger (environ 70 Mo au lieu de 440 Mo, l'APK universel reste disponible), et mise à jour depuis l'application : elle signale les nouvelles versions et les installe après vérification (`Préférences` → `Mises à jour`, recherche automatique désactivable)
-- Version APK (GitHub) : nouvelle option du service « Nombre de pas », qui remonte les pas du jour (lus dans Health Connect) dans une nouvelle commande de l'équipement. Elle sera proposée plus tard dans la version Play Store ([plus d'infos](/docs/documentation/integration/service#steps))
+- Version APK (GitHub) : nouvelle option du service « Nombre de pas », qui remonte les pas du jour (lus dans Health Connect) dans une nouvelle commande de l'équipement. Elle sera proposée plus tard dans la version Play Store ([plus d'infos](/docs/documentation/integration/service/android#steps))
 - Notifications iOS : l'appui long sur un Ask (et l'Apple Watch) propose toujours les réponses de cette notification, et une réponse ne peut plus partir vers un autre Ask
 - Notifications iOS : le nombre de notifications non lues s'affiche sur l'icône de l'application
 - Performances : application plus fluide et moins gourmande (enregistrement des données, affichage des widgets, page Scénarios plus rapide à ouvrir, mémoire), historiques téléchargés une seule fois puis seulement complétés, historiques en arrière-plan des widgets allégés
@@ -284,7 +284,7 @@ Plugin et application : mettez à jour les deux.
 **Autres nouveautés**
 
 - Accès aux widgets Web View depuis l'extérieur du réseau local, via un tunnel automatique ([plus d'infos](/docs/documentation/integration/webviewTunnel)), et pull-to-refresh
-- Notifications : option `gotoPageIdOnTap` pour ouvrir une page en appuyant sur la notification, et options utilisables depuis un bloc code ([plus d'infos](/docs/documentation/integration/notifications#options-denvoi))
+- Notifications : option `gotoPageIdOnTap` pour ouvrir une page en appuyant sur la notification, et options utilisables depuis un bloc code ([plus d'infos](/docs/documentation/integration/notifications/envoyer#options))
 - Composant Bouton : images, arrière-plan sous conditions et texte plus lisible
 - Grilles de widgets : jusqu'à 3 vignettes par ligne
 - Édition des widgets : bouton « Doc » vers la documentation du widget

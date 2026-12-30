@@ -45,7 +45,7 @@ Cette partie est propre à JC et c'est ici que nous pouvons indiquer les premier
 - Configuration de l'équipement : permet d'exporter ou d'importer une configuration, ou de la recopier vers d'autres équipements (`Copier vers`)
 - Appareil enregistré : indique le nom de l'appareil (mobile, tablette, ... ) lié à cet équipement
 - Notification : c'est via ce bouton que l'on configure les notifications de cet équipement : les canaux, les criticités, ...
-- Voiture : choix des favoris et de la navigation affichés dans Android Auto, Apple CarPlay et les voitures avec Android intégré. [Plus de détails](/docs/documentation/integration/car#configuration)
+- Voiture : choix des favoris et de la navigation affichés dans Android Auto, Apple CarPlay et les voitures avec Android intégré. [Plus de détails](/docs/documentation/integration/car/configurer)
 - Accès scénarios : active la page [Scénarios](/docs/documentation/app/pages/scenarios) de l'application
 - Accès à la timeline : active la page [Timeline](/docs/documentation/app/pages/timeline) de l'application
 - Accès Interface web : active la page [Interface web](/docs/documentation/app/pages/webInterface) de l'application

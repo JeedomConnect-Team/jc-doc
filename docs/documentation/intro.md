@@ -65,21 +65,21 @@ Ce sont deux applications distinctes : elles peuvent être installées ensemble 
 |------------------|------------------|---------------|-----|------------|
 | [Notifications Push](/docs/documentation/integration/notifications) | ✅ | ✅ | ✅ | ✅ (2) |
 | [Géolocalisation](/docs/documentation/integration/geoloc) | ✅ | ✅ | ✅ | ✅ |
-| [Service d'arrière-plan](/docs/documentation/integration/service) | ✅ | ✅ |     | ✅ |
+| [Informations et actions de l'appareil](/docs/documentation/integration/service) | ✅ | ✅ |     | ✅ |
 | Alertes critiques iOS |     |     | ✅ |     |
-| Réception/Envoi de SMS |     | ✅ |     |     |
-| [Nombre de pas](/docs/documentation/integration/service#steps) (Health Connect) |     | ✅ |     |     |
+| [Réception/Envoi de SMS](/docs/documentation/integration/service/actions#sms) |     | ✅ |     |     |
+| [Nombre de pas](/docs/documentation/integration/service/android#steps) (Health Connect) |     | ✅ |     |     |
 | [Reconnaissance vocale](/docs/documentation/integration/speechRecognition) | ✅ | ✅ | ✅ | ✅ |
-| [Écoute du mot clé en arrière-plan](/docs/documentation/integration/speechRecognition#fonctionnement-en-arrière-plan) |     | ✅ |     | ✅ (3) |
-| [Détection de visage](/docs/documentation/integration/service#streaming) par la caméra de l'appareil |     | ✅ |     |     |
-| [Diffusion de la caméra de l'appareil](/docs/documentation/integration/service#streaming) (RTSP) |     | ✅ |     |     |
+| [Écoute du mot clé en arrière-plan](/docs/documentation/integration/speechRecognition#mot-cle) |     | ✅ |     | ✅ (3) |
+| [Détection de visage](/docs/documentation/integration/service/camera-tablette) par la caméra de l'appareil |     | ✅ |     |     |
+| [Diffusion de la caméra de l'appareil](/docs/documentation/integration/service/camera-tablette) (RTSP) |     | ✅ |     |     |
 | Écran d'accueil (Launcher) | ✅ | ✅ |     |     |
 | Deep Links | ✅ | ✅ | ✅ | ✅ |
 | Raccourcis d'application | ✅ | ✅ | ✅ | ✅ |
 | Raccourcis de paramètres rapides | ✅ | ✅ |     |     |
 | Contrôles d'appareils par le système | ✅ | ✅ |     |     |
-| [Android Auto](/docs/documentation/integration/car#android-auto) | ✅ |     |     |     |
-| [Apple CarPlay](/docs/documentation/integration/car#apple-carplay) |     |     | ✅ |     |
+| [Android Auto](/docs/documentation/integration/car/connecter#android-auto) | ✅ |     |     |     |
+| [Apple CarPlay](/docs/documentation/integration/car/connecter#carplay) |     |     | ✅ |     |
 | Mise à jour depuis l'application, sans passer par un Store |     | ✅ |     | ✅ |
 
 Sur un ordinateur :
@@ -88,7 +88,7 @@ Sur un ordinateur :
 - (2) les notifications arrivent tant que l'application est ouverte, même fenêtre fermée si elle reste près de l'horloge. Les autres sont affichées à sa prochaine ouverture (7 jours au plus).
 - (3) sous Linux, il faut Debian 13, Ubuntu 24.04, Fedora 39 ou plus récent.
 
-Les [voitures avec Android intégré](/docs/documentation/integration/car#voitures-avec-android-intégré) (*Android Automotive*, « Google intégré ») ont leur propre application Jeedom Connect, à installer depuis le Play Store de la voiture : elle fonctionne sans téléphone.
+Les [voitures avec Android intégré](/docs/documentation/integration/car/connecter#android-integre) (*Android Automotive*, « Google intégré ») ont leur propre application JeeConnect, à installer depuis le Play Store de la voiture : elle fonctionne sans téléphone.
 
 ## Point fort / Point faible
 

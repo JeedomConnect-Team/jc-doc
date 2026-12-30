@@ -15,7 +15,7 @@ Elle réunit les notifications de tous vos Jeedom, si vous en avez [plusieurs](/
 - sa couleur, son icône, son titre, son message et son heure ;
 - ses photos, ses vidéos et ses fichiers ;
 - ses boutons d'action, à toucher comme dans la notification elle-même ;
-- pour une question ([Ask](/docs/documentation/integration/notifications#utilisation-avec-ask)), les réponses proposées. **Autre réponse** permet d'en écrire une, si la question l'accepte. Une fois la question répondue ou expirée, la carte l'indique.
+- pour une question ([Ask](/docs/documentation/integration/notifications/envoyer#ask)), les réponses proposées. **Autre réponse** permet d'en écrire une, si la question l'accepte. Une fois la question répondue ou expirée, la carte l'indique.
 
 L'apparence et le contenu des notifications se règlent dans Jeedom : voir [Notifications](/docs/documentation/integration/notifications).
 

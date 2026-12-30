@@ -1,61 +1,69 @@
 ---
-sidebar_position: 4
+title: Reconnaissance vocale
+description: "Commander Jeedom à la voix, avec un bouton ou un mot clé."
 ---
 
-# Reconnaissance vocale
+Dites « allume le salon » et Jeedom s'en charge. L'écoute se lance de deux façons :
 
-L'application utilise le moteur principal configuré sur votre appareil pour la reconnaissance vocale. Si aucun moteur n'est installé sur votre appareil Android, vous pouvez [installer celui de Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=en).
-Il existe deux méthodes pour activer la reconnaissance :
+- **un appui** sur le micro de la barre du haut ;
+- **un mot clé** à prononcer, sans toucher l'appareil.
 
-- A l'aide du bouton micro de la barre du haut : activez `Afficher l'icône` dans `Préférences` → `Reconnaissance vocale`
-- A l'aide d'un mot clé (hotword) à prononcer
+<Figures>
+  <Figure src="/img/app/prefVoice.png" alt="Les préférences de la reconnaissance vocale" width="300px">La reconnaissance vocale</Figure>
+  <Figure src="/img/app/prefHotword.png" alt="Le choix du mot clé et sa sensibilité" width="300px">Le mot clé</Figure>
+</Figures>
 
-<img src="../../../img/app/prefVoice.png"  width="400" />
+## Mettre en route {#activer}
 
-La carte `Configuration par défaut` décide de ce que devient la phrase reconnue :
+Ouvrez `Préférences` → `Reconnaissance vocale`.
 
-- `Envoyer vers` : vers les Interactions, une Commande ou un Scénario
-- `Réponse` (si la destination est `Interactions`) : sous forme de popup, de synthèse vocale, ou en déclenchant une commande
+<Steps>
 
-## Détection de mot clé (hotword)
+1. Activez **Afficher l'icône** pour avoir le micro dans la barre du haut.
+2. Avec **Envoyer vers**, choisissez ce que devient votre phrase (tableau ci-dessous).
+3. Pour parler sans toucher l'appareil, activez aussi le **[mot clé](#mot-cle)**.
 
-:::info
-La détection de mot clé fonctionne **entièrement hors-ligne, directement sur l'appareil** (moteur [openWakeWord](https://github.com/dscripka/openWakeWord)). Aucun compte, aucune clé d'accès ni aucun service en ligne n'est nécessaire.
+</Steps>
+
+| Envoyer vers | Ce qui se passe |
+|---|---|
+| **Interactions** | Jeedom comprend la phrase avec ses interactions et répond. **Réponse** : dans un pop-up, à voix haute ou dans une commande |
+| **Commande** | La phrase est envoyée à la commande choisie |
+| **Scénario** | Le scénario choisi est lancé avec la phrase |
+
+:::tip Rien n'est compris ?
+Avec **Interactions**, c'est Jeedom qui interprète la phrase. Vérifiez qu'il connaît la demande dans `Outils` → `Interactions`, avec son bouton de test.
 :::
 
-Rendez-vous dans `Préférences` puis `Reconnaissance vocale`. Dans la carte `Hotword` :
+### Qui écoute ? {#moteur}
 
-- `Activation` active ou désactive l'écoute continue du mot clé (l'autorisation d'accès au microphone vous sera demandée si besoin)
-- `Configuration` permet de choisir le mot clé et de régler la sensibilité de détection
+- **Android et iPhone** : le moteur vocal du téléphone. S'il n'y en a pas sur votre appareil Android, installez [celui de Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox).
+- **Ordinateur** : un modèle à télécharger une fois, un par langue, avec **Activer la reconnaissance vocale**. Tout se passe ensuite sur l'ordinateur : votre voix n'en sort jamais.
 
-### Choisir ou personnaliser le mot clé
+## Le mot clé {#mot-cle}
 
-Sur l'écran `Configuration du mot clé` :
+L'application attend un mot, puis écoute votre phrase. Cette détection se fait **entièrement sur l'appareil**, avec le moteur [openWakeWord](https://github.com/dscripka/openWakeWord) : aucun compte, aucun service en ligne.
 
-<img src="../../../img/app/prefHotword.png"  width="400" />
+- **Activation** lance l'écoute. L'autorisation du micro est demandée si besoin.
+- **Configuration** choisit le mot et sa sensibilité.
 
-- Un curseur permet de régler la **sensibilité** (60 % par défaut) : plus elle est élevée, plus la détection est facile à déclencher, au prix d'un risque plus élevé de faux positifs.
-- Trois mots clés sont proposés par défaut : `Hey Jarvis`, `Alexa` et `Computer`. Le mot clé `Alexa` utilise le modèle [openWakeWord](https://github.com/dscripka/openWakeWord) de David Scripka, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).
+Trois mots sont fournis : **Hey Jarvis**, **Alexa** et **Computer**. La **sensibilité** est de 60 % à l'origine : plus haute, le mot est mieux entendu, mais l'application peut se déclencher toute seule.
 
-Vous pouvez également importer votre **propre mot clé personnalisé**, à condition de disposer d'un fichier `.tflite` entraîné avec openWakeWord (via son [notebook d'entraînement](https://github.com/dscripka/openWakeWord/blob/main/notebooks/automatic_model_training.ipynb), qui prend en charge plusieurs langues dont le français). Utilisez le bouton `+` en haut de la carte `Mot clé` pour sélectionner votre fichier : il est copié sur l'appareil et apparait immédiatement dans la liste, sélectionnable comme n'importe quel mot clé natif. Un glissement (swipe) sur un mot clé personnalisé permet de le supprimer ; un bandeau permet d'annuler pendant quelques secondes.
+### Son propre mot {#personnaliser}
 
-### Que se passe-t-il après la détection ?
+Vous pouvez importer un mot entraîné avec openWakeWord, en français par exemple. Il se crée avec son [carnet d'entraînement](https://github.com/dscripka/openWakeWord/blob/main/notebooks/automatic_model_training.ipynb), qui donne un fichier `.tflite`.
 
-Une fois le mot clé détecté, l'application se met à écouter votre phrase puis la transmet à Jeedom selon la `Configuration par défaut` décrite plus haut.
+Touchez **+** en haut de la carte `Mot clé` et choisissez le fichier : le mot rejoint la liste. Pour le supprimer, glissez-le sur le côté ; un bandeau permet d'annuler quelques secondes.
 
-Cette configuration s'applique à tous les mots clés (natifs comme personnalisés) : il n'est plus possible de définir une destination différente par mot clé.
+### Quand l'application n'est pas à l'écran {#fonctionnement-en-arrière-plan}
 
-### Fonctionnement en arrière-plan
+| | Le mot clé est écouté... |
+|---|---|
+| **Android, version APK** | Tout le temps, avec le [service](./service/android.md) activé |
+| **Android, version Play Store** | Application affichée seulement : Google ne permet pas de garder le micro |
+| **iPhone, iPad** | Application affichée seulement : Apple ne permet pas de garder le micro |
+| **Ordinateur** | Tant que l'application est ouverte, même [sans fenêtre](./service/ordinateur.md) |
 
-La détection fonctionne dans les cas suivants :
-
-- Application ouverte et au premier plan
-- ![Android](/img/android.svg) Android **version APK** et [service d'arrière plan](./service.md) activé
-
-:::warning
-L'écoute en arrière-plan ou application fermée n'est disponible que sur la **version APK** d'Android (voir la [différence entre les deux versions Android](../intro.md#features)) : la version du Play Store ne dispose pas des autorisations renforcées nécessaires pour maintenir l'accès au microphone une fois l'application quittée.
-:::
-
-:::note
-Sur iOS, la détection de mot clé s'arrête si l'application est mise en arrière-plan ou fermée, quelle que soit la version : Apple ne permet pas à une application tierce de conserver une écoute continue du microphone une fois quittée.
+:::note Licence
+Le mot `Alexa` utilise un modèle [openWakeWord](https://github.com/dscripka/openWakeWord) de David Scripka, sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr).
 :::

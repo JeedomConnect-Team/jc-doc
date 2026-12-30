@@ -1,52 +1,64 @@
 ---
 id: webviewTunnel
-title: Web View hors LAN (tunnel)
-sidebar_position: 7
+title: Pages web hors LAN
+description: "Ouvrir loin de chez soi les pages web de son réseau local, sans rien configurer."
 ---
 
-Le widget **Web View** permet d'afficher n'importe quelle page web (design, dashboard, ou interface d'un autre service comme Zigbee2MQTT, Frigate, une caméra IP...) directement dans l'application. Lorsque cette page n'est accessible que depuis votre réseau local (champ **URL locale**), JeedomConnect peut créer automatiquement un **tunnel** pour la rendre également accessible hors de votre domicile, sans aucune configuration réseau de votre part (pas de redirection de port, pas de nom de domaine personnel).
+Le widget [Web View](../widgets/types/webview.md) affiche une page web, par exemple Zigbee2MQTT, Frigate ou l'interface d'une caméra. Quand cette page n'existe que sur votre réseau local, le plugin crée un **tunnel** pour qu'elle s'ouvre aussi loin de chez vous : pas de port à ouvrir sur la box, pas de nom de domaine, pas de compte à créer.
 
-:::info
-Cette fonctionnalité est **entièrement automatique et facultative**. Elle se déclenche dès qu'un widget Web View possède une **URL locale** renseignée, et que les champs **URL** et **Commande URL** sont vides. Aucun compte à créer, contrairement au relais TURN caméra.
+## Activer le tunnel {#activer}
+
+Il n'y a rien à activer. Dans le widget Web View :
+
+<Steps>
+
+1. Remplissez **URL locale** avec l'adresse de la page sur votre réseau.
+2. Laissez **URL** et **Commande URL** vides.
+3. Enregistrez.
+
+</Steps>
+
+Le plugin installe et démarre ce qu'il faut. Le widget passe ensuite par l'adresse locale à la maison, et par le tunnel ailleurs.
+
+:::tip La page est vide hors de chez vous ?
+Vérifiez que l'adresse est dans **URL locale**, et non dans **URL**. Ce dernier champ sert à un design, au mot `dashboard` ou à une adresse déjà accessible depuis internet.
 :::
 
-## Fonctionnement
-
-Contrairement à l'ancien système de proxy (réécriture de page à la volée), JeedomConnect utilise ici un **vrai tunnel réseau** ([Cloudflare Tunnel](https://www.cloudflare.com/products/tunnel/)) : votre appareil communique directement avec la page cible via l'edge Cloudflare, comme s'il était sur votre réseau local. Cela permet de faire fonctionner nativement des pages plus complexes (WebSocket, Server-Sent Events, routage par chemin...) qui ne fonctionnaient pas de façon fiable avec l'ancienne méthode.
-
-Dès l'enregistrement d'un widget concerné, un nom d'hôte public unique lui est attribué, et un petit démon (`cloudflared`) est installé puis démarré automatiquement sur votre Jeedom pour établir la liaison. Vous n'avez rien à faire de plus : le widget utilisera automatiquement la bonne adresse selon que vous êtes sur le réseau local ou non.
-
-:::caution
-Si votre widget affiche une page vide ou une erreur hors LAN alors que l'**URL locale** est bien renseignée, vérifiez que ce champ contient bien l'adresse et non le champ **URL** (celui-ci est réservé à l'ID d'un design, au mot-clé `dashboard`, ou à une URL déjà accessible depuis l'extérieur).
+:::warning Gardez l'adresse pour vous
+Le tunnel donne à la page une adresse publique, longue et impossible à deviner. Mais une personne qui la connaît peut ouvrir la page : ne la diffusez pas, et gardez le mot de passe de la page si elle en a un.
 :::
 
-## Quota
+## Combien de pages ? {#quota}
 
-Comme pour le relais TURN caméra, ce service est hébergé par le développeur de JeedomConnect et donc soumis à un quota, par installation Jeedom :
-
-| | Widgets tunnelés |
+| | Widgets avec un tunnel |
 |---|---|
 | **Sans abonnement** | 1 |
-| **Avec abonnement TURN géré actif** (ou essai en cours) | 10 |
+| **Avec l'[abonnement](./cameraTurn.md#abonnement) des caméras**, essai compris | 10 |
 
-Si vous atteignez ce quota, l'enregistrement d'un nouveau widget hors LAN échoue (un message d'erreur l'indique dans le plugin). Pour libérer un emplacement, videz le champ **URL locale** d'un widget existant (ou supprimez-le). Pour augmenter le quota à 10, un [abonnement au service TURN géré](./cameraTurn.md) suffit - même s'il est initialement destiné aux caméras, il augmente aussi ce quota.
+Ce nombre vaut pour tout votre Jeedom. Le volume affiché dans ces pages n'est pas compté dans les Go de l'abonnement.
 
-:::caution Quota qui diminue (fin d'essai, résiliation)
-Si votre quota redescend (essai TURN terminé sans abonnement, résiliation...) et que vous avez plus de widgets tunnelés que ce nouveau quota ne le permet, les widgets **excédentaires sont automatiquement désactivés** (hostname libéré) - les plus récemment activés en premier, les plus anciens sont conservés en priorité. Ce contrôle s'effectue périodiquement en arrière-plan, pas instantanément à la minute où l'abonnement expire.
+| Situation | Ce qui se passe | Que faire |
+|---|---|---|
+| **Quota atteint** | L'enregistrement d'un nouveau widget affiche une erreur | Videz l'**URL locale** d'un autre widget, ou abonnez-vous |
+| **Vous venez de vous abonner** | Le widget refusé n'a pas encore son tunnel | Enregistrez-le à nouveau |
+| **Essai ou abonnement terminé** | Les tunnels en trop sont coupés, en commençant par les plus récents | Abonnez-vous, puis modifiez l'**URL locale** des widgets coupés et enregistrez |
+
+:::note Relancer un tunnel coupé
+Le plugin ne sait pas qu'il a été coupé : enregistrer sans rien changer ne suffit pas. Ajoutez un caractère à l'**URL locale**, enregistrez, retirez-le, puis enregistrez à nouveau.
 :::
 
-### Réactiver un widget après un changement de quota
+## Voir ses tunnels {#gestion}
 
-Si vous vous abonnez (ou démarrez l'essai) après avoir été bloqué par le quota, **une simple sauvegarde du widget concerné suffit** à retenter l'enregistrement automatiquement - inutile de retoucher l'**URL locale**.
+Page de gestion du plugin → **Services de streaming**, partie **Webview - Accès hors LAN** :
 
-En revanche, si un widget était déjà tunnelé avec succès puis a été désactivé par le mécanisme ci-dessus (quota redescendu entre-temps), le plugin ne peut pas savoir spontanément que son tunnel a été coupé côté serveur : une sauvegarde sans rien changer ne relance donc pas l'enregistrement dans ce cas précis. Il faut alors modifier légèrement puis valider à nouveau le champ **URL locale** (par exemple ajouter puis retirer un caractère) pour forcer la reprise.
+<Figures>
+  <Figure src="/img/plugin/streamingWebview.png" alt="Services de streaming, partie Webview" width="760px">Les tunnels en service</Figure>
+</Figures>
 
-## Gestion depuis le plugin
+- l'état du programme qui gère les tunnels (`cloudflared`), et un bouton pour le redémarrer ;
+- le nombre de widgets utilisés sur le total permis ;
+- la liste des widgets avec leur adresse publique.
 
-Rendez-vous sur la page `Gestion` du plugin JeedomConnect, puis cliquez sur **Services de streaming**, section **Webview - Accès hors LAN**. Vous y trouverez :
+## Comment ça marche ? {#fonctionnement}
 
-![Services de streaming, section Webview](/img/plugin/streamingWebview.png)
-
-- Le statut du démon `cloudflared` et un bouton pour le redémarrer si besoin
-- Votre quota actuel (nombre de widgets tunnelés / quota total)
-- La liste des widgets actuellement tunnelés, avec leur nom et leur nom d'hôte public
+Le plugin utilise un [tunnel Cloudflare](https://www.cloudflare.com/products/tunnel/). Votre Jeedom ouvre lui-même la liaison vers l'extérieur, c'est pourquoi la box n'a rien à autoriser. La page fonctionne comme à la maison, mises à jour en direct comprises.
