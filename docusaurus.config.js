@@ -3,6 +3,7 @@
 
 import { themes as prismThemes } from 'prism-react-renderer';
 import { widgets } from './src/data/widgets.json';
+import rehypeChangelog from './src/rehype/changelog.js';
 
 // Adresses d'avant la rubrique Widgets. L'application et le plugin déjà installés ouvrent
 // plugin/types/widgets/<type>, plugin/types/widgets et plugin/types/composants : à garder.
@@ -93,6 +94,7 @@ const config = {
           // Remove this to remove the "edit this page" links.
           editUrl:
             "https://github.com/jeedomconnect-team/jc-doc/edit/main/",
+          rehypePlugins: [rehypeChangelog],
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css')

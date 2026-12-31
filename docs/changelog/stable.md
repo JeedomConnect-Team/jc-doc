@@ -1,12 +1,21 @@
 ---
 title: Changelog
+description: "Toutes les nouveautés et corrections de JeeConnect, version par version, pour l'application et le plugin Jeedom."
+keywords: ["nouveautés", "versions", "mise à jour", "historique des versions", "corrections", "quoi de neuf"]
 ---
+
+{/* Page lue aussi par l'application (« Quoi de neuf » après une mise à jour) et par les scripts de publication :
+    dans une version, seulement des paragraphes, des puces, du gras et des liens. La mise en forme du site est
+    faite par src/rehype/changelog.js. */}
 
 # Changelog
 
-:::tip En cas de souci
-Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux dans leur dernière version.
-:::
+Ce qui change dans JeeConnect, version par version. L'application et le plugin avancent ensemble : gardez [les deux à jour](/docs/documentation/intro#version-table).
+
+<LinkCards>
+  <LinkCard to="/download" icon="download" title="Mettre à jour l'application">Téléphone, tablette, ordinateur et voiture</LinkCard>
+  <LinkCard to="/docs/help" icon="forum-outline" title="Un souci après une mise à jour ?">Les solutions courantes, et le forum</LinkCard>
+</LinkCards>
 
 ## Version 2.0.0 (31/12/2026)
 
