@@ -17,6 +17,32 @@ What changes in JeeConnect, version by version. The app and the plugin move forw
   <LinkCard to="/docs/help" icon="forum-outline" title="A problem after an update?">The usual solutions, and the forum</LinkCard>
 </LinkCards>
 
+## Version 2.0.1 (coming soon)
+
+**Cameras**
+
+- [Camera](/docs/documentation/widgets/types/camera) and [Frigate](/docs/documentation/widgets/types/frigate) widgets: new optional command “Arrêt du mouvement” (Stop the movement). The camera turns as long as the arrow is held and stops when you release it (app and plugin up to date)
+
+**Widgets**
+
+- A hidden element leaves its room to the others: large widget, card without a header, thermostat, lock...
+- Long subtitles and texts of several lines use all the room available, and the members of a group show their subtitle
+- Details of a widget: the history no longer appears twice, and it comes after the information
+- Fix buttons cut off in a low widget
+- Fix subtitle with a calculation such as `value * 3.25`: the calculation was shown instead of its result
+- Fix room summary in the Classic style: an empty header took up room
+
+**Display**
+
+- Fix advanced grid on iPhone and iPad: in landscape, the layout of the portrait mode was used
+- Fix advanced grid: the page of a layout without any menu had lost the places of its widgets with 2.0.0
+- Fix bottom of a page left empty after typing a text in a window
+- Fix lists of choices: the last lines of a short list could be hidden on a phone
+- Fix top menus: the badge was cut off
+- Fix location log: the times were shifted
+- Fix update of the Android app downloaded from GitHub: on some phones, the installation request might not show up. The notification now stays until you answer
+- Update from GitHub (Android APK): an "Update ready" notification stays if the installation request does not appear
+
 ## Version 2.0.0 (31/12/2026)
 
 Plugin and app: update both.

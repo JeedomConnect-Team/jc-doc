@@ -17,6 +17,32 @@ Ce qui change dans JeeConnect, version par version. L'application et le plugin a
   <LinkCard to="/docs/help" icon="forum-outline" title="Un souci après une mise à jour ?">Les solutions courantes, et le forum</LinkCard>
 </LinkCards>
 
+## Version 2.0.1 (à venir)
+
+**Caméras**
+
+- Widgets [Caméra](/docs/documentation/widgets/types/camera) et [Frigate](/docs/documentation/widgets/types/frigate) : nouvelle commande facultative « Arrêt du mouvement ». La caméra tourne tant que la flèche est maintenue et s'arrête quand vous la relâchez (application et plugin à jour)
+
+**Widgets**
+
+- Un élément masqué laisse sa place aux autres : grand widget, carte sans en-tête, thermostat, serrure...
+- Les sous-titres longs et les textes de plusieurs lignes utilisent toute la place disponible, et les membres d'un groupe affichent leur sous-titre
+- Détails d'un widget : l'historique n'apparaît plus deux fois, et il est placé après les informations
+- Fix boutons coupés dans un widget peu haut
+- Fix sous-titre contenant un calcul comme `value * 3.25` : le calcul s'affichait au lieu du résultat
+- Fix résumé de pièce en style Classique : un en-tête vide prenait de la place
+
+**Affichage**
+
+- Fix grille avancée sur iPhone et iPad : en paysage, la disposition du mode portrait était utilisée
+- Fix grille avancée : la page d'une mise en page sans aucun menu avait perdu la place de ses widgets avec la 2.0.0
+- Fix bas de page resté vide après avoir écrit un texte dans une fenêtre
+- Fix listes de choix : les dernières lignes d'une liste courte pouvaient être cachées sur un téléphone
+- Fix menus du haut : la pastille était coupée
+- Fix journal de la localisation : les heures étaient décalées
+- Fix mise à jour de l'application Android téléchargée sur GitHub : sur certains téléphones, la demande d'installation pouvait ne pas s'afficher. La notification reste maintenant jusqu'à votre réponse
+- Mise à jour depuis GitHub (APK Android) : une notification « Mise à jour prête » reste affichée si la demande d'installation n'apparaît pas
+
 ## Version 2.0.0 (31/12/2026)
 
 Plugin et application : mettez à jour les deux.

@@ -191,8 +191,11 @@ export default function rehypeChangelog() {
       else versions.at(-1)[1].push(node);
     }
     const years = [];
+    // une version « à venir » n'a pas encore de date : elle se range avec celle d'avant
+    const yearsOf = versions.map(([heading]) => text(heading).trim().match(VERSION)?.[4]);
+    const latest = yearsOf.findIndex(Boolean);
     versions.forEach(([heading, nodes], i) => {
-      const { year = words.firstVersions, node } = readVersion(heading, nodes, i === 0);
+      const { year = years.length ? words.firstVersions : yearsOf[latest], node } = readVersion(heading, nodes, i === latest);
       if (years.at(-1)?.label !== year) {
         years.push({ id: `annee-${/^\d/.test(year) ? year : 'debut'}`, label: year, children: [] });
       }
