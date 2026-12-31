@@ -8,7 +8,7 @@ title: Changelog
 Vérifiez d'abord que l'application **et** le plugin sont à jour, tous les deux dans leur dernière version.
 :::
 
-## Version 2.0.0 (à venir)
+## Version 2.0.0 (31/12/2026)
 
 Plugin et application : mettez à jour les deux.
 
