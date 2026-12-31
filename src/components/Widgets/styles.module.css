@@ -5,6 +5,8 @@
 .cards,
 .figures,
 .steps,
+.checks,
+.compare,
 .filters {
   --panel: #f3f6f9;
   --line: #dde4ea;
@@ -19,6 +21,8 @@
 [data-theme='dark'] .cards,
 [data-theme='dark'] .figures,
 [data-theme='dark'] .steps,
+[data-theme='dark'] .checks,
+[data-theme='dark'] .compare,
 [data-theme='dark'] .filters {
   --panel: #24282d;
   --line: #3a4149;
@@ -428,4 +432,87 @@
 
 .steps > ol > li > :first-child {
   margin-top: 0.2rem;
+}
+
+/* ---- Présentation ---- */
+.checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 0.6rem 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1.1rem 1.25rem;
+  border-radius: 14px;
+  background: var(--panel);
+}
+
+.check {
+  display: flex;
+  gap: 0.6rem;
+  line-height: 1.45;
+}
+
+.check svg {
+  flex: none;
+  margin-top: 0.15rem;
+  color: var(--accent-text);
+}
+
+.compare {
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.compare table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.compare :is(tr, th, td) {
+  border: 0;
+  background: #ffffff;
+}
+
+[data-theme='dark'] .compare :is(tr, th, td) {
+  background: #1b1b1d;
+}
+
+.compare :is(th, td) {
+  padding: 0.6rem 0.75rem;
+}
+
+.compare thead tr > th {
+  background: var(--panel);
+  line-height: 1.3;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.compare tbody td {
+  border-top: 1px solid var(--line);
+}
+
+.compare :is(th, td):first-child {
+  position: sticky;
+  left: 0;
+  min-width: 9.5rem;
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .compare table {
+    font-size: 0.88rem;
+  }
+
+  .compare :is(th, td) {
+    padding: 0.5rem;
+  }
+
+  .compare :is(th, td):first-child {
+    min-width: 8rem;
+  }
 }

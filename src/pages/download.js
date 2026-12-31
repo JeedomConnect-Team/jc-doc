@@ -3,7 +3,7 @@ import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import ThemedImage from '@theme/ThemedImage';
+import Screens from '@site/src/components/Screens';
 import Icon from '@site/src/components/Download/icons';
 import { RELEASES, dateText, sizeText, useIsArm, useRelease, useSystem } from '@site/src/components/Download/release';
 import styles from './download.module.css';
@@ -31,20 +31,6 @@ const LINUX_FILES = { x64: { deb: 'deb', targz: 'targz' }, arm64: { deb: 'debPi'
 
 const NAMES = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
 const mainFile = { windows: 'windows', macos: 'macos', linux: 'deb' };
-
-function Screen({ name, width, height, alt }) {
-  return (
-    <ThemedImage
-      alt={alt}
-      width={width}
-      height={height}
-      sources={{
-        light: useBaseUrl(`/img/download/${name}-light.webp`),
-        dark: useBaseUrl(`/img/download/${name}-dark.webp`),
-      }}
-    />
-  );
-}
 
 function Button({ to, icon, isPlain, children, detail }) {
   return (
@@ -109,15 +95,7 @@ function Hero({ system, release }) {
             {isWaiting && <><br />La version {NAMES[system]} arrive bientôt.</>}
           </p>
         </div>
-        <div className={styles.devices}>
-          <div className={styles.computer}>
-            <div className={styles.titleBar}><span>JeeConnect</span><i /><i /><i /></div>
-            <Screen name="desktop" width={1440} height={832} alt="JeeConnect sur un ordinateur : la page du séjour" />
-          </div>
-          <div className={styles.phone}>
-            <Screen name="phone" width={560} height={1212} alt="JeeConnect sur un téléphone : la page Énergie" />
-          </div>
-        </div>
+        <Screens />
       </div>
     </header>
   );

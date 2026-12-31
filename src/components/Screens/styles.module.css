@@ -1,0 +1,67 @@
+.devices {
+  position: relative;
+  padding: 0 0 2.5rem 9%;
+}
+
+.devices > div > img {
+  vertical-align: top;
+  margin: 0;
+  width: 100%;
+  height: auto;
+}
+
+.computer {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgb(11 42 63 / 18%), 0 24px 60px rgb(11 42 63 / 28%);
+}
+
+.titleBar {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.45rem 0.8rem;
+  background: #0b2a3f;
+  color: #ffffff;
+  font-size: 0.75rem;
+}
+
+.titleBar span {
+  flex: 1;
+}
+
+.titleBar i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 35%);
+}
+
+.phone {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 26%;
+  padding-top: 2.6%;
+  overflow: hidden;
+  background: #c9e8fb;
+  border: 5px solid #0b1a26;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgb(11 42 63 / 40%);
+}
+
+[data-theme='dark'] .computer {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 12%), 0 24px 60px rgb(0 0 0 / 40%);
+}
+
+[data-theme='dark'] .phone {
+  border-color: #0a0d11;
+  background: #323c49;
+}
+
+@media (max-width: 640px) {
+  .phone {
+    border-width: 3px;
+    border-radius: 14px;
+  }
+}

@@ -126,3 +126,22 @@ export function GalleryItem({ src, title, children }) {
 export function Steps({ children }) {
   return <div className={styles.steps}>{children}</div>;
 }
+
+/** Ce que l'application sait faire partout : une ligne par `<Check>` */
+export function Checks({ children }) {
+  return <div className={styles.checks}>{children}</div>;
+}
+
+export function Check({ children }) {
+  return (
+    <div className={styles.check}>
+      <Icon name="check" size={18} />
+      <span>{children}</span>
+    </div>
+  );
+}
+
+/** Tableau de comparaison (markdown) : la première colonne reste visible en faisant défiler */
+export function Compare({ children }) {
+  return <div className={styles.compare}>{children}</div>;
+}

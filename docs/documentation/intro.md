@@ -1,105 +1,153 @@
 ---
-title: Introduction
-sidebar_position: 1
+title: Découvrir JeeConnect
+sidebar_label: Introduction
+pagination_label: Introduction
+description: "JeeConnect affiche et pilote votre maison Jeedom depuis un téléphone, une tablette, un ordinateur ou une voiture. Ce qu'il fait, ce qu'il faut, et par où commencer."
 ---
 
+import Screens from '@site/src/components/Screens';
 
-Le projet **JeeConnect** se compose de deux parties :
+**JeeConnect** affiche et pilote votre maison Jeedom depuis vos téléphones, vos tablettes, vos ordinateurs et votre voiture. Vous composez vos pages comme vous le voulez. Le plugin et l'application sont gratuits.
 
-- un **plugin** pour Jeedom
-- une **application** pour les téléphones et tablettes (Android, iOS) et les ordinateurs (Windows, macOS, Linux).  
+<Screens />
 
-Vous trouverez ici une documentation pour la mise en place et l'utilisation de ces deux éléments.
+## Un plugin et une application {#principe}
+
+JeeConnect est en deux parties, qui travaillent ensemble :
+
+<LinkCards>
+  <LinkCard to="/docs/documentation/plugin" icon="puzzle-outline" title="Le plugin">S'installe dans Jeedom. Il connaît vos appareils, vos widgets et le contenu de vos pages.</LinkCard>
+  <LinkCard to="/docs/documentation/app" icon="cellphone" title="L'application">S'installe sur chaque appareil. Elle affiche vos pages et envoie vos commandes à Jeedom.</LinkCard>
+</LinkCards>
+
+Chaque appareil a son **équipement** dans le plugin, avec ses propres pages. Les **widgets**, eux, sont communs : une lampe créée une fois s'utilise partout.
+
+## Des pages qui vous ressemblent {#personnalisation}
+
+Couleurs, fond d'écran, menus, place et taille de chaque élément : tout se règle, appareil par appareil. Une tablette murale n'a pas besoin de montrer la même chose que votre téléphone.
+
+<Figures>
+  <Figure src="/img/gallery/sunset.webp" alt="Une page d'accueil aux couleurs du soir : météo, mode de la maison, énergie, lumières" width="150px">Accueil</Figure>
+  <Figure src="/img/gallery/gradients.webp" alt="Une page en vignettes, chacune avec son dégradé de couleurs" width="150px">Vignettes</Figure>
+  <Figure src="/img/gallery/security.webp" alt="Une page Sécurité : caméra, alarme, sirène et serrures" width="150px">Sécurité</Figure>
+  <Figure src="/img/gallery/kitchen.webp" alt="Une page Cuisine : minuteurs, lumières, store et lave-vaisselle" width="150px">Cuisine</Figure>
+</Figures>
+
+D'autres idées dans la [galerie](/showcase), et la marche à suivre dans [Changer l'apparence](/docs/documentation/app/apparence).
+
+:::tip Prenez votre temps
+Avec autant de choix, on refait souvent sa mise en page une fois ou deux avant de trouver la bonne : c'est normal. Commencez par une ou deux pages, puis complétez.
+:::
+
+## Plus qu'une télécommande {#possibilites}
+
+<LinkCards>
+  <LinkCard to="/docs/documentation/widgets/catalogue" icon="widgets" title="Plus de 60 widgets">Lumières, volets, chauffage, énergie, alarme, caméras, scénarios...</LinkCard>
+  <LinkCard to="/docs/documentation/app/pages/overview" icon="file-document-multiple-outline" title="Des pages toutes faites">Pièces, scénarios, batteries, santé de Jeedom, historique</LinkCard>
+  <LinkCard to="/docs/documentation/integration/notifications" icon="bell-outline" title="Notifications">Des messages avec photo, boutons et questions</LinkCard>
+  <LinkCard to="/docs/documentation/integration/geoloc" icon="map-marker-radius-outline" title="Géolocalisation">Agir quand vous partez ou arrivez</LinkCard>
+  <LinkCard to="/docs/documentation/integration/speechRecognition" icon="microphone-outline" title="Voix">Parler à Jeedom, avec un bouton ou un mot clé</LinkCard>
+  <LinkCard to="/docs/documentation/integration/car" icon="car-outline" title="Voiture">Ouvrir le portail depuis l'écran de bord</LinkCard>
+  <LinkCard to="/docs/documentation/app/preferences/security" icon="shield-lock-outline" title="Sécurité">Empreinte, visage ou code pour les actions sensibles</LinkCard>
+  <LinkCard to="/docs/documentation/app/multiJeedom" icon="account-switch" title="Plusieurs Jeedom">Et plusieurs mises en page sur un même appareil</LinkCard>
+</LinkCards>
 
 ## Pour bien commencer {#getStarted}
 
-Pour utiliser JeeConnect vous aurez besoin :
+<Steps>
 
-- Une installation fonctionnelle de Jeedom
-- Le plugin JeeConnect disponible sur le Market Jeedom <a href="https://market.jeedom.com/index.php?v=d&p=market_display&id=4077" target="_blank"><img src='../../img/logo-MARKET.svg' width='10%' zoom="false" /></a>
-- L'application JeeConnect :
-  - **Android**, sur le Play Store <a href="https://play.google.com/store/apps/details?id=com.jeedomconnect.app" target="_blank"><img src="../../img/playstore.png" alt="Disponible sur Google Play" width="10%" zoom="false"/></a>
-  - **iPhone / iPad**, sur l'App Store <a href="https://apps.apple.com/fr/app/jeeconnect/id1566533727" target="_blank"><img src="../../img/applestore.png" alt="Disponible sur l'App Store" width="10%" zoom="false"/></a>
-  - **Ordinateur** (Windows, macOS, Linux), depuis la page [Téléchargement](/download), qui indique les versions disponibles
+1. **Installez le plugin** JeeConnect dans Jeedom, depuis le [Market](https://market.jeedom.com/index.php?v=d&p=market_display&id=4077).
+2. **Installez l'application** sur votre appareil, depuis la page [Téléchargement](/download).
+3. **Reliez les deux** : ajoutez un appareil dans le plugin, puis scannez son QR code avec l'application.
 
-#### {#version-table}
+</Steps>
 
-Le plugin et l'application sortent ensemble, avec le même numéro de version : mettez-les à jour tous les deux. Si l'un des deux est trop ancien pour l'autre, un message vous demande de mettre à jour l'application (depuis votre Store, ou depuis l'application elle-même sur un ordinateur et avec l'APK Android) ou le plugin (depuis le Market Jeedom).
+Le guide [Premiers pas](./firststeps.md) vous accompagne jusqu'à votre première page.
 
-Il n'y a plus de version bêta depuis la 1.31.0 : une seule version, la même pour tout le monde. Les utilisateurs du canal bêta du Market reçoivent exactement la même version que ceux du canal stable.
+### Ce qu'il vous faut {#compatibilite}
 
-:::note
-Le système Android dispose de deux versions différentes :
+<Options>
+<Option name="Jeedom">Version 4.2 ou plus récente.</Option>
+<Option name="Android">Android 7 ou plus récent, avec les services Google. Sur [Google Play](https://play.google.com/store/apps/details?id=com.jeedomconnect.app), ou avec l'[APK](#apk).</Option>
+<Option name="iPhone et iPad">iOS 16 ou plus récent. Sur l'[App Store](https://apps.apple.com/fr/app/jeeconnect/id1566533727).</Option>
+<Option name="Windows">Windows 10 ou 11, 64 bits.</Option>
+<Option name="macOS">macOS 13 ou plus récent, Mac Intel ou Apple.</Option>
+<Option name="Linux">PC ou Raspberry Pi, 64 bits : Debian 12, Ubuntu 22.04, Mint 21, Raspberry Pi OS 12 ou plus récents.</Option>
+<Option name="Voiture">[Android Auto, Apple CarPlay ou Android intégré](/docs/documentation/integration/car/connecter).</Option>
+</Options>
 
-- La version du Play Store
-- La version APK, à télécharger sur <a href="https://github.com/JeedomConnect-Team/JeedomConnect/releases" target="_blank">GitHub</a>, qui dispose de [fonctionnalités](#features) supplémentaires
+Les versions pour ordinateur sont sur la page [Téléchargement](/download).
 
-Ce sont deux applications distinctes : elles peuvent être installées ensemble sur un même appareil. Dans ce cas, connectez chacune à son propre équipement JeeConnect.
-:::
+### Gardez les deux à jour {#version-table}
 
-### Pré-requis
+Le plugin et l'application sortent **ensemble, avec le même numéro de version**. Mettez-les à jour tous les deux : le plugin depuis Jeedom, l'application depuis votre Store, ou depuis l'application elle-même sur un ordinateur et avec l'APK. Si l'un devient trop ancien pour l'autre, un message vous le dit.
 
-| **Installation** | **Version**                     |
-|-------------------|---------------------------------|
-| Jeedom           | &ge; 4.2                        |
-| ![Android](/img/android.svg) Android | &ge; 7 (Services Google requis) |
-| ![iOS](/img/apple.svg) iOS         | &ge; 16                        |
-| ![Windows](/img/windows.svg) Windows | 10 ou 11, 64 bits |
-| ![macOS](/img/apple.svg) macOS | &ge; 13, Mac Intel ou Apple |
-| ![Linux](/img/linux.svg) Linux | 64 bits (x86-64) : Debian &ge; 12, Ubuntu &ge; 22.04, Mint &ge; 21 ou équivalent |
+Il n'y a pas de version bêta : tout le monde reçoit la même version. Les nouveautés sont dans le [changelog](/docs/changelog/stable).
 
-## Fonctionnalités {#features}
+### Android : Google Play ou APK ? {#apk}
 
-| **Interface** | Android (Store) | Android (APK) | iOS | Ordinateur |
-|---------------|------------------|---------------|-----|------------|
-| Affichage et gestion des équipements domotiques et scénarios | ✅ | ✅ | ✅ | ✅ |
-| Affichage et gestion des caméras | ✅ | ✅ | ✅ | ✅ |
-| Historiques sous forme de graphique ou tableau | ✅ | ✅ | ✅ | ✅ |
-| Sécuriser les actions avec données biométriques | ✅ | ✅ | ✅ | ✅ (1) |
-| Personnalisation poussée de l'interface | ✅ | ✅ | ✅ | ✅ |
-| Communication en WebSocket | ✅ | ✅ | ✅ | ✅ |
-| [Sessions](/docs/documentation/app/multiJeedom#les-sessions) : plusieurs mises en page pour un même appareil | ✅ | ✅ | ✅ | ✅ |
-| [Multi Jeedom](/docs/documentation/app/multiJeedom#multi-jeedom) : plusieurs Jeedom dans la même application | ✅ | ✅ | ✅ | ✅ |
+- **Google Play** convient à presque tout le monde, et c'est la seule version qui fonctionne avec Android Auto.
+- **L'APK**, à prendre sur la page [Téléchargement](/download), ajoute ce que Google Play n'accepte pas : SMS, nombre de pas, mot clé en arrière-plan, appareil utilisé comme caméra.
 
-| **Intégration** | Android (Store) | Android (APK) | iOS | Ordinateur |
-|------------------|------------------|---------------|-----|------------|
-| [Notifications Push](/docs/documentation/integration/notifications) | ✅ | ✅ | ✅ | ✅ (2) |
-| [Géolocalisation](/docs/documentation/integration/geoloc) | ✅ | ✅ | ✅ | ✅ |
-| [Informations et actions de l'appareil](/docs/documentation/integration/service) | ✅ | ✅ |     | ✅ |
-| Alertes critiques iOS |     |     | ✅ |     |
-| [Réception/Envoi de SMS](/docs/documentation/integration/service/actions#sms) |     | ✅ |     |     |
-| [Nombre de pas](/docs/documentation/integration/service/android#steps) (Health Connect) |     | ✅ |     |     |
-| [Reconnaissance vocale](/docs/documentation/integration/speechRecognition) | ✅ | ✅ | ✅ | ✅ |
-| [Écoute du mot clé en arrière-plan](/docs/documentation/integration/speechRecognition#mot-cle) |     | ✅ |     | ✅ (3) |
-| [Détection de visage](/docs/documentation/integration/service/camera-tablette) par la caméra de l'appareil |     | ✅ |     |     |
-| [Diffusion de la caméra de l'appareil](/docs/documentation/integration/service/camera-tablette) (RTSP) |     | ✅ |     |     |
-| Écran d'accueil (Launcher) | ✅ | ✅ |     |     |
-| Deep Links | ✅ | ✅ | ✅ | ✅ |
-| Raccourcis d'application | ✅ | ✅ | ✅ | ✅ |
-| Raccourcis de paramètres rapides | ✅ | ✅ |     |     |
-| Contrôles d'appareils par le système | ✅ | ✅ |     |     |
-| [Android Auto](/docs/documentation/integration/car/connecter#android-auto) | ✅ |     |     |     |
-| [Apple CarPlay](/docs/documentation/integration/car/connecter#carplay) |     |     | ✅ |     |
-| Mise à jour depuis l'application, sans passer par un Store |     | ✅ |     | ✅ |
+Ce sont deux applications distinctes. Vous pouvez installer les deux sur le même appareil, chacune avec son propre équipement.
 
-Sur un ordinateur :
+## Ce que fait l'application sur chaque appareil {#features}
 
-- (1) avec Windows Hello, Touch ID, ou le mot de passe de la session (sous Linux : avec le paquet `.deb`).
-- (2) les notifications arrivent tant que l'application est ouverte, même fenêtre fermée si elle reste près de l'horloge. Les autres sont affichées à sa prochaine ouverture (7 jours au plus).
-- (3) sous Linux, il faut Debian 13, Ubuntu 24.04, Fedora 39 ou plus récent.
+Partout, vous retrouvez :
 
-Les [voitures avec Android intégré](/docs/documentation/integration/car/connecter#android-integre) (*Android Automotive*, « Google intégré ») ont leur propre application JeeConnect, à installer depuis le Play Store de la voiture : elle fonctionne sans téléphone.
+<Checks>
+  <Check>Vos équipements, vos scénarios et vos [caméras](/docs/documentation/widgets/types/camera)</Check>
+  <Check>Les [historiques](/docs/documentation/app/pages/history), en courbe ou en tableau</Check>
+  <Check>Toute la [personnalisation](/docs/documentation/app/apparence) des pages</Check>
+  <Check>Les [notifications](/docs/documentation/integration/notifications) de Jeedom (1)</Check>
+  <Check>La [reconnaissance vocale](/docs/documentation/integration/speechRecognition)</Check>
+  <Check>Les actions protégées par [empreinte ou visage](/docs/documentation/app/preferences/security) (2)</Check>
+  <Check>Les [sessions](/docs/documentation/app/multiJeedom#les-sessions) et le [multi Jeedom](/docs/documentation/app/multiJeedom#multi-jeedom)</Check>
+  <Check>Les [raccourcis d'application](/docs/documentation/app/preferences/shortcuts)</Check>
+</Checks>
 
-## Point fort / Point faible
+Le reste dépend de l'appareil :
 
-Le plus **gros point** fort de JeeConnect c'est que **tout est totalement personnalisable**, rendant alors les possibilités (*presque*) infinies !  
+<Compare>
 
-Le point faible ... et oui il y en a un... pour laisser la possibilité à chacun de faire ce qu'il veut, comme il veut, il faut mettre un peu la main à la pâte pour réaliser son besoin et avoir une interface complètement à soi !  
+| | Android<br/>Google Play | Android<br/>APK | iPhone,<br/>iPad | Ordinateur |
+|---|:-:|:-:|:-:|:-:|
+| [Géolocalisation](/docs/documentation/integration/geoloc) | ✅ | ✅ | ✅ | Application ouverte |
+| [Informations de l'appareil](/docs/documentation/integration/service) | ✅ | ✅ | Batterie, application ouverte | ✅ |
+| [Actions sur l'appareil](/docs/documentation/integration/service/actions) | ✅ | ✅ | Application ouverte | ✅ |
+| [Mot clé](/docs/documentation/integration/speechRecognition#mot-cle) en arrière-plan | | ✅ | | ✅ (3) |
+| [Android Auto](/docs/documentation/integration/car/connecter#android-auto) | ✅ | | | |
+| [Apple CarPlay](/docs/documentation/integration/car/connecter#carplay) | | | ✅ | |
+| [Alertes critiques](/docs/documentation/integration/notifications/configurer#reglages) | | | ✅ | |
+| [Tuiles des réglages rapides](/docs/documentation/app/preferences/shortcuts#quickTiles) | ✅ | ✅ | | |
+| [Contrôles d'appareils](/docs/documentation/widgets/reglages#android) d'Android | ✅ | ✅ | | |
+| Écran d'accueil de l'appareil (*launcher*) | ✅ | ✅ | | |
+| [SMS](/docs/documentation/integration/service/actions#sms) | | ✅ | | |
+| [Nombre de pas](/docs/documentation/integration/service/android#steps) | | ✅ | | |
+| [Appareil utilisé comme caméra](/docs/documentation/integration/service/camera-tablette), détection de visage | | ✅ | | |
+| Mise à jour depuis l'application | | ✅ | | ✅ |
 
-Le "plus long" c’est de savoir comment on souhaite organiser ses écrans : "ah mais non plutôt comme ça", "ah et ça là!", "un autre menu ? sous-menu ?", … au final il y a tellement de possibilités qu'il n'est pas surprenant de refaire quelques fois sa configuration pour finalement trouver LE truc qui nous convient ! mais généralement ... ça en vaut la peine !
+</Compare>
 
-## Prix
+1. Sur un ordinateur, elles arrivent tant que l'application est ouverte, même fenêtre fermée si elle reste près de l'horloge. Les autres s'affichent à la prochaine ouverture (7 jours au plus).
+2. Sur un ordinateur : Windows Hello, Touch ID ou le mot de passe de la session (sous Linux, avec le paquet `.deb`).
+3. Sous Linux, il faut Debian 13, Ubuntu 24.04, Fedora 39 ou plus récent.
 
-Le plugin, ainsi que l'application sont complètement **gratuits** et le resteront.  
-L'équipe JeeConnect ne dispose d'aucun accord commercial ou financier avec qui que ce soit.  
-Si l'application vous plaît et que vous souhaitez nous soutenir/offrir un café, c'est [par ici](/docs/donate) !  
+Les [voitures avec Android intégré](/docs/documentation/integration/car/connecter#android-integre) (« Google intégré ») ont leur propre application JeeConnect : elle fonctionne sans téléphone.
+
+## Gratuit {#prix}
+
+Le plugin et l'application sont **gratuits**, et le resteront. L'équipe n'a d'accord commercial ou financier avec personne.
+
+Un seul service est payant, et il est facultatif : le [relais par abonnement](/docs/documentation/integration/cameraTurn#abonnement), pour voir ses caméras en temps réel loin de chez soi sans rien configurer. Un relais gratuit existe aussi.
+
+Si JeeConnect vous plaît, vous pouvez [nous offrir un café](/docs/donate).
+
+## La suite {#suite}
+
+<LinkCards>
+  <LinkCard to="/docs/documentation/firststeps" icon="login" title="Premiers pas">De l'installation à votre première page</LinkCard>
+  <LinkCard to="/showcase" icon="image-outline" title="Galerie">Des pages de tous les styles, pour trouver des idées</LinkCard>
+  <LinkCard to="/docs/tutorials" icon="format-list-checks" title="Tutoriels">Des guides pas à pas et des exemples de la communauté</LinkCard>
+  <LinkCard to="/docs/help" icon="forum-outline" title="Besoin d'aide ?">La FAQ, puis le forum de Jeedom</LinkCard>
+</LinkCards>
