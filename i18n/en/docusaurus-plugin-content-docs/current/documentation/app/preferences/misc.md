@@ -13,6 +13,17 @@ This card exists in the APK version for Android and on computers (Windows, macOS
 
 When a version is available, the app offers **Update**, **Later** or **Skip this version**. It is downloaded from GitHub, checked, then installed; the app closes during the installation. On Android, the first time, the system asks you to allow JeeConnect to install unknown apps.
 
+### "Update" does nothing on 1.31.0 *(Android APK)* {#update-1310}
+
+Version 1.31.0, still named "Jeedom Connect" on the phone, doesn't show the permission request: tapping **Update** has no effect. The Play Store versions are not affected. To move to the next version:
+
+1. In the app, tap **Update** and leave it open.
+2. In the Android settings, open **Apps → Jeedom Connect → Install unknown apps** (the name varies between phones) and turn the permission on.
+3. Go back to the app: the download starts by itself. If not, tap **Check for updates** again.
+4. Confirm the installation. If Play Protect suggests a scan, accept it, or tap **More details** then **Install without scanning**.
+
+You can also download the APK from [GitHub](https://github.com/JeedomConnect-Team/JeedomConnect/releases/latest) and install it over the app, without uninstalling it: your settings are kept.
+
 ## Language {#langue}
 
 Language of the app: **Automatic** (that of the device), French, English, Spanish, Catalan, German or Italian. The change applies at once.

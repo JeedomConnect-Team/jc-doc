@@ -13,6 +13,17 @@ Cette carte existe dans la version APK d'Android et sur ordinateur (Windows, mac
 
 Quand une version est disponible, l'application propose **Mettre à jour**, **Plus tard** ou **Ignorer cette version**. Elle est téléchargée depuis GitHub, vérifiée, puis installée ; l'application se ferme pendant l'installation. Sur Android, la première fois, le système demande d'autoriser JeeConnect à installer des applications inconnues.
 
+### « Mettre à jour » ne fait rien sur la 1.31.0 *(APK Android)* {#update-1310}
+
+La version 1.31.0, encore nommée « Jeedom Connect » sur le téléphone, n'affiche pas la demande d'autorisation : toucher **Mettre à jour** n'a aucun effet. Les versions du Play Store ne sont pas concernées. Pour passer à la suivante :
+
+1. Dans l'application, touchez **Mettre à jour** et laissez-la ouverte.
+2. Dans les réglages d'Android, ouvrez **Applications → Jeedom Connect → Installer des applis inconnues** (le nom varie selon le téléphone) et activez l'autorisation.
+3. Revenez dans l'application : le téléchargement démarre tout seul. Sinon, relancez **Rechercher une mise à jour**.
+4. Confirmez l'installation. Si Play Protect propose une analyse, acceptez-la, ou touchez **Plus de détails** puis **Installer sans analyser**.
+
+Vous pouvez aussi télécharger l'APK depuis [GitHub](https://github.com/JeedomConnect-Team/JeedomConnect/releases/latest) et l'installer par-dessus l'application, sans la désinstaller : vos réglages sont conservés.
+
 ## Langue
 
 Langue de l'application : **Automatique** (celle de l'appareil), français, anglais, espagnol, catalan, allemand ou italien. Le changement s'applique tout de suite.
