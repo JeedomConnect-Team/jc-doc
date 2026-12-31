@@ -40,7 +40,6 @@ What changes in JeeConnect, version by version. The app and the plugin move forw
 - Fix lists of choices: the last lines of a short list could be hidden on a phone
 - Fix top menus: the badge was cut off
 - Fix location log: the times were shifted
-- Fix update of the Android app downloaded from GitHub: on some phones, the installation request might not show up. The notification now stays until you answer
 - Update from GitHub (Android APK): an "Update ready" notification stays if the installation request does not appear
 
 ## Version 2.0.0 (31/12/2026)

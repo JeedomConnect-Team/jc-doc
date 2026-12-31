@@ -40,7 +40,6 @@ Ce qui change dans JeeConnect, version par version. L'application et le plugin a
 - Fix listes de choix : les dernières lignes d'une liste courte pouvaient être cachées sur un téléphone
 - Fix menus du haut : la pastille était coupée
 - Fix journal de la localisation : les heures étaient décalées
-- Fix mise à jour de l'application Android téléchargée sur GitHub : sur certains téléphones, la demande d'installation pouvait ne pas s'afficher. La notification reste maintenant jusqu'à votre réponse
 - Mise à jour depuis GitHub (APK Android) : une notification « Mise à jour prête » reste affichée si la demande d'installation n'apparaît pas
 
 ## Version 2.0.0 (31/12/2026)
