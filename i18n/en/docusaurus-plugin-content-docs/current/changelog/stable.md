@@ -17,7 +17,7 @@ What changes in JeeConnect, version by version. The app and the plugin move forw
   <LinkCard to="/docs/help" icon="forum-outline" title="A problem after an update?">The usual solutions, and the forum</LinkCard>
 </LinkCards>
 
-## Version 2.0.1 (coming soon)
+## Version 2.0.1 (31/12/2026)
 
 **Cameras**
 
@@ -29,7 +29,7 @@ What changes in JeeConnect, version by version. The app and the plugin move forw
 - Long subtitles and texts of several lines use all the room available, and the members of a group show their subtitle
 - Details of a widget: the history no longer appears twice, and it comes after the information
 - Fix buttons cut off in a low widget
-- Fix subtitle with a calculation such as `value * 3.25`: the calculation was shown instead of its result
+- Fix subtitle with a calculation such as “value * 3.25”: the calculation was shown instead of its result
 - Fix room summary in the Classic style: an empty header took up room
 
 **Display**

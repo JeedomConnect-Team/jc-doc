@@ -17,7 +17,7 @@ Ce qui change dans JeeConnect, version par version. L'application et le plugin a
   <LinkCard to="/docs/help" icon="forum-outline" title="Un souci après une mise à jour ?">Les solutions courantes, et le forum</LinkCard>
 </LinkCards>
 
-## Version 2.0.1 (à venir)
+## Version 2.0.1 (31/12/2026)
 
 **Caméras**
 
@@ -29,7 +29,7 @@ Ce qui change dans JeeConnect, version par version. L'application et le plugin a
 - Les sous-titres longs et les textes de plusieurs lignes utilisent toute la place disponible, et les membres d'un groupe affichent leur sous-titre
 - Détails d'un widget : l'historique n'apparaît plus deux fois, et il est placé après les informations
 - Fix boutons coupés dans un widget peu haut
-- Fix sous-titre contenant un calcul comme `value * 3.25` : le calcul s'affichait au lieu du résultat
+- Fix sous-titre contenant un calcul comme « value * 3.25 » : le calcul s'affichait au lieu du résultat
 - Fix résumé de pièce en style Classique : un en-tête vide prenait de la place
 
 **Affichage**
