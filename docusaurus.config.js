@@ -31,7 +31,7 @@ const redirects = [
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'JeeConnect',
-  tagline: 'Solution mobile pour la maison connectée',
+  tagline: 'Votre maison Jeedom, sur tous vos écrans',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here

@@ -1,27 +1,132 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
+/* Page d'accueil. Couleurs, boutons, appareils et sections : showcase.module.css */
 
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 3rem;
+  align-items: center;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+.title {
+  margin-bottom: 1rem;
+  font-size: clamp(2.2rem, 4.4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.lead {
+  font-size: 1.2rem;
 }
 
 .buttons {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
   align-items: center;
-  justify-content: center;
+  margin: 1.75rem 0 1.25rem;
 }
 
-.doc {
-  color: #ffffff !important;
+.centered {
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.second {
+  padding: 0.5rem 0;
+  font-weight: 600;
+}
+
+.systems {
+  margin: 0;
+  color: var(--jc-soft);
+  font-size: 0.95rem;
+}
+
+.phones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+}
+
+.phones > * {
+  transform: scale(0.92);
+}
+
+.phones > .front {
+  z-index: 1;
+  transform: scale(1.08);
+}
+
+.views {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.views img {
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgb(11 42 63 / 22%);
+}
+
+[data-theme='dark'] .views img {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 12%), 0 10px 28px rgb(0 0 0 / 35%);
+}
+
+.views h3 {
+  margin-top: 0;
+}
+
+.views p {
+  margin: 0 0 1.25rem;
+  color: var(--jc-soft);
+}
+
+.screens {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+.screens p {
+  font-size: 1.1rem;
+}
+
+/* Les cartes ne sont pas des liens soulignés comme ceux du texte */
+.features a {
+  background: var(--ifm-background-surface-color);
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.features > div {
+  margin-bottom: 0;
+}
+
+@media (max-width: 996px) {
+  .hero,
+  .screens {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+
+  .phones {
+    max-width: 34rem;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 2.5rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .views {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+  }
 }
