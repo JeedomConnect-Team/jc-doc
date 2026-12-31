@@ -286,6 +286,18 @@
   font: inherit;
 }
 
+.searchLink {
+  margin: 1.5rem 0 2.25rem;
+  padding: 0.8rem 1.1rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.searchLink:hover {
+  border-color: var(--ifm-color-primary);
+  color: inherit;
+  text-decoration: none;
+}
+
 .filters {
   display: flex;
   flex-wrap: wrap;

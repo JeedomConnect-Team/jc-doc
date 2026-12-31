@@ -22,8 +22,8 @@ function Card({ type, name, summary, since }) {
     <Link to={`/docs/documentation/widgets/types/${type}`} className={styles.widget}>
       <WidgetIcon type={type} name="" size={44} />
       <span className={styles.cardText}>
-        <strong>{name}{since && <span className={styles.new}>{since}</span>}</strong>
-        <span>{summary}</span>
+        <strong>{name}{since && <span className={styles.new}>{since}</span>}</strong>{' '}
+        <span>{summary}</span>{' '}
       </span>
     </Link>
   );

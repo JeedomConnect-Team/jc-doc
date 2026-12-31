@@ -42,7 +42,7 @@ export function AtGlance(props) {
         <div key={key} className={styles.glanceItem}>
           <span className={styles.glanceIcon}><Icon name={icon} size={20} /></span>
           <div>
-            <strong>{label}</strong>
+            <strong>{label}</strong>{' '}
             <span>{props[key]}</span>
           </div>
         </div>
@@ -75,7 +75,7 @@ export function Option({ name, type, required, generic, id, children }) {
   );
 }
 
-/** Grille de `<LinkCard>` */
+/** Grille de `<LinkCard>`. Les `{' '}` séparent les textes dans l'index de la recherche */
 export function LinkCards({ children }) {
   return <div className={styles.cards}>{children}</div>;
 }
@@ -85,8 +85,8 @@ export function LinkCard({ to, icon, title, children }) {
     <Link to={to} className={styles.card}>
       <span className={styles.cardIcon}><Icon name={icon} size={24} /></span>
       <span className={styles.cardText}>
-        <strong>{title}</strong>
-        <span>{children}</span>
+        <strong>{title}</strong>{' '}
+        <span>{children}</span>{' '}
       </span>
     </Link>
   );
@@ -116,7 +116,7 @@ export function GalleryItem({ src, title, children }) {
   return (
     <div className={styles.galleryItem}>
       <img src={useBaseUrl(src)} alt="" loading="lazy" decoding="async" zoom="false" />
-      <strong>{title}</strong>
+      <strong>{title}</strong>{' '}
       {children}
     </div>
   );
@@ -144,4 +144,14 @@ export function Check({ children }) {
 /** Tableau de comparaison (markdown) : la première colonne reste visible en faisant défiler */
 export function Compare({ children }) {
   return <div className={styles.compare}>{children}</div>;
+}
+
+/** Faux champ de recherche : ouvre la page de recherche du site */
+export function SearchLink({ children }) {
+  return (
+    <Link to="/search" className={clsx(styles.search, styles.searchLink)}>
+      <Icon name="magnify" size={22} />
+      {children}
+    </Link>
+  );
 }
