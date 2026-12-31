@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { t } from '@site/src/i18n';
 import { LinkCard, LinkCards } from '@site/src/components/Widgets';
 import site from './showcase.module.css';
 import styles from './index.module.css';
@@ -10,12 +11,12 @@ import styles from './index.module.css';
 const DOCS = '/docs/documentation';
 
 const VIEWS = [
-  ['media', 1004, 'Touchez', 'Un appui sur l\'icône lance l\'action. Un appui à côté ouvre toutes les commandes.',
-    'Grande vue d\'une enceinte : pochette, commandes de lecture et volume'],
-  ['thermo', 950, 'Glissez', 'La consigne, l\'intensité d\'une lampe ou un volet suivent votre doigt.',
-    'Grande vue d\'un thermostat : la consigne se règle sur le cadran'],
-  ['energy', 920, 'Suivez', 'L\'affichage change en direct, dès que Jeedom reçoit une valeur.',
-    'Grande vue de l\'énergie : le solaire, la batterie, la maison et le réseau'],
+  ['media', 1004, t('Touchez'), t('Un appui sur l\'icône lance l\'action. Un appui à côté ouvre toutes les commandes.'),
+    t('Grande vue d\'une enceinte : pochette, commandes de lecture et volume')],
+  ['thermo', 950, t('Glissez'), t('La consigne, l\'intensité d\'une lampe ou un volet suivent votre doigt.'),
+    t('Grande vue d\'un thermostat : la consigne se règle sur le cadran')],
+  ['energy', 920, t('Suivez'), t('L\'affichage change en direct, dès que Jeedom reçoit une valeur.'),
+    t('Grande vue de l\'énergie : le solaire, la batterie, la maison et le réseau')],
 ];
 
 const FEATURES = [
@@ -30,7 +31,7 @@ const FEATURES = [
 function Shot({ name, width, height, alt, isFirst }) {
   return (
     <img
-      src={useBaseUrl(`/img/gallery/${name}.webp`)} alt={alt} width={width} height={height}
+      src={useBaseUrl(`/img/gallery/${name}.webp`)} alt={t(alt)} width={width} height={height}
       loading={isFirst ? 'eager' : 'lazy'} decoding="async"
     />
   );
@@ -45,15 +46,15 @@ function Hero() {
     <header className={site.hero}>
       <div className={clsx('container', styles.hero)}>
         <div>
-          <h1 className={styles.title}>Votre maison Jeedom, à portée de main</h1>
+          <h1 className={styles.title}>{t('Votre maison Jeedom, à portée de main')}</h1>
           <p className={styles.lead}>
-            Lumières, volets, chauffage, caméras, scénarios : JeeConnect réunit tout dans des pages que vous composez vous-même.
+            {t('Lumières, volets, chauffage, caméras, scénarios : JeeConnect réunit tout dans des pages que vous composez vous-même.')}
           </p>
           <div className={styles.buttons}>
-            <Link className={site.button} to="/download">Télécharger</Link>
-            <Link className={styles.second} to={`${DOCS}/intro`}>Découvrir JeeConnect</Link>
+            <Link className={site.button} to="/download">{t('Télécharger')}</Link>
+            <Link className={styles.second} to={`${DOCS}/intro`}>{t('Découvrir JeeConnect')}</Link>
           </div>
-          <p className={styles.systems}>Gratuit, sur Android, iPhone, iPad, Windows, macOS, Linux et en voiture.</p>
+          <p className={styles.systems}>{t('Gratuit, sur Android, iPhone, iPad, Windows, macOS, Linux et en voiture.')}</p>
         </div>
         <div className={styles.phones}>
           <Phone name="pastel" alt="JeeConnect sur un téléphone : une chambre d'enfant aux couleurs pastel" />
@@ -68,15 +69,15 @@ function Hero() {
 export default function Home() {
   return (
     <Layout
-      title="Votre maison Jeedom, sur tous vos écrans"
-      description="JeeConnect, l'application gratuite pour piloter Jeedom depuis un téléphone, une tablette, un ordinateur ou une voiture"
+      title={t('Votre maison Jeedom, sur tous vos écrans')}
+      description={t("JeeConnect, l'application gratuite pour piloter Jeedom depuis un téléphone, une tablette, un ordinateur ou une voiture")}
     >
       <div className={site.page}>
         <Hero />
         <main>
           <section className={clsx('container', site.section)}>
-            <h2>Un geste suffit</h2>
-            <p className={site.intro}>Chaque widget se commande du bout du doigt, sans chercher le bon bouton.</p>
+            <h2>{t('Un geste suffit')}</h2>
+            <p className={site.intro}>{t('Chaque widget se commande du bout du doigt, sans chercher le bon bouton.')}</p>
             <div className={styles.views}>
               {VIEWS.map(([name, height, title, text, alt]) => (
                 <article key={name}>
@@ -94,33 +95,32 @@ export default function Home() {
                 <Shot name="plan" width={1920} height={1200} alt="Une tablette murale : le plan de la maison, avec chaque widget posé dans sa pièce" />
               </div>
               <div>
-                <h2>À votre image</h2>
+                <h2>{t('À votre image')}</h2>
                 <p>
-                  Le plan de la maison sur la tablette du salon, l'essentiel sur le téléphone, tout le reste sur l'ordinateur :
-                  chaque écran a ses pages, ses couleurs et sa disposition.
+                  {t("Le plan de la maison sur la tablette du salon, l'essentiel sur le téléphone, tout le reste sur l'ordinateur : chaque écran a ses pages, ses couleurs et sa disposition.")}
                 </p>
-                <p><Link to="/showcase">Voir la galerie</Link></p>
+                <p><Link to="/showcase">{t('Voir la galerie')}</Link></p>
               </div>
             </div>
           </section>
 
           <section className={clsx('container', site.section)}>
-            <h2>Plus qu'une télécommande</h2>
-            <p className={site.intro}>Jeedom vous prévient, vous écoute et vous suit en voiture.</p>
+            <h2>{t("Plus qu'une télécommande")}</h2>
+            <p className={site.intro}>{t('Jeedom vous prévient, vous écoute et vous suit en voiture.')}</p>
             <div className={styles.features}>
               <LinkCards>
-                {FEATURES.map(([to, icon, title, text]) => <LinkCard key={to} to={to} icon={icon} title={title}>{text}</LinkCard>)}
+                {FEATURES.map(([to, icon, title, text]) => <LinkCard key={to} to={to} icon={icon} title={t(title)}>{t(text)}</LinkCard>)}
               </LinkCards>
             </div>
           </section>
 
           <section className={site.band}>
             <div className={clsx('container', site.section, site.share)}>
-              <h2>Prêt à commencer ?</h2>
-              <p>Installez le plugin dans Jeedom, l'application sur votre appareil, puis scannez un QR code. Le guide vous accompagne jusqu'à votre première page.</p>
+              <h2>{t('Prêt à commencer ?')}</h2>
+              <p>{t("Installez le plugin dans Jeedom, l'application sur votre appareil, puis scannez un QR code. Le guide vous accompagne jusqu'à votre première page.")}</p>
               <div className={clsx(styles.buttons, styles.centered)}>
-                <Link className={site.button} to={`${DOCS}/firststeps`}>Suivre le guide</Link>
-                <Link className={styles.second} to="/docs/help">Besoin d'aide ?</Link>
+                <Link className={site.button} to={`${DOCS}/firststeps`}>{t('Suivre le guide')}</Link>
+                <Link className={styles.second} to="/docs/help">{t("Besoin d'aide ?")}</Link>
               </div>
             </div>
           </section>

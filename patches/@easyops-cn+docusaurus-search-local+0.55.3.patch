@@ -117,3 +117,20 @@ index e79541d..397eabc 100644
      // Especially optimization for `zh`.
      if (language.includes("zh")) {
          // Currently only works fine with letters in Latin alphabet and Chinese.
+diff --git a/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/buildIndex.js b/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/buildIndex.js
+index 821d58f..4c65650 100644
+--- a/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/buildIndex.js
++++ b/node_modules/@easyops-cn/docusaurus-search-local/dist/server/server/utils/buildIndex.js
+@@ -8,8 +8,10 @@ const constants_1 = require("../../shared/constants");
+ let pluginInitialized = false;
+ let plugin;
+ function buildIndex(allDocuments, { language, removeDefaultStopWordFilter, removeDefaultStemmer, zhUserDict, zhUserDictPath, }) {
+-    if (!pluginInitialized) {
+-        pluginInitialized = true;
++    // jc-doc: the languages are built one after the other in the same process
++    if (pluginInitialized !== language.join()) {
++        pluginInitialized = language.join();
++        plugin = undefined;
+         if (language.length > 1 || language.some((item) => item !== "en")) {
+             require("lunr-languages/lunr.stemmer.support")(lunr_1.default);
+         }

@@ -80,7 +80,7 @@ Chaque appareil a ses propres notifications : Jeedom ne peut pas deviner lesquel
 
 ## Notification des programmations {#programmations}
 
-L'action **Me notifier** d'une [programmation](/docs/documentation/app/pages/programmation.md) utilise la notification choisie dans l'onglet **Programmation** de la fenêtre du plugin. Par défaut, c'est la première.
+L'action **Me notifier** d'une [programmation](../../app/pages/programmation.md) utilise la notification choisie dans l'onglet **Programmation** de la fenêtre du plugin. Par défaut, c'est la première.
 
 ## Autres réglages de l'application {#general}
 

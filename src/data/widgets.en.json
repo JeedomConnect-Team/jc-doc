@@ -1,0 +1,453 @@
+{
+  "families": [
+    {
+      "id": "eclairage",
+      "label": "Lighting and plugs"
+    },
+    {
+      "id": "ouvrants",
+      "label": "Shutters, doors and windows"
+    },
+    {
+      "id": "climat",
+      "label": "Heating, air and water"
+    },
+    {
+      "id": "capteurs",
+      "label": "Sensors"
+    },
+    {
+      "id": "energie",
+      "label": "Energy"
+    },
+    {
+      "id": "securite",
+      "label": "Security and presence"
+    },
+    {
+      "id": "multimedia",
+      "label": "Cameras and multimedia"
+    },
+    {
+      "id": "quotidien",
+      "label": "Everyday life"
+    },
+    {
+      "id": "synthese",
+      "label": "Summaries, curves and maps"
+    },
+    {
+      "id": "generiques",
+      "label": "Generic"
+    }
+  ],
+  "widgets": [
+    {
+      "type": "single-light-switch",
+      "name": "On/Off light",
+      "summary": "A light that turns on and off, without dimming.",
+      "family": "eclairage"
+    },
+    {
+      "type": "single-light-dim",
+      "name": "Dimmable light",
+      "summary": "A light you can dim, with the white temperature if it supports it.",
+      "family": "eclairage"
+    },
+    {
+      "type": "single-light-color",
+      "name": "Color light",
+      "summary": "A light whose color you choose. The widget takes the color of the light.",
+      "family": "eclairage"
+    },
+    {
+      "type": "group-light",
+      "name": "Group of lights",
+      "summary": "Several lights together, to control them all at once or one by one.",
+      "family": "eclairage"
+    },
+    {
+      "type": "plug",
+      "name": "Plug",
+      "summary": "A controlled plug, with the power of the appliance plugged into it.",
+      "family": "eclairage"
+    },
+    {
+      "type": "group-plug",
+      "name": "Group of plugs",
+      "summary": "Several plugs together, to control them all at once or one by one.",
+      "family": "eclairage"
+    },
+    {
+      "type": "shutter",
+      "name": "Shutter",
+      "summary": "A roller shutter or a blind, with its position, and its slats if it has any.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "group-shutter",
+      "name": "Group of shutters",
+      "summary": "Several shutters together, to open or close them in one gesture.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "door",
+      "name": "Door",
+      "summary": "A door contact: open or closed, and since when.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "group-door",
+      "name": "Group of doors",
+      "summary": "Several doors in a single widget: how many are open, and which ones.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "window",
+      "name": "Window",
+      "summary": "A window contact: open or closed, and since when.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "group-window",
+      "name": "Group of windows",
+      "summary": "Several windows in a single widget: how many are open, and which ones.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "garage",
+      "name": "Garage door",
+      "summary": "A garage door, with one command per direction or a single impulse command.",
+      "family": "ouvrants",
+      "since": "2.0.0"
+    },
+    {
+      "type": "frontgate",
+      "name": "Sliding gate",
+      "summary": "A sliding gate, with a partial opening for pedestrians if it has one.",
+      "family": "ouvrants"
+    },
+    {
+      "type": "thermostat",
+      "name": "Thermostat",
+      "summary": "A thermostat: room temperature, setpoint and modes. Works with Jeedom's Thermostat plugin.",
+      "family": "climat"
+    },
+    {
+      "type": "air-con",
+      "name": "Air conditioner",
+      "summary": "An air conditioner: power, setpoint, modes, fan speed and swing.",
+      "family": "climat"
+    },
+    {
+      "type": "fan",
+      "name": "Ventilation",
+      "summary": "A fan, a ventilation system, a cooker hood or an air purifier: power, speeds, oscillation and modes.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "water-heater",
+      "name": "Water heater",
+      "summary": "A water heater or a hot water tank: temperature, hot water available, setpoint, modes and consumption.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "humidifier",
+      "name": "Humidifier",
+      "summary": "A humidifier or a dehumidifier: humidity, setpoint, tank and modes.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "valve",
+      "name": "Valve / watering",
+      "summary": "A water, gas or watering valve: opening, duration, flow and soil moisture.",
+      "family": "climat",
+      "since": "2.0.0"
+    },
+    {
+      "type": "temperature",
+      "name": "Temperature",
+      "summary": "A temperature, with its curve over the last 24 hours and today's extremes.",
+      "family": "capteurs"
+    },
+    {
+      "type": "humidity",
+      "name": "Humidity",
+      "summary": "A humidity level, with its curve over the last 24 hours and today's extremes.",
+      "family": "capteurs"
+    },
+    {
+      "type": "air-quality",
+      "name": "Air quality",
+      "summary": "The air quality of a room or outdoors: CO2, particles, VOC, carbon monoxide or an index.",
+      "family": "capteurs",
+      "since": "2.0.0"
+    },
+    {
+      "type": "brightness",
+      "name": "Brightness",
+      "summary": "A light level in lux, with its curve over the last 24 hours and today's extremes.",
+      "family": "capteurs"
+    },
+    {
+      "type": "energy",
+      "name": "Energy",
+      "summary": "Where electricity comes from and where it goes: solar panels, battery, grid and home.",
+      "family": "energie",
+      "since": "2.0.0"
+    },
+    {
+      "type": "tempo",
+      "name": "Tempo tariff",
+      "summary": "EDF's Tempo tariff (France): today's and tomorrow's color, off-peak hours and days left.",
+      "family": "energie",
+      "since": "2.0.0"
+    },
+    {
+      "type": "power",
+      "name": "Power",
+      "summary": "A power in watts, with its curve over the last 24 hours and today's extremes.",
+      "family": "energie"
+    },
+    {
+      "type": "alarm",
+      "name": "Alarm",
+      "summary": "An alarm: arm it, disarm it, choose a mode, and see whether it is triggered.",
+      "family": "securite"
+    },
+    {
+      "type": "group-alarm",
+      "name": "Group of alarms",
+      "summary": "Several alarms together, to arm or disarm them all at once.",
+      "family": "securite"
+    },
+    {
+      "type": "lock",
+      "name": "Lock",
+      "summary": "A smart lock, with the state of the door, the battery and the last person who used it.",
+      "family": "securite",
+      "since": "2.0.0"
+    },
+    {
+      "type": "siren",
+      "name": "Siren",
+      "summary": "A siren: see whether it is sounding, stop it, trigger it or test it.",
+      "family": "securite",
+      "since": "2.0.0"
+    },
+    {
+      "type": "pir",
+      "name": "PIR",
+      "summary": "A motion sensor: idle or in alert, and since when.",
+      "family": "securite"
+    },
+    {
+      "type": "group-pir",
+      "name": "Group of PIRs",
+      "summary": "Several motion sensors in a single widget: how many are in alert, and which ones.",
+      "family": "securite"
+    },
+    {
+      "type": "presence",
+      "name": "Presence",
+      "summary": "Who is at home, and where the others are.",
+      "family": "securite",
+      "since": "2.0.0"
+    },
+    {
+      "type": "camera",
+      "name": "Camera",
+      "summary": "A live camera: video, sound, recording, pan / tilt and microphone.",
+      "family": "multimedia"
+    },
+    {
+      "type": "frigate",
+      "name": "Frigate camera",
+      "summary": "A camera managed by Frigate: the live view, and the history of what it detected.",
+      "family": "multimedia"
+    },
+    {
+      "type": "media-player",
+      "name": "Media player",
+      "summary": "A speaker, an amplifier or a player: what is playing, the cover, playback and volume.",
+      "family": "multimedia"
+    },
+    {
+      "type": "tv-remote",
+      "name": "Remote control",
+      "summary": "The remote control of a TV or a set-top box: navigation, volume, channels, playback and sources.",
+      "family": "multimedia",
+      "since": "2.0.0"
+    },
+    {
+      "type": "image",
+      "name": "Picture",
+      "summary": "A picture: a file from Jeedom, a web address, or a picture given by a command.",
+      "family": "multimedia"
+    },
+    {
+      "type": "webview",
+      "name": "Web View",
+      "summary": "A web page in the app: a Jeedom design or dashboard, or any website.",
+      "family": "multimedia"
+    },
+    {
+      "type": "scenario",
+      "name": "Scenario",
+      "summary": "A Jeedom scenario: run it, and see when it last ran.",
+      "family": "quotidien"
+    },
+    {
+      "type": "mode",
+      "name": "Mode",
+      "summary": "The current mode (Day, Night, Holidays...) and one button per mode, for example with the Mode plugin.",
+      "family": "quotidien"
+    },
+    {
+      "type": "weather",
+      "name": "Weather",
+      "summary": "The current weather and the forecast for the next four days, from your weather plugin.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "calendar",
+      "name": "Calendar",
+      "summary": "The events of one or more calendars of the Agenda plugin, to view and edit.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "robot",
+      "name": "Robot",
+      "summary": "A robot vacuum or lawn mower: state, battery, start, return to base, rooms and programs.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "timer",
+      "name": "Timer",
+      "summary": "A timer from Jeedom or a device: time left, pause, resume and ready-made durations.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "counter",
+      "name": "Counter",
+      "summary": "Anything you count: add, remove, reset, and track a goal.",
+      "family": "quotidien",
+      "since": "2.0.0"
+    },
+    {
+      "type": "appLauncher",
+      "name": "App launcher",
+      "summary": "A shortcut to another app on your Android phone.",
+      "family": "quotidien"
+    },
+    {
+      "type": "room",
+      "name": "Room summary",
+      "summary": "The Jeedom summaries of a room or the whole house: lights on, temperature, open shutters...",
+      "family": "synthese"
+    },
+    {
+      "type": "widgets-summary",
+      "name": "Summary",
+      "summary": "Several widgets on a single card, as small icons with their state.",
+      "family": "synthese"
+    },
+    {
+      "type": "favorites",
+      "name": "Favorites",
+      "summary": "Your favorite widgets, as tiles on a single card.",
+      "family": "synthese"
+    },
+    {
+      "type": "history",
+      "name": "History",
+      "summary": "The curve of a historized command, with its statistics and values.",
+      "family": "synthese"
+    },
+    {
+      "type": "group-history",
+      "name": "History group",
+      "summary": "Several curves on the same chart, to compare them.",
+      "family": "synthese"
+    },
+    {
+      "type": "geoloc",
+      "name": "Geolocation",
+      "summary": "The position of a phone, a car or a tracker on a map.",
+      "family": "synthese"
+    },
+    {
+      "type": "group-geoloc",
+      "name": "Geolocation group",
+      "summary": "Several positions on the same map: the whole family at a glance.",
+      "family": "synthese"
+    },
+    {
+      "type": "generic-switch",
+      "name": "Generic switch",
+      "summary": "Anything with a command to turn on, one to turn off and a state.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-slider",
+      "name": "Generic slider",
+      "summary": "Anything set with a slider, or a time to choose.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-action-other",
+      "name": "Generic action",
+      "summary": "One or more buttons, one per Jeedom command.",
+      "family": "generiques"
+    },
+    {
+      "type": "choices-list",
+      "name": "Choice list",
+      "summary": "A list command: the current choice, and the others within reach.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-info-numeric",
+      "name": "Generic numeric",
+      "summary": "Any number: level, flow, pressure, consumption...",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-info-binary",
+      "name": "Generic binary",
+      "summary": "Any 0 or 1 state, with your own texts.",
+      "family": "generiques"
+    },
+    {
+      "type": "group-generic-info-binary",
+      "name": "Group of generic binaries",
+      "summary": "Several 0 or 1 states in a single widget: how many are active, and which ones.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-info-string",
+      "name": "Generic text",
+      "summary": "Any text given by Jeedom.",
+      "family": "generiques"
+    },
+    {
+      "type": "generic-message",
+      "name": "Generic message",
+      "summary": "A field to write a message and send it to a command: voice announcement, SMS, notification...",
+      "family": "generiques"
+    },
+    {
+      "type": "event",
+      "name": "Event",
+      "summary": "A field to change the value of an info command yourself.",
+      "family": "generiques"
+    }
+  ]
+}

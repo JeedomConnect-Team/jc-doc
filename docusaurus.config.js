@@ -4,6 +4,26 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 import { widgets } from './src/data/widgets.json';
 import rehypeChangelog from './src/rehype/changelog.js';
+import languageScript from './src/languageScript.js';
+import lunr from 'lunr';
+
+// Chaque langue est construite à son tour, avec sa propre lecture de ce fichier (et de sidebars.js)
+const locale = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en' ? 'en' : 'fr';
+const tr = (french, english) => (locale === 'en' ? english : french);
+const BASE = '/jc-doc/';
+
+// Recherche en anglais : mêmes séparateurs qu'en français (patches/, lunr.fr.js et tokenize.js)
+lunr.tokenizer.separator = /[-\s'\u2019/()\[\]\u00AB\u00BB"\u201C\u201D\u2026,;:!?]+/;
+if (locale === 'en' && !lunr.stemmer.keepsWord) {
+  // le mot entier est rangé dans l'index à côté de sa racine : un mot en cours de frappe est trouvé
+  const { stemmer } = lunr;
+  lunr.stemmer = (token) => {
+    const stem = stemmer(token.clone());
+    return stem.toString() === token.toString() ? token : [token, stem];
+  };
+  // sous le même nom, seul écrit dans l'index : le navigateur garde la racine d'origine pour les mots cherchés
+  Object.assign(lunr.stemmer, { label: stemmer.label, keepsWord: true });
+}
 
 // Adresses d'avant la rubrique Widgets. L'application et le plugin déjà installés ouvrent
 // plugin/types/widgets/<type>, plugin/types/widgets et plugin/types/composants : à garder.
@@ -32,14 +52,14 @@ const redirects = [
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'JeeConnect',
-  tagline: 'Votre maison Jeedom, sur tous vos écrans',
+  tagline: tr('Votre maison Jeedom, sur tous vos écrans', 'Your Jeedom home, on all your screens'),
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
   url: 'https://jeedomconnect-team.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/jc-doc/',
+  baseUrl: BASE,
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -51,13 +71,16 @@ const config = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
-  // Even if you don't use internalization, you can use this field to set useful
-  // metadata like html lang. For example, if your site is Chinese, you may want
-  // to replace "en" with "zh-Hans".
+  // Français à la racine, anglais dans /en/ : pages dans i18n/en, textes du code dans i18n/en/code.json
   i18n: {
     defaultLocale: 'fr',
-    locales: ['fr'],
+    locales: ['fr', 'en'],
+    localeConfigs: {
+      fr: { label: 'Français', htmlLang: 'fr' },
+      en: { label: 'English', htmlLang: 'en' },
+    },
   },
+  headTags: [{ tagName: 'script', attributes: {}, innerHTML: languageScript(locale, BASE) }],
 
   plugins: [
     require.resolve('docusaurus-plugin-image-zoom'),
@@ -70,7 +93,8 @@ const config = {
     [
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
-        language: 'fr',
+        language: locale,
+        docsDir: tr('docs', 'i18n/en/docusaurus-plugin-content-docs/current'),
         indexBlog: false,
         indexPages: true,
         ignoreFiles: ['license'],
@@ -94,6 +118,7 @@ const config = {
           // Remove this to remove the "edit this page" links.
           editUrl:
             "https://github.com/jeedomconnect-team/jc-doc/edit/main/",
+          editLocalizedFiles: true,
           rehypePlugins: [rehypeChangelog],
         },
         theme: {
@@ -142,7 +167,7 @@ const config = {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
-            label: 'Tutoriels',
+            label: tr('Tutoriels', 'Tutorials'),
           },
           {
             type: 'docSidebar',
@@ -150,16 +175,16 @@ const config = {
             position: 'left',
             label: 'Changelog',
           },
-          { to: '/download', label: 'Téléchargement', position: 'left' },
-          { to: '/showcase', label: 'Galerie', position: 'left' },
+          { to: '/download', label: tr('Téléchargement', 'Download'), position: 'left' },
+          { to: '/showcase', label: tr('Galerie', 'Gallery'), position: 'left' },
           {
             to: '/docs/help',
-            label: 'A l\'aide',
+            label: tr('A l\'aide', 'Help'),
             position: 'right',
           },
           {
             to: '/docs/donate',
-            label: 'Nous soutenir',
+            label: tr('Nous soutenir', 'Support us'),
             position: 'right',
           },
           {
@@ -167,6 +192,7 @@ const config = {
             label: 'GitHub',
             position: 'right',
           },
+          { type: 'localeDropdown', position: 'right' },
         ],
       },
       footer: {
@@ -180,15 +206,15 @@ const config = {
                 to: '/docs/documentation/intro',
               },
               {
-                label: 'Téléchargement',
+                label: tr('Téléchargement', 'Download'),
                 to: '/download',
               },
               {
-                label: 'Licence',
+                label: tr('Licence', 'License'),
                 to: '/license',
               },
               {
-                label: 'Politique de confidentialité',
+                label: tr('Politique de confidentialité', 'Privacy policy'),
                 to: '/privacy',
               }
             ],
@@ -197,28 +223,28 @@ const config = {
             title: 'Jeedom',
             items: [
               {
-                label: 'Community Jeedom',
+                label: tr('Community Jeedom', 'Jeedom Community'),
                 href: 'https://community.jeedom.com/tag/plugin-jeedomconnect',
               },
               {
-                label: 'Market Jeedom',
+                label: tr('Market Jeedom', 'Jeedom Market'),
                 href: 'https://market.jeedom.com/index.php?v=d&p=market_display&id=4077',
               }
             ],
           },
           {
-            title: 'Plus',
+            title: tr('Plus', 'More'),
             items: [
               {
                 label: 'GitHub',
                 href: 'https://github.com/jeedomconnect-team/JeedomConnect',
               },
               {
-                label: 'APK Versions',
+                label: tr('Versions APK', 'APK versions'),
                 href: 'https://github.com/jeedomconnect-team/JeedomConnect/releases',
               },
               {
-                label: 'Nous soutenir',
+                label: tr('Nous soutenir', 'Support us'),
                 to: '/docs/donate',
               },
             ],

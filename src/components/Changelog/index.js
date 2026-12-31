@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import ExecutionEnvironment from '@docusaurus/ExecutionEnvironment';
 import Heading from '@theme/Heading';
 import { useLocation } from '@docusaurus/router';
+import { t } from '@site/src/i18n';
 import Icon from '@site/src/components/Widgets/Icon';
 import styles from './styles.module.css';
 
@@ -12,14 +13,14 @@ import styles from './styles.module.css';
 const useBrowserLayoutEffect = ExecutionEnvironment.canUseDOM ? useLayoutEffect : useEffect;
 const Context = createContext(null);
 
-const KINDS = [['all', 'Tout'], ['new', 'Nouveautés', 'plus'], ['fix', 'Corrections', 'wrench-outline']];
+const KINDS = [['all', t('Tout')], ['new', t('Nouveautés'), 'plus'], ['fix', t('Corrections'), 'wrench-outline']];
 const SCOPES = {
-  app: ['cellphone', 'Application'],
-  plugin: ['puzzle-outline', 'Plugin'],
-  both: ['connection', 'Application et plugin'],
+  app: ['cellphone', t('Application')],
+  plugin: ['puzzle-outline', t('Plugin')],
+  both: ['connection', t('Application et plugin')],
 };
 
-const plural = (count, one, many = `${one}s`) => `${count} ${count > 1 ? many : one}`;
+const plural = (count, one, many = `${one}s`) => `${count} ${t(count > 1 ? many : one)}`;
 
 /** Sans accents ni majuscules, un caractère pour un caractère (les positions servent au surlignage) */
 const plain = (text) => Array.from(text, (char) => (
@@ -146,7 +147,7 @@ export function Changelog({ years, first, children }) {
     <Context.Provider value={{ opened, toggle, found }}>
       <div className={styles.root} ref={root}>
         <noscript><style>{'[data-body]{display:block!important}'}</style></noscript>
-        <div className={styles.tools} role="search" aria-label="Filtrer le changelog">
+        <div className={styles.tools} role="search" aria-label={t('Filtrer le changelog')}>
           <label className={styles.field}>
             <Icon name="magnify" size={20} />
             <input
@@ -154,15 +155,15 @@ export function Changelog({ years, first, children }) {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               onKeyDown={(event) => event.key === 'Escape' && setQuery('')}
-              placeholder="Filtrer : caméra, volet, 1.30…"
-              aria-label="Mot ou numéro de version"
+              placeholder={t('Filtrer : caméra, volet, 1.30…')}
+              aria-label={t('Mot ou numéro de version')}
               enterKeyHint="search"
             />
             {query && (
-              <button type="button" onClick={() => setQuery('')} aria-label="Effacer"><Icon name="close" size={18} /></button>
+              <button type="button" onClick={() => setQuery('')} aria-label={t('Effacer')}><Icon name="close" size={18} /></button>
             )}
           </label>
-          <div className={styles.kinds} role="group" aria-label="Afficher">
+          <div className={styles.kinds} role="group" aria-label={t('Afficher')}>
             {KINDS.map(([id, label, icon]) => (
               <button key={id} type="button" aria-pressed={kind === id} onClick={() => setKind(id)}>
                 {icon && <Icon name={icon} size={16} />}{label}
@@ -171,15 +172,15 @@ export function Changelog({ years, first, children }) {
           </div>
           {found ? (
             <p className={styles.result} role="status">
-              {found.size ? `${plural(lines, 'ligne')} dans ${plural(found.size, 'version')}` : 'Rien trouvé'}
-              <button type="button" onClick={clear}>Tout afficher</button>
+              {found.size ? t('{lines} dans {versions}', { lines: plural(lines, 'ligne'), versions: plural(found.size, 'version') }) : t('Rien trouvé')}
+              <button type="button" onClick={clear}>{t('Tout afficher')}</button>
             </p>
           ) : (
-            <nav className={styles.years} aria-label="Années">
+            <nav className={styles.years} aria-label={t('Années')}>
               {JSON.parse(years).map(({ id, label }) => <a key={id} href={`#${id}`}>{label}</a>)}
               <button type="button" onClick={setAll}>
                 <Icon name={areAllOpen ? 'unfold-less-horizontal' : 'unfold-more-horizontal'} size={18} />
-                {areAllOpen ? 'Tout replier' : 'Tout déplier'}
+                {areAllOpen ? t('Tout replier') : t('Tout déplier')}
               </button>
             </nav>
           )}
@@ -205,7 +206,7 @@ export function ChangelogVersion({ id, version, date, scope, news, fixes, latest
   const body = useRef(null);
   const isOpen = found ? found.has(id) : opened.has(id);
   const parts = JSON.parse(groups);
-  const themes = parts.filter(({ title }) => !/^(autres )?(corrections?|nouveautés)$/i.test(title));
+  const themes = parts.filter(({ title }) => !/^((autres )?(corrections?|nouveautés)|(other )?(fix(es)?|new features?))$/i.test(title));
   const [icon, label] = SCOPES[scope] ?? [];
   const flip = () => !found && toggle(id, !isOpen);
 
@@ -229,7 +230,7 @@ export function ChangelogVersion({ id, version, date, scope, news, fixes, latest
       {/* avant le titre pour rester hors de l'index de la recherche, affiché après (order) */}
       <div className={styles.summary} onClick={flip} aria-hidden="true">
         <span className={styles.tags}>
-          {latest && <span className={styles.tagLatest}>Dernière version</span>}
+          {latest && <span className={styles.tagLatest}>{t('Dernière version')}</span>}
           {icon && <span><Icon name={icon} size={15} />{label}</span>}
           {+news > 0 && <span className={styles.tagNew}><Icon name="plus" size={15} />{plural(+news, 'nouveauté')}</span>}
           {+fixes > 0 && <span className={styles.tagFix}><Icon name="wrench-outline" size={15} />{plural(+fixes, 'correction')}</span>}
@@ -245,7 +246,7 @@ export function ChangelogVersion({ id, version, date, scope, news, fixes, latest
       </Heading>
       <div className={styles.body} id={`${id}-contenu`} data-body="" hidden={!isOpen} ref={body}>
         {parts.length > 3 && !found && (
-          <nav className={styles.parts} data-head="" aria-label={`Parties de la version ${version}`}>
+          <nav className={styles.parts} data-head="" aria-label={t('Parties de la version {version}', { version })}>
             {parts.map((part) => <a key={part.id} href={`#${part.id}`}><Icon name={part.icon} size={16} />{part.title}{' '}</a>)}
           </nav>
         )}

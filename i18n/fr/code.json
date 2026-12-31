@@ -22,5 +22,14 @@
   },
   "theme.SearchPage.searchContext.everywhere": {
     "message": "Partout"
+  },
+  "theme.NotFound.title": {
+    "message": "Page introuvable · Page not found"
+  },
+  "theme.NotFound.p1": {
+    "message": "Cette page n'existe pas, ou plus. Le menu et la recherche vous aideront à trouver la bonne."
+  },
+  "theme.NotFound.p2": {
+    "message": "This page doesn't exist, or no longer does. Use the menu or the search to find the right one."
   }
 }

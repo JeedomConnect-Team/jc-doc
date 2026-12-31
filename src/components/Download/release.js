@@ -1,4 +1,5 @@
 import React from 'react';
+import { t } from '@site/src/i18n';
 
 // Fichiers de la dernière version publiée sur GitHub. Un système dont le fichier n'est pas encore publié
 // s'affiche « Bientôt disponible », et devient téléchargeable tout seul à la publication.
@@ -93,7 +94,8 @@ export function useIsArm() {
   return isArm;
 }
 
-export const sizeText = (bytes) => `${Math.round(bytes / 1024 / 1024)} Mo`;
+export const sizeText = (bytes) => t('{size} Mo', { size: Math.round(bytes / 1024 / 1024) });
 
-export const dateText = (date) =>
-  new Date(date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+/** `locale` : langue du site, « fr » ou « en » */
+export const dateText = (date, locale) =>
+  new Date(date).toLocaleDateString(locale === 'fr' ? 'fr-FR' : 'en-US', { day: 'numeric', month: 'long', year: 'numeric' });

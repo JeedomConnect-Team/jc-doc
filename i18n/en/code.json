@@ -1,0 +1,665 @@
+{
+  "Depuis la version {since}": {
+    "message": "Since version {since}"
+  },
+  "Dans le plugin : {name}": {
+    "message": "In the plugin: {name}"
+  },
+  "Toucher l'icône": {
+    "message": "Tap the icon"
+  },
+  "Glisser le doigt": {
+    "message": "Slide your finger"
+  },
+  "Grande vue": {
+    "message": "Large view"
+  },
+  "Page de détails": {
+    "message": "Details page"
+  },
+  "Obligatoire": {
+    "message": "Required"
+  },
+  "Type générique :": {
+    "message": "Generic type:"
+  },
+  "Lampe, volet, météo...": {
+    "message": "Lamp, shutter, weather..."
+  },
+  "Chercher un widget": {
+    "message": "Search for a widget"
+  },
+  "Familles": {
+    "message": "Families"
+  },
+  "Tous": {
+    "message": "All"
+  },
+  "Aucun widget ne correspond. Essayez un autre mot, ou regardez les widgets génériques : ils s'adaptent à presque tout.": {
+    "message": "No matching widget. Try another word, or have a look at the generic widgets: they adapt to almost anything."
+  },
+  "Vignettes et carte": {
+    "message": "Tiles and card"
+  },
+  "Style Classique": {
+    "message": "Classic style"
+  },
+  "{name} : {text}": {
+    "message": "{name}: {text}"
+  },
+  "JeeConnect sur un ordinateur : la page du séjour": {
+    "message": "JeeConnect on a computer: the living room page"
+  },
+  "JeeConnect sur un téléphone : la page Énergie": {
+    "message": "JeeConnect on a phone: the Energy page"
+  },
+  "{size} Mo": {
+    "message": "{size} MB"
+  },
+  "Tout": {
+    "message": "All"
+  },
+  "Nouveautés": {
+    "message": "What's new"
+  },
+  "Corrections": {
+    "message": "Fixes"
+  },
+  "Application": {
+    "message": "App"
+  },
+  "Plugin": {
+    "message": "Plugin"
+  },
+  "Application et plugin": {
+    "message": "App and plugin"
+  },
+  "ligne": {
+    "message": "line"
+  },
+  "lignes": {
+    "message": "lines"
+  },
+  "version": {
+    "message": "version"
+  },
+  "versions": {
+    "message": "versions"
+  },
+  "nouveauté": {
+    "message": "new feature"
+  },
+  "nouveautés": {
+    "message": "new features"
+  },
+  "correction": {
+    "message": "fix"
+  },
+  "corrections": {
+    "message": "fixes"
+  },
+  "Filtrer le changelog": {
+    "message": "Filter the changelog"
+  },
+  "Filtrer : caméra, volet, 1.30…": {
+    "message": "Filter: camera, shutter, 1.30…"
+  },
+  "Mot ou numéro de version": {
+    "message": "Word or version number"
+  },
+  "Effacer": {
+    "message": "Clear"
+  },
+  "Afficher": {
+    "message": "Show"
+  },
+  "{lines} dans {versions}": {
+    "message": "{lines} in {versions}"
+  },
+  "Rien trouvé": {
+    "message": "Nothing found"
+  },
+  "Tout afficher": {
+    "message": "Show all"
+  },
+  "Années": {
+    "message": "Years"
+  },
+  "Tout replier": {
+    "message": "Collapse all"
+  },
+  "Tout déplier": {
+    "message": "Expand all"
+  },
+  "Dernière version": {
+    "message": "Latest version"
+  },
+  "Parties de la version {version}": {
+    "message": "Parts of version {version}"
+  },
+  "Touchez": {
+    "message": "Tap"
+  },
+  "Un appui sur l'icône lance l'action. Un appui à côté ouvre toutes les commandes.": {
+    "message": "A tap on the icon runs the action. A tap beside it opens all the controls."
+  },
+  "Grande vue d'une enceinte : pochette, commandes de lecture et volume": {
+    "message": "Large view of a speaker: cover, playback controls and volume"
+  },
+  "Glissez": {
+    "message": "Slide"
+  },
+  "La consigne, l'intensité d'une lampe ou un volet suivent votre doigt.": {
+    "message": "The setpoint, the brightness of a lamp or a shutter follow your finger."
+  },
+  "Grande vue d'un thermostat : la consigne se règle sur le cadran": {
+    "message": "Large view of a thermostat: the setpoint is set on the dial"
+  },
+  "Suivez": {
+    "message": "Follow"
+  },
+  "L'affichage change en direct, dès que Jeedom reçoit une valeur.": {
+    "message": "The display changes live, as soon as Jeedom receives a value."
+  },
+  "Grande vue de l'énergie : le solaire, la batterie, la maison et le réseau": {
+    "message": "Large view of the energy: solar, battery, home and grid"
+  },
+  "Plus de 60 widgets": {
+    "message": "More than 60 widgets"
+  },
+  "Lumières, volets, chauffage, énergie, alarme, caméras...": {
+    "message": "Lights, shutters, heating, energy, alarm, cameras..."
+  },
+  "Notifications": {
+    "message": "Notifications"
+  },
+  "Une photo, des boutons, une question : répondez d'un geste": {
+    "message": "A photo, buttons, a question: answer in one tap"
+  },
+  "Voiture": {
+    "message": "Car"
+  },
+  "Android Auto, Apple CarPlay et Android intégré": {
+    "message": "Android Auto, Apple CarPlay and cars with Google built-in"
+  },
+  "Géolocalisation": {
+    "message": "Geolocation"
+  },
+  "La maison réagit quand vous partez ou arrivez": {
+    "message": "Your home reacts when you leave or arrive"
+  },
+  "Voix": {
+    "message": "Voice"
+  },
+  "Parlez à Jeedom, avec un bouton ou un mot clé": {
+    "message": "Talk to Jeedom, with a button or a wake word"
+  },
+  "Sécurité": {
+    "message": "Security"
+  },
+  "Empreinte, visage ou code pour les actions sensibles": {
+    "message": "Fingerprint, face or code for sensitive actions"
+  },
+  "Votre maison Jeedom, à portée de main": {
+    "message": "Your Jeedom home, at your fingertips"
+  },
+  "Lumières, volets, chauffage, caméras, scénarios : JeeConnect réunit tout dans des pages que vous composez vous-même.": {
+    "message": "Lights, shutters, heating, cameras, scenarios: JeeConnect brings everything together in pages you compose yourself."
+  },
+  "Télécharger": {
+    "message": "Download"
+  },
+  "Découvrir JeeConnect": {
+    "message": "Discover JeeConnect"
+  },
+  "Gratuit, sur Android, iPhone, iPad, Windows, macOS, Linux et en voiture.": {
+    "message": "Free, on Android, iPhone, iPad, Windows, macOS, Linux and in the car."
+  },
+  "JeeConnect sur un téléphone : une chambre d'enfant aux couleurs pastel": {
+    "message": "JeeConnect on a phone: a child's room in pastel colors"
+  },
+  "JeeConnect sur un téléphone : des vignettes en dégradés de couleurs": {
+    "message": "JeeConnect on a phone: tiles with color gradients"
+  },
+  "JeeConnect sur un téléphone : la page de la piscine": {
+    "message": "JeeConnect on a phone: the swimming pool page"
+  },
+  "Votre maison Jeedom, sur tous vos écrans": {
+    "message": "Your Jeedom home, on all your screens"
+  },
+  "JeeConnect, l'application gratuite pour piloter Jeedom depuis un téléphone, une tablette, un ordinateur ou une voiture": {
+    "message": "JeeConnect, the free app to control Jeedom from a phone, a tablet, a computer or a car"
+  },
+  "Un geste suffit": {
+    "message": "One gesture is enough"
+  },
+  "Chaque widget se commande du bout du doigt, sans chercher le bon bouton.": {
+    "message": "Every widget is controlled with a fingertip, without looking for the right button."
+  },
+  "Une tablette murale : le plan de la maison, avec chaque widget posé dans sa pièce": {
+    "message": "A wall tablet: the floor plan of the house, with each widget placed in its room"
+  },
+  "À votre image": {
+    "message": "Made your way"
+  },
+  "Le plan de la maison sur la tablette du salon, l'essentiel sur le téléphone, tout le reste sur l'ordinateur : chaque écran a ses pages, ses couleurs et sa disposition.": {
+    "message": "The floor plan on the living room tablet, the essentials on the phone, everything else on the computer: each screen has its own pages, colors and layout."
+  },
+  "Voir la galerie": {
+    "message": "See the gallery"
+  },
+  "Plus qu'une télécommande": {
+    "message": "More than a remote control"
+  },
+  "Jeedom vous prévient, vous écoute et vous suit en voiture.": {
+    "message": "Jeedom warns you, listens to you and follows you in the car."
+  },
+  "Prêt à commencer ?": {
+    "message": "Ready to start?"
+  },
+  "Installez le plugin dans Jeedom, l'application sur votre appareil, puis scannez un QR code. Le guide vous accompagne jusqu'à votre première page.": {
+    "message": "Install the plugin in Jeedom, the app on your device, then scan a QR code. The guide takes you all the way to your first page."
+  },
+  "Suivre le guide": {
+    "message": "Follow the guide"
+  },
+  "Besoin d'aide ?": {
+    "message": "Need help?"
+  },
+  "Galerie": {
+    "message": "Gallery"
+  },
+  "Des idées pour personnaliser JeeConnect : ambiances, grandes vues, tablettes et ordinateurs": {
+    "message": "Ideas to customize JeeConnect: moods, large views, tablets and computers"
+  },
+  "Une application, votre style": {
+    "message": "One app, your style"
+  },
+  "Fonds, couleurs, formes, disposition : tout se règle, écran par écran. Voici de quoi vous donner des idées.": {
+    "message": "Backgrounds, colors, shapes, layout: everything can be set, screen by screen. Here is something to give you ideas."
+  },
+  "Voir les créations de la communauté": {
+    "message": "See the community's creations"
+  },
+  "Tablette murale : horloge, météo, alarme, volets et énergie": {
+    "message": "Wall tablet: clock, weather, alarm, shutters and energy"
+  },
+  "Téléphone : l'accueil sur un coucher de soleil": {
+    "message": "Phone: the home page on a sunset"
+  },
+  "Téléphone : des vignettes en dégradés de couleurs": {
+    "message": "Phone: tiles with color gradients"
+  },
+  "Ambiances": {
+    "message": "Moods"
+  },
+  "La même maison, douze visages. Cliquez sur une image pour l'agrandir.": {
+    "message": "The same house, twelve faces. Click a picture to enlarge it."
+  },
+  "JeeConnect sur un téléphone, ambiance « {title} »": {
+    "message": "JeeConnect on a phone, “{title}” mood"
+  },
+  "Nuit étoilée": {
+    "message": "Starry night"
+  },
+  "Des vignettes, une image de fond et des [tuiles transparentes].": {
+    "message": "Tiles, a background picture and [transparent widgets]."
+  },
+  "Lagon": {
+    "message": "Lagoon"
+  },
+  "La piscine sur une seule page, avec des [tuiles très arrondies].": {
+    "message": "The swimming pool on a single page, with [very rounded widgets]."
+  },
+  "Énergie": {
+    "message": "Energy"
+  },
+  "Thème sombre et accent doré autour du widget [Énergie].": {
+    "message": "Dark theme and golden accent around the [Energy] widget."
+  },
+  "Chambre d'enfant": {
+    "message": "Child's room"
+  },
+  "Palette de [couleurs douces] sur un fond pastel.": {
+    "message": "A palette of [soft colors] on a pastel background."
+  },
+  "Soirée cinéma": {
+    "message": "Movie night"
+  },
+  "Un [dégradé] violet, la télécommande et la lumière tamisée.": {
+    "message": "A purple [gradient], the remote control and dimmed lights."
+  },
+  "Cuisine": {
+    "message": "Kitchen"
+  },
+  "Minuteurs, électroménager et tons chauds, [compte à rebours] compris.": {
+    "message": "Timers, appliances and warm tones, [countdown] included."
+  },
+  "Style classique": {
+    "message": "Classic style"
+  },
+  "Les images et les curseurs de toujours, avec le [style Classique].": {
+    "message": "The familiar pictures and sliders, with the [Classic style]."
+  },
+  "Noël": {
+    "message": "Christmas"
+  },
+  "Un fond pour les fêtes et ses [flocons animés].": {
+    "message": "A holiday background with [animated snowflakes]."
+  },
+  "Famille": {
+    "message": "Family"
+  },
+  "Qui est là, l'[agenda] du jour et la voiture sur la carte.": {
+    "message": "Who is home, today's [calendar] and the car on the map."
+  },
+  "La [caméra], l'alarme et les serrures, en vert sur fond noir.": {
+    "message": "The [camera], the alarm and the locks, in green on black."
+  },
+  "Monochrome": {
+    "message": "Monochrome"
+  },
+  "Une [palette unie], des angles droits et rien de trop.": {
+    "message": "A [single-color palette], square corners and nothing superfluous."
+  },
+  "Jardin": {
+    "message": "Garden"
+  },
+  "Tondeuse, arrosage et [qualité de l'air] dans la brume du matin.": {
+    "message": "Lawn mower, watering and [air quality] in the morning mist."
+  },
+  "Lumière en couleur : la roue des couleurs et les couleurs favorites": {
+    "message": "Color light: the color wheel and the favorite colors"
+  },
+  "Lecteur multimédia : pochette, commandes de lecture et volume": {
+    "message": "Media player: cover, playback controls and volume"
+  },
+  "Store à lamelles : position, boutons et inclinaison des lamelles": {
+    "message": "Blind with slats: position, buttons and tilt of the slats"
+  },
+  "Météo : conditions actuelles et prévisions sur quatre jours": {
+    "message": "Weather: current conditions and four-day forecast"
+  },
+  "Télécommande de télévision": {
+    "message": "TV remote control"
+  },
+  "Énergie : le solaire, la batterie, la maison et le réseau": {
+    "message": "Energy: solar, battery, home and grid"
+  },
+  "Thermostat : la consigne se règle sur le cadran": {
+    "message": "Thermostat: the setpoint is set on the dial"
+  },
+  "Ventilateur : vitesse et oscillation": {
+    "message": "Fan: speed and oscillation"
+  },
+  "Le plan de la maison": {
+    "message": "The floor plan"
+  },
+  "Une image de votre plan en fond, et chaque widget posé dans sa pièce.": {
+    "message": "A picture of your floor plan in the background, and each widget placed in its room."
+  },
+  "La grille avancée": {
+    "message": "The advanced grid"
+  },
+  "Sur l'ordinateur": {
+    "message": "On the computer"
+  },
+  "Les menus à gauche, trois cartes par ligne et le bilan d'énergie en pleine largeur.": {
+    "message": "The menus on the left, three cards per row and the energy summary in full width."
+  },
+  "Télécharger pour ordinateur": {
+    "message": "Download for computer"
+  },
+  "Une page par pièce": {
+    "message": "One page per room"
+  },
+  "L'application la prépare toute seule, avec les widgets rangés par famille.": {
+    "message": "The app prepares it by itself, with the widgets sorted by family."
+  },
+  "La page Pièces": {
+    "message": "The Rooms page"
+  },
+  "L'agenda de la maison": {
+    "message": "The home calendar"
+  },
+  "Au jour, à la semaine ou au mois, avec une couleur par agenda.": {
+    "message": "By day, week or month, with one color per calendar."
+  },
+  "Le widget Agenda": {
+    "message": "The Calendar widget"
+  },
+  "Grandes vues": {
+    "message": "Large views"
+  },
+  "Un appui sur un widget, et toutes ses commandes sont là. [Découvrir le style Dynamique]": {
+    "message": "Tap a widget, and all its controls are there. [Discover the Dynamic style]"
+  },
+  "Sur grand écran": {
+    "message": "On a large screen"
+  },
+  "Une tablette au mur ou l'ordinateur du bureau : la place en plus sert vraiment.": {
+    "message": "A tablet on the wall or the computer in the office: the extra space is really useful."
+  },
+  "Et chez vous ?": {
+    "message": "And at your place?"
+  },
+  "Ces images viennent d'une maison de démonstration. Montrez la vôtre sur le forum, ou piochez-y d'autres idées.": {
+    "message": "These pictures come from a demonstration house. Show yours on the forum, or find more ideas there."
+  },
+  "Montrer ma création": {
+    "message": "Show my creation"
+  },
+  "Carte de l'ambiance Famille : © les contributeurs d'[OpenStreetMap]": {
+    "message": "Map of the Family mood: © [OpenStreetMap] contributors"
+  },
+  "Téléphones et tablettes récents : le bon choix presque toujours.": {
+    "message": "Recent phones and tablets: almost always the right choice."
+  },
+  "Appareils anciens, en 32 bits.": {
+    "message": "Old devices, 32-bit."
+  },
+  "Émulateurs et quelques appareils Intel.": {
+    "message": "Emulators and a few Intel devices."
+  },
+  "Universel": {
+    "message": "Universal"
+  },
+  "Tous les appareils, mais bien plus lourd.": {
+    "message": "All devices, but much larger."
+  },
+  "Ordinateur Intel ou AMD, 64 bits.": {
+    "message": "Intel or AMD computer, 64-bit."
+  },
+  "Raspberry Pi 4, 400, 5 et 500, avec un système 64 bits et un bureau.": {
+    "message": "Raspberry Pi 4, 400, 5 and 500, with a 64-bit system and a desktop."
+  },
+  "Les autres distributions.": {
+    "message": "The other distributions."
+  },
+  "Voir sur GitHub": {
+    "message": "See on GitHub"
+  },
+  "Recherche…": {
+    "message": "Searching…"
+  },
+  "Bientôt disponible": {
+    "message": "Coming soon"
+  },
+  "Tous les appareils": {
+    "message": "All devices"
+  },
+  "Installer depuis Google Play": {
+    "message": "Install from Google Play"
+  },
+  "Installer depuis l'App Store": {
+    "message": "Install from the App Store"
+  },
+  "Choisir la version Linux": {
+    "message": "Choose the Linux version"
+  },
+  "Télécharger pour {system}": {
+    "message": "Download for {system}"
+  },
+  "Votre maison, sur tous vos écrans": {
+    "message": "Your home, on all your screens"
+  },
+  "Téléphone, tablette, ordinateur, voiture : JeeConnect pilote votre Jeedom partout. Gratuitement.": {
+    "message": "Phone, tablet, computer, car: JeeConnect controls your Jeedom everywhere. For free."
+  },
+  "Nouveautés de la dernière version": {
+    "message": "What's new in the latest version"
+  },
+  "La version {system} arrive bientôt.": {
+    "message": "The {system} version is coming soon."
+  },
+  "Votre appareil": {
+    "message": "Your device"
+  },
+  "Android 7 ou plus récent, avec les services Google": {
+    "message": "Android 7 or later, with Google services"
+  },
+  "Sur Google Play, avec Android Auto. L'**APK** ajoute les SMS, le nombre de pas, le mot clé en arrière-plan... [Comparer les deux]": {
+    "message": "On Google Play, with Android Auto. The **APK** adds text messages, the step count, the wake word in the background... [Compare the two]"
+  },
+  "Variante de l'APK": {
+    "message": "APK variant"
+  },
+  "PC et Raspberry Pi, 64 bits": {
+    "message": "PC and Raspberry Pi, 64-bit"
+  },
+  "Ordinateur": {
+    "message": "Computer"
+  },
+  "Choisissez votre appareil": {
+    "message": "Choose your device"
+  },
+  "iPhone et iPad": {
+    "message": "iPhone and iPad"
+  },
+  "iOS 16 ou plus récent": {
+    "message": "iOS 16 or later"
+  },
+  "Avec Apple CarPlay et les alertes critiques.": {
+    "message": "With Apple CarPlay and critical alerts."
+  },
+  "QR code de cette page": {
+    "message": "QR code of this page"
+  },
+  "Sur votre téléphone": {
+    "message": "On your phone"
+  },
+  "Scannez ce code pour ouvrir cette page et installer l'application.": {
+    "message": "Scan this code to open this page and install the app."
+  },
+  "Windows 10 ou 11, 64 bits": {
+    "message": "Windows 10 or 11, 64-bit"
+  },
+  "Installateur": {
+    "message": "Installer"
+  },
+  "Microsoft Store : bientôt disponible": {
+    "message": "Microsoft Store: coming soon"
+  },
+  "S'installe sans mot de passe d'administrateur.": {
+    "message": "Installs without an administrator password."
+  },
+  "macOS 13 ou plus récent": {
+    "message": "macOS 13 or later"
+  },
+  "Le même fichier pour les Mac Intel et Apple.": {
+    "message": "The same file for Intel and Apple Macs."
+  },
+  "**Et dans la voiture ?** Android Auto et Apple CarPlay sont compris dans l'application du téléphone (Google Play et App Store). Avec « Google intégré », installez JeeConnect depuis le Play Store de la voiture. [En savoir plus]": {
+    "message": "**And in the car?** Android Auto and Apple CarPlay are included in the phone app (Google Play and App Store). With “Google built-in”, install JeeConnect from the car's Play Store. [Learn more]"
+  },
+  "Prêt en trois étapes": {
+    "message": "Ready in three steps"
+  },
+  "Le plugin": {
+    "message": "The plugin"
+  },
+  "Installez le plugin depuis le [Market Jeedom], puis ajoutez un appareil. Il faut Jeedom 4.2 ou plus récent.": {
+    "message": "Install the plugin from the [Jeedom Market], then add a device. Jeedom 4.2 or later is required."
+  },
+  "L'application": {
+    "message": "The app"
+  },
+  "Installez-la sur votre appareil. Le plugin et l'application portent le même numéro de version.": {
+    "message": "Install it on your device. The plugin and the app have the same version number."
+  },
+  "La connexion": {
+    "message": "The connection"
+  },
+  "Scannez le QR code affiché par le plugin, ou saisissez l'adresse de votre Jeedom. [Suivre le guide]": {
+    "message": "Scan the QR code shown by the plugin, or type the address of your Jeedom. [Follow the guide]"
+  },
+  "Aide à l'installation": {
+    "message": "Installation help"
+  },
+  "Android : quel APK choisir, et comment l'installer ?": {
+    "message": "Android: which APK to choose, and how to install it?"
+  },
+  "Gardez **arm64-v8a**, déjà choisi dans la carte [Android]. Si Android répond que l'application n'est pas compatible, prenez **Universel**.": {
+    "message": "Keep **arm64-v8a**, already chosen in the [Android] card. If Android says that the app isn't compatible, take **Universal**."
+  },
+  "Ouvrez le fichier téléchargé et autorisez l'installation si Android le demande. Play Protect peut proposer d'analyser l'application : c'est normal pour une application installée hors du Play Store.": {
+    "message": "Open the downloaded file and allow the installation if Android asks for it. Play Protect may offer to scan the app: this is normal for an app installed outside the Play Store."
+  },
+  "L'APK et la version de Google Play sont deux applications distinctes. Elles peuvent être installées ensemble, chacune avec son propre équipement dans le plugin.": {
+    "message": "The APK and the Google Play version are two separate apps. They can be installed together, each with its own equipment in the plugin."
+  },
+  "Windows : « Windows a protégé votre ordinateur »": {
+    "message": "Windows: “Windows protected your PC”"
+  },
+  "Ce message peut apparaître au premier lancement de l'installateur. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.": {
+    "message": "This message may appear the first time you run the installer. Click **More info**, then **Run anyway**."
+  },
+  "macOS : installer l'application": {
+    "message": "macOS: installing the app"
+  },
+  "Ouvrez le fichier téléchargé, puis glissez **JeeConnect** dans le dossier **Applications** avant de l'ouvrir.": {
+    "message": "Open the downloaded file, then drag **JeeConnect** into the **Applications** folder before opening it."
+  },
+  "Linux : installer le paquet ou l'archive": {
+    "message": "Linux: installing the package or the archive"
+  },
+  "Debian 12, Ubuntu 22.04, Mint 21, Raspberry Pi OS 12 ou plus récents, dans le dossier du fichier téléchargé :": {
+    "message": "Debian 12, Ubuntu 22.04, Mint 21, Raspberry Pi OS 12 or later, in the folder of the downloaded file:"
+  },
+  "Autres distributions :": {
+    "message": "Other distributions:"
+  },
+  "Le script indique les bibliothèques à ajouter s'il en manque.": {
+    "message": "The script tells which libraries to add if any are missing."
+  },
+  "Comment se font les mises à jour ?": {
+    "message": "How are updates done?"
+  },
+  "Par votre Store si l'application en vient. L'APK et les versions pour ordinateur cherchent elles-mêmes les nouvelles versions et vous proposent de les installer.": {
+    "message": "By your store, if the app comes from it. The APK and the computer versions look for new versions themselves and offer to install them."
+  },
+  "Vérifier un fichier, ou retrouver une ancienne version": {
+    "message": "Checking a file, or finding an older version"
+  },
+  "Les empreintes SHA-256 des fichiers sont dans [SHA256SUMS.txt].": {
+    "message": "The SHA-256 hashes of the files are in [SHA256SUMS.txt]."
+  },
+  "Toutes les versions sont sur [GitHub].": {
+    "message": "All versions are on [GitHub]."
+  },
+  "Vous étiez bêta-testeur ?": {
+    "message": "Were you a beta tester?"
+  },
+  "Il n'y a plus de version bêta depuis la 1.31.0 : une seule version, la même pour tout le monde. [Que faire ?]": {
+    "message": "There has been no beta version since 1.31.0: a single version, the same for everyone. [What should I do?]"
+  },
+  "Téléchargement": {
+    "message": "Download"
+  },
+  "Télécharger JeeConnect pour Android, iPhone, iPad, Windows, macOS et Linux": {
+    "message": "Download JeeConnect for Android, iPhone, iPad, Windows, macOS and Linux"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Everywhere"
+  }
+}

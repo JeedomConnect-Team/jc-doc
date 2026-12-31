@@ -5,13 +5,14 @@ import Link from '@docusaurus/Link';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import WidgetIcon from '@site/src/components/WidgetIcon';
+import { t } from '@site/src/i18n';
 import Icon from './Icon';
 import styles from './styles.module.css';
 
 const CATALOG = '/docs/documentation/widgets/catalogue';
 
-/** Haut de la fiche d'un widget : icône, nom, à quoi il sert, famille et version */
-export function WidgetHero({ type, name, summary, family, familyId, since }) {
+/** Haut de la fiche d'un widget : icône, nom (et celui du plugin s'il diffère), à quoi il sert, famille et version */
+export function WidgetHero({ type, name, plugin, summary, family, familyId, since }) {
   return (
     <header className={styles.hero}>
       <WidgetIcon type={type} name="" size={76} />
@@ -20,7 +21,8 @@ export function WidgetHero({ type, name, summary, family, familyId, since }) {
         <p className={styles.heroSummary}>{summary}</p>
         <p className={styles.chips}>
           <Link className={styles.chip} to={`${CATALOG}#${familyId}`}>{family}</Link>
-          {since && <span className={clsx(styles.chip, styles.chipNew)}>Depuis la version {since}</span>}
+          {since && <span className={clsx(styles.chip, styles.chipNew)}>{t('Depuis la version {since}', { since })}</span>}
+          {plugin && <span className={styles.chip}>{t('Dans le plugin : {name}', { name: plugin })}</span>}
         </p>
       </div>
     </header>
@@ -28,10 +30,10 @@ export function WidgetHero({ type, name, summary, family, familyId, since }) {
 }
 
 const GLANCE = [
-  ['tap', 'gesture-tap', "Toucher l'icône"],
-  ['drag', 'gesture-swipe', 'Glisser le doigt'],
-  ['view', 'arrow-expand', 'Grande vue'],
-  ['page', 'file-document-outline', 'Page de détails'],
+  ['tap', 'gesture-tap', t("Toucher l'icône")],
+  ['drag', 'gesture-swipe', t('Glisser le doigt')],
+  ['view', 'arrow-expand', t('Grande vue')],
+  ['page', 'file-document-outline', t('Page de détails')],
 ];
 
 /** Ce que fait le widget, geste par geste */
@@ -56,20 +58,29 @@ export function Options({ children }) {
   return <div className={styles.options}>{children}</div>;
 }
 
-/** Une option ou un réglage ; son explication (markdown) en contenu. `id` : ancre, si un lien y mène */
-export function Option({ name, type, required, generic, id, children }) {
+/**
+ * Une option ou un réglage ; son explication (markdown) en contenu. `id` : ancre, si un lien y mène.
+ * `plugin` : son nom dans le plugin, dans une page traduite
+ */
+export function Option({ name, plugin, type, required, generic, id, children }) {
   const { collectAnchor } = useBrokenLinks();
   if (id) collectAnchor(id);
   return (
     <div className={styles.option} id={id}>
       <div className={styles.optionHead}>
         <strong>{name}</strong>
-        {required && <span className={clsx(styles.tag, styles.tagRequired)}>Obligatoire</span>}
+        {required && <span className={clsx(styles.tag, styles.tagRequired)}>{t('Obligatoire')}</span>}
         {type && <span className={styles.tag}>{type}</span>}
       </div>
       <div className={styles.optionBody}>
         {children}
-        {generic && <p className={styles.generic}>Type générique : <code>{generic}</code></p>}
+        {(plugin || generic) && (
+          <p className={styles.generic}>
+            {plugin && t('Dans le plugin : {name}', { name: plugin })}
+            {plugin && generic && ' · '}
+            {generic && <>{t('Type générique :')} <code>{generic}</code></>}
+          </p>
+        )}
       </div>
     </div>
   );

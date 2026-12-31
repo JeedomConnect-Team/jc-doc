@@ -5,27 +5,42 @@
  * les scripts de publication : ils ne comprennent que les titres « ## Version X.Y.Z (jj/mm/aaaa) », les
  * paragraphes, les puces, le gras et les liens. Aucune balise ne doit donc être ajoutée dans une version :
  * tout ce que le site montre en plus est déduit ici du texte.
+ *
+ * La version anglaise (i18n/en/.../changelog/stable.md) suit les mêmes règles, titres de version compris.
  */
 const MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-const VERSION = /^Version (\S+)\s*(?:\((\d{2})\/(\d{2})\/(\d{4})\)|\((.+?)\))?\s*(-\s*Appli)?\s*$/;
+const ENGLISH_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+const FRENCH = {
+  date: (day, month, year) => `${day === 1 ? '1er' : day} ${MONTHS[month - 1]} ${year}`,
+  firstVersions: 'Premières versions',
+  fix: 'Correction : ',
+};
+const ENGLISH = {
+  date: (day, month, year) => `${ENGLISH_MONTHS[month - 1]} ${day}, ${year}`,
+  firstVersions: 'First versions',
+  fix: 'Fix: ',
+};
+let words = FRENCH; // langue de la page en cours
+const VERSION = /^Version (\S+)\s*(?:\((\d{2})\/(\d{2})\/(\d{4})\)|\((.+?)\))?\s*(-\s*App(?:li)?)?\s*$/;
 const FIX_TITLE = /correcti(on|f)|bugs?[ -]?fix|bug|\bfix/i;
-const FIX_ITEM = /^\W*(bugs? ?)?fi[xs]|^\W*(nombreuses )?(correction|corrig|crash)/i;
+const FIX_ITEM = /^\W*(bugs? ?)?fi[xs]|^\W*(nombreuses |many )?(correction|corrig|crash|fix)/i;
 const WIDGET = /^\/docs\/documentation\/widgets\/types\/([\w-]+)/;
 
 const GROUP_ICONS = [
-  [/voiture|carplay|android auto/i, 'car-outline'],
+  [/voiture|\bcar\b|carplay|android auto/i, 'car-outline'],
   [/correction|bug|fix/i, 'wrench-outline'],
-  [/caméra|frigate/i, 'cctv'],
-  [/géoloc/i, 'map-marker-radius-outline'],
-  [/sécurité/i, 'shield-lock-outline'],
-  [/ordinateur/i, 'monitor'],
+  [/caméra|camera|frigate/i, 'cctv'],
+  [/g[ée]oloc/i, 'map-marker-radius-outline'],
+  [/sécurité|security/i, 'shield-lock-outline'],
+  [/ordinateur|computer/i, 'monitor'],
   [/session/i, 'account-switch'],
-  [/journal/i, 'text-box-outline'],
-  [/widget|volet/i, 'widgets'],
-  [/affichage|pages/i, 'palette-outline'],
+  [/journal|\blogs?\b/i, 'text-box-outline'],
+  [/widget|volet|shutter/i, 'widgets'],
+  [/affichage|display|pages/i, 'palette-outline'],
   [/menus|information/i, 'menu'],
   [/plugin/i, 'puzzle-outline'],
-  [/application|appli/i, 'cellphone'],
+  [/application|appli|\bapp\b/i, 'cellphone'],
 ];
 
 const text = (node) => (node.value ?? (node.children ?? []).map(text).join(''));
@@ -87,10 +102,10 @@ function markItems(node, isFix, counts) {
     if (first) first.value = capitalize(first.value);
     if (kind === 'fix') {
       // « Fix fond d'écran » : le repère le dit déjà
-      const rest = first?.value.match(/^\s*fix (?!sur |pour |de |d')(.+)$/is)?.[1];
+      const rest = first?.value.match(/^\s*fix (?!sur |pour |de |d'|for |on |of )(.+)$/is)?.[1];
       if (rest) first.value = capitalize(rest);
       child.children.unshift({
-        type: 'element', tagName: 'span', properties: { dataHidden: 'true' }, children: [{ type: 'text', value: 'Correction : ' }],
+        type: 'element', tagName: 'span', properties: { dataHidden: 'true' }, children: [{ type: 'text', value: words.fix }],
       });
     } else {
       const widget = firstLink(child)?.properties?.href?.match(WIDGET)?.[1];
@@ -108,18 +123,18 @@ function groupTitle(node, next) {
   const children = node.children.filter((item) => !isBlank(item));
   if (children.length === 1 && isTag(children[0], 'strong')) return text(node).trim();
   const title = text(node).trim();
-  if (/^(nouveautés|corrections)\s*:$/i.test(title)) return title.replace(/\s*:$/, '');
+  if (/^(nouveautés|corrections|new features|fixes)\s*:$/i.test(title)) return title.replace(/\s*:$/, '');
   return next && isTag(next, 'ul') && title.length < 60 && /:$/.test(title) ? title.replace(/\s*:$/, '') : null;
 }
 
 function readScope(paragraph, isApp) {
   if (isApp) return ['app', false];
   const value = paragraph ? text(paragraph).trim() : '';
-  const scope = /^plugin uniquement/i.test(value) ? 'plugin'
-    : /^application uniquement/i.test(value) ? 'app'
-      : /^plugin et application/i.test(value) ? 'both' : undefined;
+  const scope = /^plugin (uniquement|only)/i.test(value) ? 'plugin'
+    : /^(application uniquement|app only)/i.test(value) ? 'app'
+      : /^plugin (et application|and app)/i.test(value) ? 'both' : undefined;
   // la phrase reste quand elle dit autre chose que l'étiquette
-  return [scope, /^(plugin uniquement|application uniquement|plugin et application)[\s!.]*$/i.test(value)];
+  return [scope, /^(plugin uniquement|application uniquement|plugin et application|plugin only|app only|plugin and app)[\s!.]*$/i.test(value)];
 }
 
 function readVersion(heading, nodes, isLatest) {
@@ -155,7 +170,7 @@ function readVersion(heading, nodes, isLatest) {
     node: component('ChangelogVersion', {
       id,
       version,
-      date: year ? `${+day === 1 ? '1er' : +day} ${MONTHS[month - 1]} ${year}` : note,
+      date: year ? words.date(+day, month, year) : note,
       scope,
       news: counts.new,
       fixes: counts.fix,
@@ -167,7 +182,8 @@ function readVersion(heading, nodes, isLatest) {
 
 export default function rehypeChangelog() {
   return (root, file) => {
-    if (!/[\\/]docs[\\/]changelog[\\/]stable\.md$/.test(file.path ?? '')) return;
+    if (!/[\\/](docs|current)[\\/]changelog[\\/]stable\.md$/.test(file.path ?? '')) return;
+    words = /[\\/]i18n[\\/]en[\\/]/.test(file.path) ? ENGLISH : FRENCH;
     const start = root.children.findIndex((node) => isTag(node, 'h2'));
     const versions = [];
     for (const node of root.children.slice(start)) {
@@ -176,7 +192,7 @@ export default function rehypeChangelog() {
     }
     const years = [];
     versions.forEach(([heading, nodes], i) => {
-      const { year = 'Premières versions', node } = readVersion(heading, nodes, i === 0);
+      const { year = words.firstVersions, node } = readVersion(heading, nodes, i === 0);
       if (years.at(-1)?.label !== year) {
         years.push({ id: `annee-${/^\d/.test(year) ? year : 'debut'}`, label: year, children: [] });
       }

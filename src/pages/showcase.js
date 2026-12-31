@@ -3,6 +3,7 @@ import clsx from 'clsx';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import { Rich, t } from '@site/src/i18n';
 import styles from './showcase.module.css';
 
 const FORUM = 'https://community.jeedom.com/t/montrez-vos-creations-sur-lappli/58184';
@@ -10,18 +11,18 @@ const APP = '/docs/documentation/app';
 const WIDGETS = '/docs/documentation/widgets/types';
 
 const PHONES = [
-  ['night', 'Nuit étoilée', <>Des vignettes, une image de fond et des <Link to={`${APP}/apparence/theme`}>tuiles transparentes</Link>.</>],
-  ['lagoon', 'Lagon', <>La piscine sur une seule page, avec des <Link to={`${APP}/apparence/theme`}>tuiles très arrondies</Link>.</>],
-  ['energy', 'Énergie', <>Thème sombre et accent doré autour du widget <Link to={`${WIDGETS}/energy`}>Énergie</Link>.</>],
-  ['pastel', 'Chambre d\'enfant', <>Palette de <Link to={`/docs/documentation/widgets/apparence`}>couleurs douces</Link> sur un fond pastel.</>],
-  ['cinema', 'Soirée cinéma', <>Un <Link to={`${APP}/apparence/arriere-plans`}>dégradé</Link> violet, la télécommande et la lumière tamisée.</>],
-  ['kitchen', 'Cuisine', <>Minuteurs, électroménager et tons chauds, <Link to={`${WIDGETS}/timer`}>compte à rebours</Link> compris.</>],
-  ['classic', 'Style classique', <>Les images et les curseurs de toujours, avec le <Link to={`/docs/documentation/widgets/apparence`}>style Classique</Link>.</>],
-  ['winter', 'Noël', <>Un fond pour les fêtes et ses <Link to={`${APP}/apparence/fond-ecran#animations`}>flocons animés</Link>.</>],
-  ['family', 'Famille', <>Qui est là, l'<Link to={`${WIDGETS}/calendar`}>agenda</Link> du jour et la voiture sur la carte.</>],
-  ['security', 'Sécurité', <>La <Link to={`${WIDGETS}/camera`}>caméra</Link>, l'alarme et les serrures, en vert sur fond noir.</>],
-  ['mono', 'Monochrome', <>Une <Link to={`/docs/documentation/widgets/apparence`}>palette unie</Link>, des angles droits et rien de trop.</>],
-  ['forest', 'Jardin', <>Tondeuse, arrosage et <Link to={`${WIDGETS}/air-quality`}>qualité de l'air</Link> dans la brume du matin.</>],
+  ['night', 'Nuit étoilée', 'Des vignettes, une image de fond et des [tuiles transparentes].', `${APP}/apparence/theme`],
+  ['lagoon', 'Lagon', 'La piscine sur une seule page, avec des [tuiles très arrondies].', `${APP}/apparence/theme`],
+  ['energy', 'Énergie', 'Thème sombre et accent doré autour du widget [Énergie].', `${WIDGETS}/energy`],
+  ['pastel', "Chambre d'enfant", 'Palette de [couleurs douces] sur un fond pastel.', '/docs/documentation/widgets/apparence'],
+  ['cinema', 'Soirée cinéma', 'Un [dégradé] violet, la télécommande et la lumière tamisée.', `${APP}/apparence/arriere-plans`],
+  ['kitchen', 'Cuisine', 'Minuteurs, électroménager et tons chauds, [compte à rebours] compris.', `${WIDGETS}/timer`],
+  ['classic', 'Style classique', 'Les images et les curseurs de toujours, avec le [style Classique].', '/docs/documentation/widgets/apparence'],
+  ['winter', 'Noël', 'Un fond pour les fêtes et ses [flocons animés].', `${APP}/apparence/fond-ecran#animations`],
+  ['family', 'Famille', "Qui est là, l'[agenda] du jour et la voiture sur la carte.", `${WIDGETS}/calendar`],
+  ['security', 'Sécurité', "La [caméra], l'alarme et les serrures, en vert sur fond noir.", `${WIDGETS}/camera`],
+  ['mono', 'Monochrome', 'Une [palette unie], des angles droits et rien de trop.', '/docs/documentation/widgets/apparence'],
+  ['forest', 'Jardin', "Tondeuse, arrosage et [qualité de l'air] dans la brume du matin.", `${WIDGETS}/air-quality`],
 ];
 
 const VIEWS = [
@@ -49,7 +50,7 @@ const SCREENS = [
 function Shot({ name, width, height, alt, isFirst }) {
   return (
     <img
-      src={useBaseUrl(`/img/gallery/${name}.webp`)} alt={alt} width={width} height={height}
+      src={useBaseUrl(`/img/gallery/${name}.webp`)} alt={t(alt)} width={width} height={height}
       loading={isFirst ? 'eager' : 'lazy'} decoding="async" data-zoom
     />
   );
@@ -75,17 +76,16 @@ export default function Showcase() {
   }, []);
 
   return (
-    <Layout title="Galerie" description="Des idées pour personnaliser JeeConnect : ambiances, grandes vues, tablettes et ordinateurs">
+    <Layout title={t('Galerie')} description={t('Des idées pour personnaliser JeeConnect : ambiances, grandes vues, tablettes et ordinateurs')}>
       <div ref={page} className={styles.page}>
         <header className={styles.hero}>
           <div className={clsx('container', styles.heroInside)}>
             <div className={styles.heroText}>
-              <h1>Une application, votre style</h1>
+              <h1>{t('Une application, votre style')}</h1>
               <p>
-                Fonds, couleurs, formes, disposition&nbsp;: tout se règle, écran par écran.
-                Voici de quoi vous donner des idées.
+                {t('Fonds, couleurs, formes, disposition : tout se règle, écran par écran. Voici de quoi vous donner des idées.')}
               </p>
-              <Link className={styles.button} href={FORUM}>Voir les créations de la communauté</Link>
+              <Link className={styles.button} href={FORUM}>{t('Voir les créations de la communauté')}</Link>
             </div>
             <div className={styles.devices}>
               <div className={styles.tablet}>
@@ -99,14 +99,14 @@ export default function Showcase() {
 
         <main>
           <section className={clsx('container', styles.section)}>
-            <h2>Ambiances</h2>
-            <p className={styles.intro}>La même maison, douze visages. Cliquez sur une image pour l'agrandir.</p>
+            <h2>{t('Ambiances')}</h2>
+            <p className={styles.intro}>{t("La même maison, douze visages. Cliquez sur une image pour l'agrandir.")}</p>
             <ul className={styles.phones}>
-              {PHONES.map(([name, title, text]) => (
+              {PHONES.map(([name, title, text, to]) => (
                 <li key={name}>
-                  <Phone name={name} alt={`JeeConnect sur un téléphone, ambiance « ${title} »`} />
-                  <h3>{title}</h3>
-                  <p>{text}</p>
+                  <Phone name={name} alt={t('JeeConnect sur un téléphone, ambiance « {title} »', { title: t(title) })} />
+                  <h3>{t(title)}</h3>
+                  <p><Rich to={[to]}>{text}</Rich></p>
                 </li>
               ))}
             </ul>
@@ -114,10 +114,9 @@ export default function Showcase() {
 
           <section className={styles.band}>
             <div className={clsx('container', styles.section)}>
-              <h2>Grandes vues</h2>
+              <h2>{t('Grandes vues')}</h2>
               <p className={styles.intro}>
-                Un appui sur un widget, et toutes ses commandes sont là.{' '}
-                <Link to={`/docs/documentation/widgets/apparence`}>Découvrir le style Dynamique</Link>
+                <Rich to={['/docs/documentation/widgets/apparence']}>Un appui sur un widget, et toutes ses commandes sont là. [Découvrir le style Dynamique]</Rich>
               </p>
               <div className={styles.views}>
                 {VIEWS.map(([name, height, alt]) => <Shot key={name} name={`view-${name}`} width={720} height={height} alt={alt} />)}
@@ -126,14 +125,14 @@ export default function Showcase() {
           </section>
 
           <section className={clsx('container', styles.section)}>
-            <h2>Sur grand écran</h2>
-            <p className={styles.intro}>Une tablette au mur ou l'ordinateur du bureau : la place en plus sert vraiment.</p>
+            <h2>{t('Sur grand écran')}</h2>
+            <p className={styles.intro}>{t("Une tablette au mur ou l'ordinateur du bureau : la place en plus sert vraiment.")}</p>
             <div className={styles.screens}>
               {SCREENS.map(([name, width, height, title, text, to, link]) => (
                 <article key={name}>
-                  <div className={styles.screen}><Shot name={name} width={width} height={height} alt={`${title}. ${text}`} /></div>
-                  <h3>{title}</h3>
-                  <p>{text} <Link to={to}>{link}</Link></p>
+                  <div className={styles.screen}><Shot name={name} width={width} height={height} alt={`${t(title)}. ${t(text)}`} /></div>
+                  <h3>{t(title)}</h3>
+                  <p>{t(text)} <Link to={to}>{t(link)}</Link></p>
                 </article>
               ))}
             </div>
@@ -141,10 +140,10 @@ export default function Showcase() {
 
           <section className={styles.band}>
             <div className={clsx('container', styles.section, styles.share)}>
-              <h2>Et chez vous ?</h2>
-              <p>Ces images viennent d'une maison de démonstration. Montrez la vôtre sur le forum, ou piochez-y d'autres idées.</p>
-              <Link className={styles.button} href={FORUM}>Montrer ma création</Link>
-              <small className={styles.credit}>Carte de l'ambiance Famille : © les contributeurs d'<Link href="https://www.openstreetmap.org/copyright">OpenStreetMap</Link></small>
+              <h2>{t('Et chez vous ?')}</h2>
+              <p>{t("Ces images viennent d'une maison de démonstration. Montrez la vôtre sur le forum, ou piochez-y d'autres idées.")}</p>
+              <Link className={styles.button} href={FORUM}>{t('Montrer ma création')}</Link>
+              <small className={styles.credit}><Rich to={['https://www.openstreetmap.org/copyright']}>Carte de l'ambiance Famille : © les contributeurs d'[OpenStreetMap]</Rich></small>
             </div>
           </section>
         </main>
