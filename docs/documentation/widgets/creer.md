@@ -63,7 +63,7 @@ JeeConnect reconnaît vos appareils grâce aux **types génériques** des comman
 <TabItem value="plugin" label="Dans le plugin">
 
 - Pour un widget : **Ajouter un Widget**, choisissez le type, puis **Création automatique**. Avec **Choisir un équipement JC**, les widgets créés sont aussi ajoutés à une page de cet équipement.
-- Pour plusieurs types à la fois : **Création de widgets en masse**.
+- Pour tous les widgets d'un même type : **Création de widgets en masse**. Choisissez le type, gardez cochés ceux que vous voulez, puis cliquez sur **Créer**.
 
 </TabItem>
 </Tabs>
