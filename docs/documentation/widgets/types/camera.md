@@ -108,6 +108,12 @@ Tourne la caméra vers la droite
 
 </Option>
 
+<Option name="Arrêt du mouvement" type="Commande action">
+
+Facultatif, pour une caméra qui continue de tourner jusqu'en butée. Avec cette commande, la caméra tourne tant que la flèche est maintenue et s'arrête quand vous la relâchez. Un appui bref la déplace d'un petit cran. Application 2.0.1 ou plus récente
+
+</Option>
+
 </Options>
 
 ### Réglages

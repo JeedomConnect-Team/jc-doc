@@ -108,6 +108,12 @@ Pans the camera right
 
 </Option>
 
+<Option name="Stop the movement" plugin="Arrêt du mouvement" type="Action command">
+
+Optional, for a camera that keeps turning until it reaches its limit. With this command, the camera turns as long as the arrow is held and stops when you release it. A short press moves it by a small step. App 2.0.1 or later
+
+</Option>
+
 </Options>
 
 ### Settings {#réglages}
