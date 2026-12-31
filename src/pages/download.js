@@ -194,7 +194,10 @@ function Devices({ system, release }) {
       <div className={styles.computers}>
         <Card
           icon="windows" title="Windows" needs="Windows 10 ou 11, 64 bits" isHere={system === 'windows'}
-          buttons={<FileButton release={release} file="windows">Installateur</FileButton>}
+          buttons={<>
+            <FileButton release={release} file="windows">Installateur</FileButton>
+            <span className={styles.soon}>Microsoft Store : bientôt disponible</span>
+          </>}
         >
           <p>S'installe sans mot de passe d'administrateur.</p>
         </Card>
