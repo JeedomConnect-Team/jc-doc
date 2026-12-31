@@ -2,6 +2,7 @@
 title: "Groupe d'historiques"
 hide_title: true
 description: "Plusieurs courbes sur un même graphique, pour les comparer."
+keywords: ["graphique", "courbe", "comparer"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

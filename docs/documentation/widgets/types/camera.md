@@ -2,6 +2,7 @@
 title: "Caméra"
 hide_title: true
 description: "Une caméra en direct : vidéo, son, enregistrement, orientation et micro."
+keywords: ["vidéo", "surveillance", "RTSP", "ONVIF", "go2rtc", "sonnette", "interphone"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -1,6 +1,7 @@
 ---
 title: Les menus
 description: "Créer les menus du bas et du haut, et régler leur nom, leur image, leur fond et leur pastille."
+keywords: ["ajouter un menu", "ajouter une page", "nouvelle page", "onglet", "sous-menu"]
 ---
 
 import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';

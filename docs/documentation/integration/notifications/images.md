@@ -1,6 +1,7 @@
 ---
 title: Envoyer des images
 description: "Joindre une photo de caméra ou un fichier à une notification, et comprendre pourquoi il n'arrive pas."
+keywords: ["photo", "capture de caméra", "pièce jointe"]
 ---
 
 L'option `files` joint une ou plusieurs images à une notification : la photo du portier, une capture de caméra, un graphique.

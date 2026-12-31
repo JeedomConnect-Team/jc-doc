@@ -1,6 +1,7 @@
 ---
 title: Commandes infos
 description: "Ce que chaque appareil envoie à Jeedom : batterie, position, écran, réseau, alarme, volume..."
+keywords: ["commande info", "dernière connexion"]
 ---
 
 import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';

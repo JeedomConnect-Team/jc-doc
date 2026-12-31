@@ -2,6 +2,7 @@
 title: "PIR"
 hide_title: true
 description: "Un capteur de mouvement : au repos ou en alerte, et depuis quand."
+keywords: ["mouvement", "détecteur", "présence"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

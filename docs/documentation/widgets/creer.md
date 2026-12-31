@@ -1,6 +1,7 @@
 ---
 title: Créer un widget
 description: "Créer un widget à la main, en copiant un autre ou automatiquement, dans l'application ou dans le plugin."
+keywords: ["ajouter un widget", "nouveau widget", "création de widgets"]
 ---
 
 Vous pouvez créer un widget dans l'application ou dans le plugin. Le résultat est le même.

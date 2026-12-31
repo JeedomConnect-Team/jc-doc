@@ -1,6 +1,7 @@
 ---
 title: Configurer ses notifications
 description: "Créer des canaux et des notifications, dans l'application ou dans le plugin, et prévenir plusieurs appareils."
+keywords: ["push", "son", "sonnerie", "canal", "ne pas déranger"]
 ---
 
 Les réglages se font **des deux côtés**, sur la même configuration :

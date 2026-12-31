@@ -2,6 +2,7 @@
 title: "Ventilation"
 hide_title: true
 description: "Un ventilateur, une VMC, une hotte ou un purificateur : marche, vitesses, oscillation et modes."
+keywords: ["VMC", "ventilation"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

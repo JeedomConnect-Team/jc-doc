@@ -63,6 +63,25 @@ const config = {
     ['@docusaurus/plugin-client-redirects', { redirects }],
   ],
 
+  // Moteur de recherche : index construit avec le site, rien n'est envoyé ailleurs.
+  // Le français (apostrophes, mots en cours de frappe) est réglé par les correctifs de patches/.
+  themes: [
+    [
+      require.resolve('@easyops-cn/docusaurus-search-local'),
+      {
+        language: 'fr',
+        indexBlog: false,
+        indexPages: true,
+        ignoreFiles: ['license'],
+        hashed: 'filename',
+        highlightSearchTermsOnTargetPage: true,
+        searchResultLimits: 10,
+        searchResultContextMaxLength: 70,
+        explicitSearchResultPath: true,
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',

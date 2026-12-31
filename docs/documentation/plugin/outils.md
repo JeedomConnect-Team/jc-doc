@@ -1,6 +1,7 @@
 ---
 title: Entretien et dépannage
 description: "Vues d'ensemble, widgets à corriger, sauvegarde et transfert, logs, remise à zéro."
+keywords: ["problème", "erreur", "panne", "ne marche pas", "ne fonctionne pas", "connexion impossible", "dépannage", "logs"]
 ---
 
 Garder un œil sur tous vos widgets et vos appareils, en faire une copie, et trouver d'où vient un problème.

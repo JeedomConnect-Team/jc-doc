@@ -2,6 +2,7 @@
 title: "Puissance"
 hide_title: true
 description: "Une puissance en watts, avec sa courbe des dernières 24 heures et ses extrêmes du jour."
+keywords: ["consommation", "électricité", "watt"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

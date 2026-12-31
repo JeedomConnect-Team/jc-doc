@@ -1,6 +1,7 @@
 ---
 title: Écran
 description: "Plein écran, orientation et mise en veille."
+keywords: ["plein écran", "écran toujours allumé", "veille", "rotation", "paysage"]
 ---
 
 Ces trois réglages sont en bas de la carte **Thème et interface** des Préférences. Ils sont surtout utiles sur une tablette murale.

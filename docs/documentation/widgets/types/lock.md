@@ -2,6 +2,7 @@
 title: "Serrure"
 hide_title: true
 description: "Une serrure connectée, avec l'état de la porte, la batterie et la dernière personne passée."
+keywords: ["serrure", "verrou"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

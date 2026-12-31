@@ -1,6 +1,7 @@
 ---
 title: Réglages communs
 description: "Les réglages que l'on retrouve dans tous les widgets : nom, images, condition d'affichage, sécurité..."
+keywords: ["image conditionnelle", "images conditionnelles", "icône selon l'état", "changer l'icône", "code PIN", "confirmation", "modifier un widget"]
 ---
 
 Ces réglages se retrouvent dans presque tous les widgets, dans l'application comme dans le plugin. Ceux qui sont propres à un type sont dans sa fiche, au [catalogue](./catalogue.md).

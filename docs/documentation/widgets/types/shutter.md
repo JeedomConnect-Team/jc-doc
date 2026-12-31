@@ -2,6 +2,7 @@
 title: "Volet"
 hide_title: true
 description: "Un volet roulant ou un store, avec sa position et ses lamelles s'il en a."
+keywords: ["store", "volet roulant", "BSO", "lamelles", "persienne"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

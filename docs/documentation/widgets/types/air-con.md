@@ -2,6 +2,7 @@
 title: "Climatiseur"
 hide_title: true
 description: "Un climatiseur : marche, consigne, modes, ventilation et oscillation."
+keywords: ["clim", "climatisation", "pompe à chaleur", "chauffage"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

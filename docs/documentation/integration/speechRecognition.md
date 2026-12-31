@@ -1,6 +1,7 @@
 ---
 title: Reconnaissance vocale
 description: "Commander Jeedom à la voix, avec un bouton ou un mot clé."
+keywords: ["micro", "voix", "commande vocale", "mot clé", "assistant vocal", "hotword", "interactions"]
 ---
 
 Dites « allume le salon » et Jeedom s'en charge. L'écoute se lance de deux façons :

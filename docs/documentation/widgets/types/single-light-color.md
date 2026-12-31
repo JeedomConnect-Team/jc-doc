@@ -2,6 +2,7 @@
 title: "Lumière de couleurs"
 hide_title: true
 description: "Une lampe dont vous choisissez la couleur. Le widget prend la couleur de la lampe."
+keywords: ["lampe", "ampoule", "éclairage", "RGB", "LED", "couleur", "lumière"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

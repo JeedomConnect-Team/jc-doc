@@ -1,0 +1,119 @@
+diff --git a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/SearchBar/SearchBar.jsx b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/SearchBar/SearchBar.jsx
+index 10ef222..61082a4 100644
+--- a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/SearchBar/SearchBar.jsx
++++ b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/SearchBar/SearchBar.jsx
+@@ -398,7 +398,7 @@ export default function SearchBar({ handleSearchBarToggle, }) {
+             id: "theme.SearchBar.label",
+             message: "Search",
+             description: "The ARIA label and placeholder for search button",
+-        })} aria-label="Search" className={`navbar__search-input ${styles.searchInput}`} onMouseEnter={onInputMouseEnter} onFocus={onInputFocus} onBlur={onInputBlur} onChange={onInputChange} ref={searchBarRef} value={inputValue}/>
++        })} aria-label={translate({ id: "theme.SearchBar.label", message: "Search" })} className={`navbar__search-input ${styles.searchInput}`} onMouseEnter={onInputMouseEnter} onFocus={onInputFocus} onBlur={onInputBlur} onChange={onInputChange} ref={searchBarRef} value={inputValue}/>
+       {askAi && AskAIWidgetComponent && (<AskAIWidgetComponent ref={askAIWidgetRef} {...askAi}>
+           <span hidden></span>
+         </AskAIWidgetComponent>)}
+diff --git a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/worker.js b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/worker.js
+index 4c84cd0..b05adbe 100644
+--- a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/worker.js
++++ b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/theme/worker.js
+@@ -28,9 +28,18 @@ export class SearchWorker {
+         const { wrappedIndexes, zhDictionary } = await this.lowLevelFetchIndexes(baseUrl, searchContext);
+         const queries = smartQueries(rawTokens, zhDictionary);
+         const results = [];
++        // jc-doc: titles, then keywords; the changelog comes last
++        const [titles, headings, descriptions, keywords, contents] = wrappedIndexes;
++        const orderedIndexes = [titles, keywords, headings, descriptions, contents].filter(Boolean);
++        const changelog = [];
++        const isChangelog = (document) => document.u.includes("/changelog/");
+         search: for (const { term, tokens } of queries) {
+-            for (const { documents, index, type } of wrappedIndexes) {
+-                results.push(...index
++            // jc-doc: typo tolerance only when nothing else was found
++            if (results.length + changelog.length > 0 && term.some((item) => item.editDistance)) {
++                continue;
++            }
++            for (const { documents, index, type } of orderedIndexes) {
++                const found = index
+                     .query((query) => {
+                     for (const item of term) {
+                         query.term(item.value, {
+@@ -42,10 +51,9 @@ export class SearchWorker {
+                         });
+                     }
+                 })
+-                    .slice(0, limit)
++                    .slice(0, limit * 3)
+                     // Remove duplicated results.
+-                    .filter((result) => !results.some((item) => item.document.i.toString() === result.ref))
+-                    .slice(0, limit - results.length)
++                    .filter((result) => ![...results, ...changelog].some((item) => item.document.i.toString() === result.ref))
+                     .map((result) => {
+                     const document = documents.find((doc) => doc.i.toString() === result.ref);
+                     return {
+@@ -57,13 +65,26 @@ export class SearchWorker {
+                         tokens,
+                         score: result.score,
+                     };
+-                }));
++                });
++                for (const item of found) {
++                    // A page found by its title isn't listed again for its keywords or description
++                    if ((item.type === SearchDocumentType.Keywords || item.type === SearchDocumentType.Description) && results.some((other) => other.document === item.page || (other.page === item.page && other.type !== SearchDocumentType.Heading && other.type !== SearchDocumentType.Content))) {
++                        continue;
++                    }
++                    if (isChangelog(item.document)) {
++                        changelog.push(item);
++                    }
++                    else if (results.length < limit) {
++                        results.push(item);
++                    }
++                }
+                 if (results.length >= limit) {
+                     break search;
+                 }
+             }
+         }
+         sortSearchResults(results);
++        results.push(...changelog.slice(0, limit - results.length));
+         processTreeStatusOfSearchResults(results);
+         return results;
+     }
+diff --git a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/smartQueries.js b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/smartQueries.js
+index 9887f51..a088660 100644
+--- a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/smartQueries.js
++++ b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/smartQueries.js
+@@ -61,7 +61,11 @@ export function smartQueries(tokens, zhDictionary) {
+                 newTerms.push(filteredTerm);
+             }
+         }
+-        terms.push(...newTerms);
++        // jc-doc: stop words are not in the index, a term holding one never finds anything useful
++        if (newTerms.length > 0) {
++            terms.length = 0;
++            terms.push(...refinedTerms.filter((term) => term.length > 0));
++        }
+     }
+     else {
+         refinedTerms = terms.slice();
+@@ -99,7 +103,7 @@ function termsToQueries(terms, editDistance, maybeTyping) {
+                 const trailing = maybeTyping
+                     ? item.trailing || item.maybeTyping
+                     : item.trailing;
+-                const distance = editDistance > 0 && item.value.length > editDistance
++                const distance = editDistance > 0 && item.value.length > 4 // jc-doc: no typo tolerance for short words
+                     ? editDistance
+                     : undefined;
+                 return {
+diff --git a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/tokenize.js b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/tokenize.js
+index e79541d..397eabc 100644
+--- a/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/tokenize.js
++++ b/node_modules/@easyops-cn/docusaurus-search-local/dist/client/client/utils/tokenize.js
+@@ -14,7 +14,8 @@ export function tokenize(text, language) {
+             .tokenizer(text)
+             .map((token) => token.toString());
+     }
+-    let regExpMatchWords = /[^-\s]+/g;
++    // jc-doc: same separators as lunr.tokenizer.separator in lunr.fr.js
++    let regExpMatchWords = /[^-\s'\u2019/()\[\]\u00AB\u00BB"\u201C\u201D\u2026,;:!?]+/g;
+     // Especially optimization for `zh`.
+     if (language.includes("zh")) {
+         // Currently only works fine with letters in Latin alphabet and Chinese.

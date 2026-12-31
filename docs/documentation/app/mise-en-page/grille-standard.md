@@ -1,6 +1,7 @@
 ---
 title: Grille standard
 description: "Comment l'application range les éléments : cartes, vignettes, nombre par ligne, pleine largeur."
+keywords: ["nombre de colonnes", "vignette", "carte", "taille des widgets"]
 ---
 
 Avec la grille standard, l'application range les éléments **ligne par ligne, dans l'ordre de la liste**. Vous choisissez l'ordre et la taille générale, elle s'occupe du reste et s'adapte à l'écran.

@@ -3,6 +3,7 @@ title: Géolocalisation
 sidebar_label: Vue d'ensemble
 pagination_label: Géolocalisation
 description: "Savoir qui est à la maison, suivre un trajet, et choisir entre geofencing et tracking."
+keywords: ["GPS", "position", "présence", "geofencing", "tracking"]
 ---
 
 import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';

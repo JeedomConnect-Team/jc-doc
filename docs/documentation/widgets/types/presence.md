@@ -2,6 +2,7 @@
 title: "Présence"
 hide_title: true
 description: "Qui est à la maison, et où sont les autres."
+keywords: ["qui est là", "personnes", "occupation"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

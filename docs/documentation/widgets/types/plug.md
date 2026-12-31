@@ -2,6 +2,7 @@
 title: "Prise"
 hide_title: true
 description: "Une prise commandée, avec la puissance de l'appareil branché dessus."
+keywords: ["prise connectée", "multiprise"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

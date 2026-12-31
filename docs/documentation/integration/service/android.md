@@ -1,6 +1,7 @@
 ---
 title: Service Android
 description: "Le service qui relie en permanence un téléphone ou une tablette Android à Jeedom."
+keywords: ["nombre de pas", "capteurs du téléphone", "wifi", "SMS", "appel", "alarme du réveil"]
 ---
 
 Le service tourne en tâche de fond et garde l'appareil relié à Jeedom, que l'application soit affichée, en arrière-plan ou fermée.

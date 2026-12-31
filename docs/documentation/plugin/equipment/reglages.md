@@ -1,6 +1,7 @@
 ---
 title: Réglages de l'équipement
 description: "Tous les réglages de l'onglet Équipement : connexion, utilisateur, accès aux pages, position, QR code."
+keywords: ["QR code", "clé API", "droits", "utilisateur"]
 ---
 
 Ouvrez un appareil depuis la page du plugin : ses réglages sont dans l'onglet **Équipement**. N'oubliez pas de **Sauvegarder** après un changement.

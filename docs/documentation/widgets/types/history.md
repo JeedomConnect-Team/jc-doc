@@ -2,6 +2,7 @@
 title: "Historique"
 hide_title: true
 description: "La courbe d'une commande historisée, avec ses statistiques et ses valeurs."
+keywords: ["graphique", "courbe"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

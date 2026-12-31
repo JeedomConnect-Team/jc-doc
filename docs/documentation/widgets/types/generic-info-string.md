@@ -2,6 +2,7 @@
 title: "Générique texte"
 hide_title: true
 description: "N'importe quel texte donné par Jeedom."
+keywords: ["texte", "afficher une valeur"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -1,6 +1,7 @@
 ---
 title: Précision et batterie
 description: "Fiabiliser les lieux, régler la fréquence et la précision des positions, garder les trajets sans réseau."
+keywords: ["GPS", "consommation de batterie", "autonomie"]
 ---
 
 Les réglages d'origine conviennent dans la plupart des cas. Si vos lieux réagissent mal, commencez par ces vérifications.

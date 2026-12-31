@@ -2,6 +2,7 @@
 title: "Thermostat"
 hide_title: true
 description: "Un thermostat : température de la pièce, consigne et modes. Compatible avec le plugin Thermostat de Jeedom."
+keywords: ["chauffage", "radiateur", "chaudière", "consigne"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

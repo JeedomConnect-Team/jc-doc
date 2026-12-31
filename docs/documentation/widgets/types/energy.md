@@ -2,6 +2,7 @@
 title: "Énergie"
 hide_title: true
 description: "D'où vient l'électricité et où elle va : panneaux solaires, batterie, réseau et maison."
+keywords: ["panneaux solaires", "photovoltaïque", "Linky", "compteur", "batterie", "consommation"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

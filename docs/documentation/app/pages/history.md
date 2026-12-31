@@ -1,5 +1,6 @@
 ---
 title: Historique
+keywords: ["courbe", "graphique", "historique d'une commande"]
 ---
 
 L'**historique** montre l'évolution d'une valeur dans le temps : température, consommation, ouverture d'une porte...

@@ -1,6 +1,7 @@
 ---
 title: Le contenu d'une page
 description: "Ajouter des widgets, des composants et des groupes à une page, les ranger et les déplacer."
+keywords: ["ajouter un widget", "déplacer un widget", "supprimer un widget", "retirer", "groupe de widgets"]
 ---
 
 Une page contient trois sortes d'éléments :

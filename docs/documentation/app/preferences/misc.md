@@ -1,5 +1,6 @@
 ---
 title: Langue, mises à jour et debug
+keywords: ["mise à jour", "langue", "anglais", "mode debug"]
 ---
 
 ## Mises à jour *(APK Android et ordinateurs)* {#updates}

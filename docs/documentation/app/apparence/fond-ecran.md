@@ -1,6 +1,7 @@
 ---
 title: Fond d'écran
 description: "Une image ou des couleurs derrière vos pages, qui peuvent changer toutes seules."
+keywords: ["image de fond", "wallpaper", "photo en arrière-plan"]
 ---
 
 `Préférences` → **Fond d'écran** choisit ce qui est affiché derrière toutes les pages.

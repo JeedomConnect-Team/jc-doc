@@ -1,6 +1,7 @@
 ---
 title: Apparence des widgets
 description: "Choisir entre les styles Dynamique et Classique, changer les couleurs, et personnaliser un widget sur un appareil."
+keywords: ["changer la couleur", "couleur des widgets", "style", "Dynamique", "Classique", "personnaliser un widget"]
 ---
 
 ## Deux styles au choix

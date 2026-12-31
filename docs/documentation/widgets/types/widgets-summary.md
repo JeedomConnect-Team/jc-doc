@@ -2,6 +2,7 @@
 title: "Résumé"
 hide_title: true
 description: "Plusieurs widgets sur une seule carte, sous forme de petites icônes avec leur état."
+keywords: ["regrouper des widgets", "dossier"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

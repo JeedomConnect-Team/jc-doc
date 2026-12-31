@@ -2,6 +2,7 @@
 title: "Web View"
 hide_title: true
 description: "Une page web dans l'application : un design ou le dashboard de Jeedom, ou n'importe quel site."
+keywords: ["page web", "site internet", "iframe", "url"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -2,6 +2,7 @@
 title: "Générique numérique"
 hide_title: true
 description: "N'importe quel nombre : niveau, débit, pression, consommation..."
+keywords: ["nombre", "valeur", "afficher une valeur", "capteur"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

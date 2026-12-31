@@ -2,6 +2,7 @@
 title: "Portail coulissant"
 hide_title: true
 description: "Un portail coulissant, avec une ouverture partielle pour les piétons s'il en a une."
+keywords: ["portail", "portillon"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -1,6 +1,7 @@
 ---
 title: Thème et couleurs
 description: "Mode clair ou sombre, couleurs de l'application, forme des cartes."
+keywords: ["changer la couleur", "changer les couleurs", "mode sombre", "mode nuit", "dark mode"]
 ---
 
 `Préférences` → **Thème et couleurs** définit les couleurs de toute l'application : barres, menus, cartes, boutons et textes.

@@ -2,6 +2,7 @@
 title: "Lumière On/Off"
 hide_title: true
 description: "Une lampe qui s'allume et s'éteint, sans réglage d'intensité."
+keywords: ["lampe", "ampoule", "éclairage", "interrupteur", "lumière"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -2,6 +2,7 @@
 id: webviewTunnel
 title: Pages web hors LAN
 description: "Ouvrir loin de chez soi les pages web de son réseau local, sans rien configurer."
+keywords: ["tunnel", "page web à l'extérieur", "webview en 4G"]
 ---
 
 Le widget [Web View](../widgets/types/webview.md) affiche une page web, par exemple Zigbee2MQTT, Frigate ou l'interface d'une caméra. Quand cette page n'existe que sur votre réseau local, le plugin crée un **tunnel** pour qu'elle s'ouvre aussi loin de chez vous : pas de port à ouvrir sur la box, pas de nom de domaine, pas de compte à créer.

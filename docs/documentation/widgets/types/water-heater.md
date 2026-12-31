@@ -2,6 +2,7 @@
 title: "Chauffe-eau"
 hide_title: true
 description: "Un chauffe-eau ou un ballon : température, eau chaude disponible, consigne, modes et consommation."
+keywords: ["cumulus", "chauffe-eau", "eau chaude"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

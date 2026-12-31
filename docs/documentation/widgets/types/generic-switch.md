@@ -2,6 +2,7 @@
 title: "Générique switch"
 hide_title: true
 description: "Tout ce qui a une commande pour allumer, une pour éteindre et un état."
+keywords: ["interrupteur", "on off", "bascule"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

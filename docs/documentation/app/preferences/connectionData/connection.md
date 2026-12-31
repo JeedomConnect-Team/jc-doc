@@ -1,5 +1,6 @@
 ---
 title: Connexions et sessions
+keywords: ["websocket", "polling", "http", "déconnecter", "se déconnecter"]
 ---
 
 `Préférences` → **Connexions et sessions** montre à quels Jeedom l'application est connectée, et permet de choisir la session affichée.

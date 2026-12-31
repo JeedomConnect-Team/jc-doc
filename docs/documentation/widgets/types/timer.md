@@ -2,6 +2,7 @@
 title: "Minuteur"
 hide_title: true
 description: "Un minuteur de Jeedom ou d'un appareil : temps restant, pause, reprise et durées toutes prêtes."
+keywords: ["compte à rebours", "cuisson"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

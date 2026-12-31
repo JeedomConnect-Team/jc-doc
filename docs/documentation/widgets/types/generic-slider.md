@@ -2,6 +2,7 @@
 title: "Générique slider"
 hide_title: true
 description: "Tout ce qui se règle avec un curseur, ou une heure à choisir."
+keywords: ["curseur", "slider"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

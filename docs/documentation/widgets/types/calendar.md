@@ -2,6 +2,7 @@
 title: "Agenda"
 hide_title: true
 description: "Les événements d'un ou plusieurs agendas du plugin Agenda, à consulter et à modifier."
+keywords: ["agenda", "planning", "rendez-vous"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

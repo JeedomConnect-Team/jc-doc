@@ -1,6 +1,7 @@
 ---
 title: Grille avancée
 description: "Placer, redimensionner, superposer et verrouiller les éléments d'une page."
+keywords: ["agrandir un widget", "taille des widgets", "plan de la maison", "disposition libre"]
 ---
 
 Avec la grille avancée, vous choisissez la place et la taille de chaque élément. Elle convient bien à un écran qui ne change pas, comme une tablette murale.

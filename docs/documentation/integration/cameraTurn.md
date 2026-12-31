@@ -2,6 +2,7 @@
 id: cameraTurn
 title: Caméras hors LAN
 description: "Voir ses caméras en temps réel loin de chez soi, avec un relais gratuit ou par abonnement."
+keywords: ["TURN", "STUN", "WebRTC", "caméra en 4G", "caméra à l'extérieur", "go2rtc"]
 ---
 
 Loin de chez vous, une caméra qui utilise l'option **Flux vidéo optimisé (go2rtc)** s'affiche déjà, avec un léger retard. Un **relais** la rend instantanée et permet de parler avec le [micro](../widgets/types/camera.md) : c'est un service en ligne par lequel votre appareil et votre Jeedom se rejoignent, sans rien ouvrir sur votre box. On l'appelle un relais **TURN**.

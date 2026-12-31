@@ -2,6 +2,7 @@
 title: "Météo"
 hide_title: true
 description: "La météo du moment et les prévisions des quatre prochains jours, à partir de votre plugin météo."
+keywords: ["prévisions", "pluie"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

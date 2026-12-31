@@ -3,6 +3,7 @@ title: Hors de la maison
 sidebar_label: Vue d'ensemble
 pagination_label: Hors de la maison
 description: "Utiliser JeeConnect loin de chez soi : adresse externe de Jeedom, caméras et pages web du réseau local."
+keywords: ["accès externe", "extérieur", "4G", "5G", "à distance", "VPN", "reverse proxy"]
 ---
 
 Loin de chez vous, l'application passe d'elle-même par l'**adresse externe** de votre Jeedom, puis revient à l'adresse locale en rentrant. Les commandes, les états et les historiques fonctionnent alors partout.

@@ -1,5 +1,6 @@
 ---
 title: Batteries
+keywords: ["pile", "piles", "batterie faible", "niveau de batterie"]
 ---
 
 La page **Batteries** montre le niveau de tous les équipements sur pile de Jeedom, les plus urgents d'abord.

@@ -1,0 +1,55 @@
+diff --git a/node_modules/lunr-languages/lunr.fr.js b/node_modules/lunr-languages/lunr.fr.js
+index 6895928..6c6a8c8 100644
+--- a/node_modules/lunr-languages/lunr.fr.js
++++ b/node_modules/lunr-languages/lunr.fr.js
+@@ -59,7 +59,7 @@
+         lunr.fr.trimmer,
+         lunr.fr.stopWordFilter,
+         lunr.fr.accentFold,
+-        lunr.fr.stemmer
++        lunr.fr.wordAndStem
+       );
+ 
+       // for lunr version 2
+@@ -67,11 +67,7 @@
+       // in lunr <= 1 this is not needed, as it is done using the normal pipeline
+       if (this.searchPipeline) {
+         this.searchPipeline.reset();
+-        this.searchPipeline.add(
+-          lunr.fr.trimmer,
+-          lunr.fr.accentFold,
+-          lunr.fr.stemmer
+-        )
++        this.searchPipeline.add(lunr.fr.searchedWord)
+       }
+     };
+ 
+@@ -741,8 +737,26 @@
+     lunr.fr.wildcardNormalizer.pipelineFunctionLabel = "stemmer-fr";
+     lunr.stemmerSupport.addQueryParserWildcardNormalizer(lunr, lunr.fr.wildcardNormalizer);
+ 
+-    lunr.fr.stopWordFilter = lunr.generateStopWordFilter('ai aie aient aies ait as au aura aurai auraient aurais aurait auras aurez auriez aurions aurons auront aux avaient avais avait avec avez aviez avions avons ayant ayez ayons c ce ceci celà ces cet cette d dans de des du elle en es est et eu eue eues eurent eus eusse eussent eusses eussiez eussions eut eux eûmes eût eûtes furent fus fusse fussent fusses fussiez fussions fut fûmes fût fûtes ici il ils j je l la le les leur leurs lui m ma mais me mes moi mon même n ne nos notre nous on ont ou par pas pour qu que quel quelle quelles quels qui s sa sans se sera serai seraient serais serait seras serez seriez serions serons seront ses soi soient sois soit sommes son sont soyez soyons suis sur t ta te tes toi ton tu un une vos votre vous y à étaient étais était étant étiez étions été étée étées étés êtes'.split(' '));
++    lunr.fr.stopWordFilter = lunr.generateStopWordFilter('comment pourquoi quand où combien faire fait peut peux veux puis avoir ai aie aient aies ait as au aura aurai auraient aurais aurait auras aurez auriez aurions aurons auront aux avaient avais avait avec avez aviez avions avons ayant ayez ayons c ce ceci celà ces cet cette d dans de des du elle en es est et eu eue eues eurent eus eusse eussent eusses eussiez eussions eut eux eûmes eût eûtes furent fus fusse fussent fusses fussiez fussions fut fûmes fût fûtes ici il ils j je l la le les leur leurs lui m ma mais me mes moi mon même n ne nos notre nous on ont ou par pas pour qu que quel quelle quelles quels qui s sa sans se sera serai seraient serais serait seras serez seriez serions serons seront ses soi soient sois soit sommes son sont soyez soyons suis sur t ta te tes toi ton tu un une vos votre vous y à étaient étais était étant étiez étions été étée étées étés êtes'.split(' '));
+ 
+     lunr.Pipeline.registerFunction(lunr.fr.stopWordFilter, 'stopWordFilter-fr');
++
++    /* jc-doc: "l'application", "on/off" are several words */
++    lunr.tokenizer.separator = /[-\s'\u2019/()\[\]\u00AB\u00BB"\u201C\u201D\u2026,;:!?]+/;
++
++    /* jc-doc: the whole word is indexed next to its stem, so that a word being typed is found */
++    lunr.fr.wordAndStem = function(token) {
++      var stem = lunr.fr.stemmer(token.clone());
++      return stem.toString() === token.toString() ? token : [token, stem];
++    };
++    lunr.Pipeline.registerFunction(lunr.fr.wordAndStem, 'wordAndStem-fr');
++
++    /* jc-doc: searched words, the wildcard is kept (the trimmer removed it) */
++    lunr.fr.searchedWord = function(token) {
++      return token.toString().indexOf('*') === -1 ?
++        lunr.fr.stemmer(lunr.fr.accentFold(lunr.fr.trimmer(token))) :
++        lunr.fr.accentFold(token);
++    };
++    lunr.Pipeline.registerFunction(lunr.fr.searchedWord, 'searchedWord-fr');
+   };
+ }))
+\ No newline at end of file

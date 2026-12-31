@@ -2,6 +2,7 @@
 title: "Sirène"
 hide_title: true
 description: "Une sirène : voir si elle sonne, l'arrêter, la déclencher ou la tester."
+keywords: ["sirène"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

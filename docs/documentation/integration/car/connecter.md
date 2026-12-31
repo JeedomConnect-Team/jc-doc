@@ -1,6 +1,7 @@
 ---
 title: Connecter la voiture
 description: "Afficher JeeConnect dans la voiture avec Android Auto, Apple CarPlay ou Android intégré."
+keywords: ["CarPlay", "Android Auto", "Android Automotive", "auto"]
 ---
 
 La marche à suivre dépend de votre voiture. Dans tous les cas, commencez par [choisir vos favoris](./configurer.md#favoris).

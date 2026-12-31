@@ -1,5 +1,6 @@
 ---
 title: Sauvegarde et restauration
+keywords: ["backup", "réinitialiser", "changement de téléphone", "nouveau téléphone", "restaurer"]
 ---
 
 <Figures>

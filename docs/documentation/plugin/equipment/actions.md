@@ -1,6 +1,7 @@
 ---
 title: Commandes actions
 description: "Ce que Jeedom peut faire faire à l'appareil et à l'application, avec les champs à remplir."
+keywords: ["commande action", "TTS", "synthèse vocale", "afficher une page", "allumer l'écran"]
 ---
 
 Ces commandes agissent sur l'appareil ou sur l'application, depuis un scénario ou le dashboard. Elles sont dans l'onglet **Commandes Actions** de l'équipement ; un appareil n'a que celles qui existent pour lui.

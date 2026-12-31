@@ -2,6 +2,7 @@
 title: "Caméra Frigate"
 hide_title: true
 description: "Une caméra gérée par Frigate : le direct, et l'historique de ce qu'elle a détecté."
+keywords: ["vidéo", "surveillance", "NVR", "événements"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

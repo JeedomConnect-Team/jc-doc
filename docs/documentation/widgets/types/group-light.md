@@ -2,6 +2,7 @@
 title: "Groupe de lumières"
 hide_title: true
 description: "Plusieurs lampes réunies, pour les commander ensemble ou une par une."
+keywords: ["lampes", "éclairage", "tout éteindre"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

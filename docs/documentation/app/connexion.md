@@ -1,6 +1,7 @@
 ---
 title: Première connexion
 description: "Connecter l'application à Jeedom, avec le QR code ou en saisissant l'adresse."
+keywords: ["se connecter", "login", "identifiants", "mot de passe", "2FA", "double authentification", "connexion impossible", "adresse de Jeedom"]
 ---
 
 :::info Avant de commencer

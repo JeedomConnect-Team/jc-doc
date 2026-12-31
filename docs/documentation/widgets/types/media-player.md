@@ -2,6 +2,7 @@
 title: "Lecteur multimedia"
 hide_title: true
 description: "Une enceinte, un ampli ou un lecteur : ce qui est joué, la pochette, la lecture et le volume."
+keywords: ["musique", "son", "volume", "Sonos", "télévision", "enceinte"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

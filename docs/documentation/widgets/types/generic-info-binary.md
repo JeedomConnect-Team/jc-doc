@@ -2,6 +2,7 @@
 title: "Générique binaire"
 hide_title: true
 description: "N'importe quel état en 0 ou 1, avec vos propres textes."
+keywords: ["capteur", "vrai faux"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

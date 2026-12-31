@@ -2,6 +2,7 @@
 title: "Lumière à variation"
 hide_title: true
 description: "Une lampe dont vous réglez l'intensité, et si elle le permet la température du blanc."
+keywords: ["lampe", "ampoule", "éclairage", "variateur", "lumière"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

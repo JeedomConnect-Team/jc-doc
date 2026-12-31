@@ -2,6 +2,7 @@
 title: "Robot"
 hide_title: true
 description: "Un robot aspirateur ou tondeuse : état, batterie, démarrage, retour à la base, pièces et programmes."
+keywords: ["aspirateur", "tondeuse", "Roborock", "Landroid"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

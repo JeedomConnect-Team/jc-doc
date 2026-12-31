@@ -2,6 +2,7 @@
 title: "Porte de garage"
 hide_title: true
 description: "Une porte de garage, avec une commande par sens ou une seule commande à impulsion."
+keywords: ["porte de garage"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

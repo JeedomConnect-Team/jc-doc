@@ -1,5 +1,6 @@
 ---
 title: Lanceur d'applications
+keywords: ["launcher", "écran d'accueil", "tablette murale"]
 ---
 
 Le **lanceur d'applications** ouvre les autres applications de l'appareil sans quitter JeeConnect. Il est surtout utile sur une tablette murale, où JeeConnect reste toujours affiché.

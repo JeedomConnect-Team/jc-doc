@@ -2,6 +2,7 @@
 title: "Tarif Tempo"
 hide_title: true
 description: "Le tarif Tempo d'EDF : couleur du jour et du lendemain, heures creuses et jours restants."
+keywords: ["EDF", "Linky", "heures creuses", "jour rouge"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -2,6 +2,7 @@
 title: "Image"
 hide_title: true
 description: "Une image : fichier de Jeedom, adresse web, ou image donnée par une commande."
+keywords: ["photo", "picto"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

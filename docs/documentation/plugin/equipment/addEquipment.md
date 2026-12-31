@@ -2,6 +2,7 @@
 id: add-equipment
 title: Ajouter un appareil
 description: "Créer l'équipement d'un appareil, y connecter l'application, changer d'appareil, copier une configuration."
+keywords: ["ajouter un téléphone", "nouveau téléphone", "ajouter un équipement", "ajouter un utilisateur"]
 ---
 
 import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';

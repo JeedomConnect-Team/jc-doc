@@ -3,6 +3,7 @@ title: Voiture
 sidebar_label: Vue d'ensemble
 pagination_label: Voiture
 description: "Piloter sa maison depuis l'écran de la voiture : Android Auto, Apple CarPlay et voitures avec Android intégré."
+keywords: ["CarPlay", "Android Auto", "Android Automotive", "auto"]
 ---
 
 import MovedAnchors from '@site/src/components/Widgets/MovedAnchors';

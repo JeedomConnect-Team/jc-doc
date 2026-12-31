@@ -2,6 +2,7 @@
 title: "Vanne / arrosage"
 hide_title: true
 description: "Une vanne d'eau, de gaz ou d'arrosage : ouverture, durée, débit et humidité du sol."
+keywords: ["eau", "arrosage", "gaz"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

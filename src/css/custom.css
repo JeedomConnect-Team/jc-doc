@@ -102,3 +102,68 @@
   padding: 0.6rem 0.75rem;
   vertical-align: top;
 }
+
+/* Recherche */
+:root {
+  --search-local-modal-background: var(--ifm-background-surface-color, #fff);
+  --search-local-modal-width: 600px;
+  --search-local-modal-width-sm: calc(100vw - 2rem);
+  --search-local-modal-shadow: 0 0 0 1px var(--ifm-color-emphasis-200), 0 12px 32px rgba(0, 0, 0, 0.18);
+  --search-local-hit-background: transparent;
+  --search-local-hit-shadow: none;
+  --search-local-hit-height: 52px;
+  --search-local-spacing: 10px;
+  --search-local-highlight-color: #0b6fb8;
+  --search-local-muted-color: #5f6b76;
+}
+
+[data-theme='dark'] {
+  --search-local-highlight-color: #5cc0ff;
+  --search-local-hit-active-color: #10202c;
+  --search-local-muted-color: #a3adb6;
+}
+
+.navbar__search [class*='dropdownMenu'] {
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+}
+
+/* Sous 1280 px, la barre du haut n'a pas la place du champ : une loupe, qui s'ouvre au clic */
+@media (min-width: 997px) and (max-width: 1280px) {
+  .navbar__item {
+    padding-inline: clamp(0.35rem, 5vw - 2.8rem, 0.75rem);
+  }
+
+  /* Le champ ouvert prend la place des liens de droite */
+  .navbar__items--right:has(.navbar__search-input:focus) .navbar__item {
+    display: none;
+  }
+
+  .navbar__search {
+    margin-left: 0.5rem !important;
+  }
+
+  .navbar__search-input:not(:focus) {
+    width: 2.25rem;
+    padding-right: 0;
+    color: transparent;
+    cursor: pointer;
+  }
+
+  .navbar__search-input:not(:focus)::placeholder {
+    color: transparent;
+  }
+
+  .navbar__search [class*='searchHintContainer'],
+  .navbar__search:not(:focus-within) [class*='searchClearButton'] {
+    display: none;
+  }
+}
+
+/* Mots recherchés, sur la page ouverte et sur la page des résultats */
+.main-wrapper mark {
+  padding: 0 0.1em;
+  border-radius: 3px;
+  background: #ffe58a;
+  color: #1c1e21;
+}

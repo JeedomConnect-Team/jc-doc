@@ -1,6 +1,7 @@
 ---
 title: Programmations
 slug: /documentation/integration/programmation
+keywords: ["planifier", "cron", "heure", "programmer une action", "réveil"]
 ---
 
 Une **programmation** exécute une ou plusieurs actions à l'heure de votre choix, ou quand un équipement change d'état. Elle se crée directement dans l'application, sans passer par un scénario Jeedom.

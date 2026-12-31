@@ -2,6 +2,7 @@
 title: "Géolocalisation"
 hide_title: true
 description: "La position d'un téléphone, d'une voiture ou d'un traceur sur une carte."
+keywords: ["carte", "GPS", "position"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

@@ -1,5 +1,6 @@
 ---
 title: Sécurité
+keywords: ["mot de passe", "code PIN", "empreinte", "Face ID", "biométrie", "verrouiller l'application"]
 ---
 
 <Figures>

@@ -1,6 +1,7 @@
 ---
 title: Textes dynamiques
 description: "Afficher des valeurs de Jeedom dans le nom ou le sous-titre d'un widget, et écrire des conditions."
+keywords: ["variable", "valeur d'une commande", "tag", "format de date"]
 ---
 
 Le **Nom** et le **Sous-titre** d'un widget peuvent contenir des valeurs qui changent toutes seules. Les mêmes écritures servent pour les **conditions** : images, affichage du widget, couleurs...

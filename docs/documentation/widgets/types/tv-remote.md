@@ -2,6 +2,7 @@
 title: "Télécommande"
 hide_title: true
 description: "La télécommande d'un téléviseur ou d'une box : navigation, volume, chaînes, lecture et sources."
+keywords: ["télévision", "TV", "box"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

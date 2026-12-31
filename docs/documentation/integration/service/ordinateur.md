@@ -1,6 +1,7 @@
 ---
 title: Sur un ordinateur
 description: "Garder JeeConnect ouvert sur Windows, macOS ou Linux, et relier l'ordinateur à Jeedom."
+keywords: ["Windows", "macOS", "Linux", "PC", "Mac"]
 ---
 
 Sur Windows, macOS et Linux, l'application peut rester ouverte sans fenêtre, sous la forme d'une petite icône près de l'horloge. L'ordinateur reste ainsi relié à Jeedom : notifications, informations et actions.

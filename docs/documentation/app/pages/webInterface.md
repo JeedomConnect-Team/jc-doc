@@ -1,5 +1,6 @@
 ---
 title: Interface web
+keywords: ["desktop", "dashboard", "interface de Jeedom"]
 ---
 
 La page **Interface web** ouvre Jeedom dans l'application, comme dans un navigateur. Elle sert surtout pour ce que l'application ne fait pas elle-même : modifier un scénario, configurer un équipement, lancer une sauvegarde...

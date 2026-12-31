@@ -1,5 +1,6 @@
 ---
 title: Raccourcis
+keywords: ["tuile", "réglages rapides", "raccourci", "contrôle des appareils"]
 ---
 
 Deux types de raccourcis donnent accès à Jeedom sans ouvrir l'application. Ils se règlent dans la carte **Service et actions** des Préférences.

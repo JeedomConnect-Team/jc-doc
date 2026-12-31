@@ -1,6 +1,7 @@
 ---
 title: Envoyer une notification
 description: "La commande de notification : titre, page à ouvrir, boutons, question et retrait."
+keywords: ["push", "alerte", "ask", "question", "boutons", "réponse", "scénario"]
 ---
 
 Une notification s'envoie avec une commande de l'équipement, depuis un scénario, une interaction, un bloc code ou tout ce qui sait lancer une commande Jeedom. Elle a deux champs :

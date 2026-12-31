@@ -1,6 +1,7 @@
 ---
 title: L'appareil comme caméra
 description: "Diffuser la caméra d'une tablette Android sur le réseau local, et détecter les visages."
+keywords: ["streaming", "tablette murale", "surveillance", "babyphone", "détection de mouvement"]
 ---
 
 :::note

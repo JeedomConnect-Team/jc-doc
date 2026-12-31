@@ -1,5 +1,6 @@
 ---
 title: Sessions et multi Jeedom
+keywords: ["plusieurs Jeedom", "plusieurs utilisateurs", "enfants", "changer de Jeedom"]
 ---
 
 JeeConnect sait :

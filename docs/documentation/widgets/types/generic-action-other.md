@@ -2,6 +2,7 @@
 title: "Générique actions"
 hide_title: true
 description: "Un ou plusieurs boutons, un par commande Jeedom."
+keywords: ["bouton", "lancer une action", "télécommande"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

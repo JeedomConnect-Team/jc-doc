@@ -2,6 +2,7 @@
 title: "Alarme"
 hide_title: true
 description: "Une alarme : armer, désarmer, choisir un mode, et voir si elle est déclenchée."
+keywords: ["sécurité", "armer", "intrusion"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->

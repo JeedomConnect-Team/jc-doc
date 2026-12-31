@@ -2,6 +2,7 @@
 title: "Qualité de l'air"
 hide_title: true
 description: "La qualité de l'air d'une pièce ou de l'extérieur : CO2, particules, COV, monoxyde de carbone ou indice."
+keywords: ["CO2", "pollution", "particules", "COV"]
 ---
 
 <!-- AUTO:HEADER:START - généré par scripts/generateWidgetDocs.js, ne pas modifier -->
