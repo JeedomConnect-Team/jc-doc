@@ -91,7 +91,15 @@ Un fond propre à cette page, à la place du [fond de l'application](../apparenc
 </Option>
 <Option name="Pastille" id="pastille">
 
-Une condition qui affiche une pastille sur l'icône. Si son résultat est un nombre, il est affiché ; si elle est simplement vraie, c'est un point. Les couleurs se choisissent aussi.
+Un petit repère rouge sur l'icône du menu. Touchez **Visibilité**, puis choisissez :
+
+- **Rien** ;
+- **Un point**, affiché quand une [condition](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition) est vraie, par exemple quand une fenêtre est ouverte ;
+- **Un nombre**, donné par une commande de Jeedom. Avec plusieurs commandes, leurs valeurs sont additionnées. À zéro, rien n'est affiché.
+
+Le haut de la page montre la pastille telle qu'elle est en ce moment. Pour un calcul plus compliqué, touchez l'icône de texte à droite de **Le nombre à afficher**.
+
+Les couleurs se choisissent aussi. La pastille d'un widget se règle de la même façon, dans [Personnaliser ce widget](/docs/documentation/widgets/apparence#personnaliser).
 
 </Option>
 <Option name="Actions">

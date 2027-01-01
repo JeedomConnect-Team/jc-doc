@@ -91,7 +91,15 @@ A background specific to this page, instead of the [background of the app](../ap
 </Option>
 <Option name="Badge" id="pastille">
 
-A condition that shows a badge on the icon. If its result is a number, it is displayed; if it is simply true, it is a dot. The colors can be chosen too.
+A small red mark on the icon of the menu. Tap **Visibility**, then choose:
+
+- **Nothing**;
+- **A dot**, shown when a [condition](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition) is true, for example when a window is open;
+- **A number**, given by a command of Jeedom. With several commands, their values are added up. At zero, nothing is shown.
+
+The top of the page shows the badge as it is right now. For a more complex calculation, tap the text icon to the right of **The number to show**.
+
+The colors can be chosen too. The badge of a widget is set the same way, in [Customize this widget](/docs/documentation/widgets/apparence#personnaliser).
 
 </Option>
 <Option name="Actions">

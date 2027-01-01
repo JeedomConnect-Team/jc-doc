@@ -56,7 +56,7 @@ Ces réglages ne valent que **sur cet appareil** et passent avant ceux du widget
 
 | Onglet | Ce que vous réglez |
 |---|---|
-| **Général** | Nom, image, couleur, fond, action au toucher, condition d'affichage... |
+| **Général** | Nom, image, couleur, fond, [pastille](/docs/documentation/app/mise-en-page/menus#pastille), action au toucher, condition d'affichage... |
 | **Carte**, **Vignette**, **Grand widget** | Pour chaque [affichage](./index.md#affichages) : tailles et couleurs des textes et de l'icône, éléments à masquer |
 | **Résumé** | L'apparence du widget dans un [Résumé](./types/widgets-summary.md) |
 | **Historique** | L'apparence de sa courbe |

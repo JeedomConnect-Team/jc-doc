@@ -56,7 +56,7 @@ These settings only apply **on this device** and take precedence over those of t
 
 | Tab | What you set |
 |---|---|
-| **General** | Name, picture, color, background, action when tapped, display condition... |
+| **General** | Name, picture, color, background, [badge](/docs/documentation/app/mise-en-page/menus#pastille), action when tapped, display condition... |
 | **Card**, **Tile**, **Big widget** | For each [display](./index.md#affichages): sizes and colors of the texts and the icon, items to hide |
 | **Summary** | The look of the widget in a [Summary](./types/widgets-summary.md) |
 | **History** | The look of its curve |
