@@ -24,7 +24,7 @@ The usual background, shown large. Tap **Edit** to choose it with the [Backgroun
 
 Other backgrounds, shown when their condition is true. The app tests them from top to bottom and keeps **the first one whose condition is true**. If none fits, it shows the usual background.
 
-**+** adds one, with its background and its [condition](#écrire-une-condition). Tap a row to change it, move it with its **handle** to change the order, swipe it sideways to delete it.
+**+** adds one, with its background and its [condition](#choisir-la-condition). Without a condition, a background is never used. Tap a row to change it, move it with its **handle** to change the order, swipe it sideways to delete it.
 
 </Option>
 <Option name="Background animations" id="animations">
@@ -38,7 +38,32 @@ Save with the **floppy disk** of the header bar.
 
 A [menu](../mise-en-page/menus.md) can also have its own background: on its page, it replaces these ones.
 
+## Choosing the condition {#choisir-la-condition}
+
+<Figures>
+  <Figure src="/img/app/backgroundCondition.png" alt="A background and its condition" width="400px" />
+</Figures>
+
+Tap what must make the background appear:
+
+- **A command** of Jeedom: the alarm is on, it is over 25 °C...;
+- **The page shown**: the preferences, the notifications, the scenarios...;
+- **A bottom menu** or **a top menu**;
+- **A room**, shown on the Rooms page.
+
+Then choose what is expected: on or off, greater or less than a number, equal to a text... **Compare with another command** replaces this number or text with the value of another command.
+
+The current value of the command is shown, with a green check when the condition is true right now.
+
+**Add a condition** puts several together. Between two conditions, choose **AND** (both must be true) or **OR** (one is enough). If you mix them, those linked by **AND** go together, and each **OR** starts another group.
+
+Tap a condition to change it, swipe it sideways to delete it.
+
+Pictures and colors under conditions in the widgets are set the same way.
+
 ## Writing a condition {#écrire-une-condition}
+
+The text icon, to the right of **When to show it**, opens the condition as it is saved. It is for more complex conditions, with parentheses or a calculation. A part that the app can't show as choices is still listed as "Condition written by hand": tap it to change it.
 
 A condition compares one or more values: a Jeedom info command, or one of these variables.
 

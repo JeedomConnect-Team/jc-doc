@@ -24,7 +24,7 @@ Le fond habituel, montré en grand. Touchez **Modifier** pour le choisir avec l'
 
 D'autres fonds, affichés quand leur condition est vraie. L'application les teste de haut en bas et garde **le premier dont la condition est vraie**. Si aucun ne convient, elle affiche le fond habituel.
 
-**+** en ajoute un, avec son fond et sa [condition](#écrire-une-condition). Touchez une ligne pour la modifier, déplacez-la avec sa **poignée** pour changer l'ordre, glissez-la sur le côté pour la supprimer.
+**+** en ajoute un, avec son fond et sa [condition](#choisir-la-condition). Sans condition, un fond ne sert pas. Touchez une ligne pour la modifier, déplacez-la avec sa **poignée** pour changer l'ordre, glissez-la sur le côté pour la supprimer.
 
 </Option>
 <Option name="Animations de l'arrière-plan" id="animations">
@@ -38,7 +38,32 @@ Enregistrez avec la **disquette** de la barre du haut.
 
 Un [menu](../mise-en-page/menus.md) peut aussi avoir son propre fond : sur sa page, il remplace ceux-ci.
 
+## Choisir la condition
+
+<Figures>
+  <Figure src="/img/app/backgroundCondition.png" alt="Un fond et sa condition" width="400px" />
+</Figures>
+
+Touchez ce qui doit faire apparaître le fond :
+
+- **Une commande** de Jeedom : l'alarme est activée, il fait plus de 25 °C... ;
+- **La page affichée** : les préférences, les notifications, les scénarios... ;
+- **Un menu du bas** ou **un menu du haut** ;
+- **Une pièce**, affichée dans la page Pièces.
+
+Choisissez ensuite ce qui est attendu : activé ou désactivé, supérieur ou inférieur à un nombre, égal à un texte... **Comparer à une autre commande** remplace ce nombre ou ce texte par la valeur d'une autre commande.
+
+La valeur actuelle de la commande est affichée, avec une coche verte quand la condition est vraie en ce moment.
+
+**Ajouter une condition** en réunit plusieurs. Entre deux conditions, choisissez **ET** (les deux doivent être vraies) ou **OU** (une seule suffit). Si vous mélangez les deux, celles reliées par **ET** vont ensemble, et chaque **OU** commence un autre groupe.
+
+Touchez une condition pour la modifier, glissez-la sur le côté pour la supprimer.
+
+Les images et les couleurs sous conditions des widgets se règlent de la même façon.
+
 ## Écrire une condition
+
+L'icône de texte, à droite de **Quand l'afficher**, ouvre la condition telle qu'elle est enregistrée. Elle sert aux conditions plus compliquées, avec des parenthèses ou un calcul. Une partie que l'application ne sait pas présenter en choix reste affichée comme « Condition écrite à la main » : touchez-la pour la modifier.
 
 Une condition compare une ou plusieurs valeurs : une commande info de Jeedom, ou l'une de ces variables.
 
