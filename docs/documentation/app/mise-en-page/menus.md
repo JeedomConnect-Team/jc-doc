@@ -66,7 +66,7 @@ Affiche ou masque le menu, sans rien supprimer.
 </Option>
 <Option name="Visible sous condition">
 
-N'affiche le menu que si la condition est vraie, par exemple un menu Piscine seulement quand la pompe est en service.
+N'affiche le menu que si la condition est vraie, par exemple un menu Piscine seulement quand la pompe est en service. [Choisissez la commande et la valeur attendue](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition) : la page dit si le menu est visible ou masqué en ce moment.
 
 </Option>
 <Option name="Nom">

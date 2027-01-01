@@ -56,6 +56,10 @@ For example, `formatedValue for elapsedTime` shows “On for 1 h 12 min”.
 
 ## Conditions {#conditions}
 
+:::tip
+In the app, most conditions are [chosen in lists](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition), without writing anything. What follows is for the plugin, and for more complex conditions.
+:::
+
 A condition compares values. It must be **true** or **false**:
 
 | Condition | True when... |

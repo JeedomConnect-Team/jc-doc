@@ -18,7 +18,9 @@ Décoché, le widget n'est affiché nulle part, mais il existe toujours. Pratiqu
 
 <Option name="Visible sous condition">
 
-Le widget n'est affiché que si la condition est vraie. Par exemple, `#1234# == 1` ne montre l'arrosage que lorsqu'il est en marche. Voir [Conditions](./textes-dynamiques.md#conditions).
+Le widget n'est affiché que si la condition est vraie : l'arrosage seulement lorsqu'il est en marche, par exemple.
+
+Dans l'application, [choisissez la commande et la valeur attendue](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition), sans rien écrire. La page dit si le widget est visible ou masqué en ce moment. Dans le plugin, écrivez la [condition](./textes-dynamiques.md#conditions), par exemple `#1234# == 1`.
 
 </Option>
 

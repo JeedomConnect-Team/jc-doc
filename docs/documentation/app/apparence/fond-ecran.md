@@ -59,7 +59,7 @@ La valeur actuelle de la commande est affichée, avec une coche verte quand la c
 
 Touchez une condition pour la modifier, glissez-la sur le côté pour la supprimer.
 
-Les images et les couleurs sous conditions des widgets se règlent de la même façon.
+Les images et les couleurs sous conditions des widgets, et **Visible sous condition** pour un widget ou un menu, se règlent de la même façon.
 
 ## Écrire une condition
 

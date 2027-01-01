@@ -18,7 +18,9 @@ When unchecked, the widget isn't shown anywhere, but it still exists. Handy for 
 
 <Option name="Visible under condition" plugin="Visible sous condition">
 
-The widget is only shown if the condition is true. For example, `#1234# == 1` only shows the watering when it is running. See [Conditions](./textes-dynamiques.md#conditions).
+The widget is only shown if the condition is true: the watering only when it is running, for example.
+
+In the app, [choose the command and the value expected](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition), without writing anything. The page says whether the widget is visible or hidden right now. In the plugin, write the [condition](./textes-dynamiques.md#conditions), for example `#1234# == 1`.
 
 </Option>
 

@@ -56,6 +56,10 @@ Par exemple, `formatedValue depuis elapsedTime` affiche « Allumé depuis 1 h 12
 
 ## Les conditions {#conditions}
 
+:::tip
+Dans l'application, la plupart des conditions se [choisissent dans des listes](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition), sans rien écrire. Ce qui suit sert dans le plugin, et pour les conditions plus compliquées.
+:::
+
 Une condition compare des valeurs. Elle doit être **vraie** ou **fausse** :
 
 | Condition | Vraie quand... |

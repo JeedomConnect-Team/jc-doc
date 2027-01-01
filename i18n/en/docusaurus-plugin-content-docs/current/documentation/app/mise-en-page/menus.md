@@ -66,7 +66,7 @@ Shows or hides the menu, without deleting anything.
 </Option>
 <Option name="Visible under condition">
 
-Only shows the menu if the condition is true, for example a Pool menu only when the pump is running.
+Only shows the menu if the condition is true, for example a Pool menu only when the pump is running. [Choose the command and the value expected](/docs/documentation/app/apparence/fond-ecran#choisir-la-condition): the page says whether the menu is visible or hidden right now.
 
 </Option>
 <Option name="Name">

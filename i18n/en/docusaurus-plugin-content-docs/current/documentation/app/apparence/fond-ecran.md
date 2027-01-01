@@ -59,7 +59,7 @@ The current value of the command is shown, with a green check when the condition
 
 Tap a condition to change it, swipe it sideways to delete it.
 
-Pictures and colors under conditions in the widgets are set the same way.
+Pictures and colors under conditions in the widgets, and **Visible under condition** for a widget or a menu, are set the same way.
 
 ## Writing a condition {#écrire-une-condition}
 
