@@ -74,8 +74,18 @@ Change l'image selon une valeur : une ampoule grise ou jaune, un visage selon la
 
 </Options>
 
+### Choisir une image dans l'application {#choisir-image}
+
+- **Cherchez** dans votre langue : `volet`, `machine à laver`... Les icônes ont un nom anglais, mais les mots courants de la maison sont reconnus.
+- Les boutons sous la recherche n'affichent qu'une sorte d'images : **Mes images**, celles de JeeConnect, puis les icônes Material Design, Font Awesome et Jeedom.
+- Sans recherche, vous voyez d'abord les images qui ressemblent à l'actuelle, celles que vous avez **déjà choisies** sur cet appareil, et des icônes pour la maison.
+
+Touchez une image : elle s'affiche avec ses couleurs, ou ses filtres pour une image qui n'est pas une icône. Essayez-en d'autres, la couleur est gardée d'une icône à l'autre. **Choisir** valide.
+
+**Animation** fait bouger l'image : touchez le mouvement voulu, puis réglez sa répétition, sa durée et son sens.
+
 :::tip Vos propres images
-Ajoutez-les avec l'assistant, ou copiez-les dans `plugins/JeedomConnect/data/img/user_files/` sur votre Jeedom. Préférez des PNG de 128 x 128 pixels. Les GIF animés fonctionnent aussi.
+Ajoutez-les avec **Ajouter**, à côté de **Mes images**, avec l'assistant du plugin, ou copiez-les dans `plugins/JeedomConnect/data/img/user_files/` sur votre Jeedom. Préférez des PNG de 128 x 128 pixels. Les GIF animés fonctionnent aussi.
 :::
 
 ## Taille {#affichage-force}

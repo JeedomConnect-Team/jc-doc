@@ -74,8 +74,18 @@ Changes the picture depending on a value: a gray or yellow bulb, a face dependin
 
 </Options>
 
+### Choosing a picture in the app {#choisir-image}
+
+- **Search** in your language: `shutter`, `washing machine`... The icons have English names, but the common words of the home are recognized in the other languages of the app.
+- The buttons under the search only show one kind of pictures: **My pictures**, those of JeeConnect, then the Material Design, Font Awesome and Jeedom icons.
+- Without a search, you first see the pictures similar to the current one, those **already chosen** on this device, and icons for the home.
+
+Tap a picture: it is shown with its colors, or its filters for a picture that isn't an icon. Try others, the color is kept from one icon to another. **Choose** confirms.
+
+**Animation** makes the picture move: tap the movement you want, then set its repetition, its duration and its direction.
+
 :::tip Your own pictures
-Add them with the assistant, or copy them into `plugins/JeedomConnect/data/img/user_files/` on your Jeedom. Prefer PNG files of 128 x 128 pixels. Animated GIFs work too.
+Add them with **Add**, next to **My pictures**, with the plugin's assistant, or copy them into `plugins/JeedomConnect/data/img/user_files/` on your Jeedom. Prefer PNG files of 128 x 128 pixels. Animated GIFs work too.
 :::
 
 ## Size {#affichage-force}
