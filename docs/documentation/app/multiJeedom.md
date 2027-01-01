@@ -216,7 +216,7 @@ Les conditions de l'application peuvent aussi tester une commande d'un autre Jee
 - badges (visibilité et couleurs) ;
 - fonds d'écran conditionnels de l'application.
 
-Dans l'éditeur de la condition, le bouton **Commande** demande d'abord le Jeedom, puis l'objet, l'équipement et la commande. La commande s'affiche alors sous la forme `#Chalet:[Objet][Équipement][Commande]#`. Une commande sans nom de Jeedom, `#[Objet][Équipement][Commande]#`, est celle du Jeedom du widget.
+Dans la liste des commandes, touchez le nom du **Jeedom** en haut de la page, puis choisissez la commande. Dans le texte de la condition, elle s'écrit `#Chalet:[Objet][Équipement][Commande]#`. Une commande sans nom de Jeedom, `#[Objet][Équipement][Commande]#`, est celle du Jeedom du widget.
 
 :::note
 - Ces conditions se créent dans l'application, pas dans le plugin.

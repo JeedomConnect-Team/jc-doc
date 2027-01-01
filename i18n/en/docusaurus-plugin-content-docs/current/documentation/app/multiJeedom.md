@@ -216,7 +216,7 @@ The conditions of the app can also test a command of another connected Jeedom:
 - badges (visibility and colors);
 - conditional backgrounds of the app.
 
-In the editor of the condition, the **Command** button first asks for the Jeedom, then the object, the equipment and the command. The command is then shown as `#Cottage:[Object][Equipment][Command]#`. A command without the name of a Jeedom, `#[Object][Equipment][Command]#`, is that of the Jeedom of the widget.
+In the list of commands, tap the name of the **Jeedom** at the top of the page, then choose the command. In the text of the condition, it is written `#Cottage:[Object][Equipment][Command]#`. A command without the name of a Jeedom, `#[Object][Equipment][Command]#`, is that of the Jeedom of the widget.
 
 :::note
 - These conditions are created in the app, not in the plugin.

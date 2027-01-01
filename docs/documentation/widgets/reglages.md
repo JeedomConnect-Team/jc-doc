@@ -106,7 +106,7 @@ Ajoutez-les avec l'assistant, ou copiez-les dans `plugins/JeedomConnect/data/img
 
 ## Réglages d'une commande {#commande}
 
-Une fois la commande choisie, quelques champs peuvent apparaître à côté d'elle. Laissez-les vides si tout s'affiche correctement.
+Une fois la commande choisie, quelques réglages peuvent apparaître sous elle dans l'application, à côté d'elle dans le plugin. Laissez-les vides si tout s'affiche correctement.
 
 <Options>
 

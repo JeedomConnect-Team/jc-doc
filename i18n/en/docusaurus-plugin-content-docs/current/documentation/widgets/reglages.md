@@ -106,7 +106,7 @@ Next to each action command, three buttons ask for a check before sending it:
 
 ## Settings of a command {#commande}
 
-Once the command is chosen, a few fields may appear next to it. Leave them empty if everything shows correctly.
+Once the command is chosen, a few settings may appear below it in the app, next to it in the plugin. Leave them empty if everything shows correctly.
 
 <Options>
 

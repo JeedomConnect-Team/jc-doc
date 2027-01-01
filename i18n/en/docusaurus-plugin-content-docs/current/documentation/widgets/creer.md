@@ -85,6 +85,17 @@ Check its generic type in Jeedom (**Outils → Types d'équipement**, Tools → 
 
 Choose the commands yourself. The required options are marked with a star. The page of each type explains what each option expects.
 
+In the app, the commands are sorted by **room**, then by **equipment**:
+
+- **Search** with a few words, in any order: `shutter up`, `temperature garden`...;
+- the **current value** of the infos is shown on the right, to recognize the right one;
+- only the commands of the type expected by the option are offered. This type is given under the list when you search;
+- if the command has [settings](/docs/documentation/widgets/reglages#commande), they are shown once it is chosen. Confirm with the check.
+
+To take another one later, tap the option, then **Change the command**.
+
+If your profile isn't administrator, only the commands already used by your widgets are offered.
+
 ### By copying another widget {#en-copiant-un-autre-widget}
 
 - **In the app**: **Duplicate an existing widget** starts from a widget of the same type.

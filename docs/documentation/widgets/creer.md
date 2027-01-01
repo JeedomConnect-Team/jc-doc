@@ -85,6 +85,17 @@ Vérifiez son type générique dans Jeedom (**Outils → Types d'équipement**).
 
 Choisissez vous-même les commandes. Les options obligatoires sont marquées d'une étoile. La fiche de chaque type explique ce qu'attend chaque option.
 
+Dans l'application, les commandes sont rangées par **pièce**, puis par **équipement** :
+
+- **Cherchez** avec quelques mots, dans n'importe quel ordre : `volet monter`, `température jardin`... ;
+- la **valeur actuelle** des infos est affichée à droite, pour reconnaître la bonne ;
+- seules les commandes du type attendu par l'option sont proposées. Ce type est rappelé sous la liste quand vous cherchez ;
+- si la commande a des [réglages](/docs/documentation/widgets/reglages#commande), ils s'affichent une fois qu'elle est choisie. Validez avec la coche.
+
+Pour en prendre une autre plus tard, touchez l'option, puis **Changer de commande**.
+
+Si votre profil n'est pas administrateur, seules les commandes déjà utilisées par vos widgets sont proposées.
+
 ### En copiant un autre widget
 
 - **Dans l'application** : **Dupliquer un widget existant** part d'un widget du même type.
