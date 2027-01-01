@@ -17,6 +17,12 @@ What changes in JeeConnect, version by version. The app and the plugin move forw
   <LinkCard to="/docs/help" icon="forum-outline" title="A problem after an update?">The usual solutions, and the forum</LinkCard>
 </LinkCards>
 
+## Version 2.0.2 (coming soon)
+
+**Plugin**
+
+- Fix installation of the dependencies: it failed every time when the Python environment of the plugin was damaged. It is now created again automatically
+
 ## Version 2.0.1 (31/12/2026)
 
 **Cameras**

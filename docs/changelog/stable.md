@@ -17,6 +17,12 @@ Ce qui change dans JeeConnect, version par version. L'application et le plugin a
   <LinkCard to="/docs/help" icon="forum-outline" title="Un souci après une mise à jour ?">Les solutions courantes, et le forum</LinkCard>
 </LinkCards>
 
+## Version 2.0.2 (à venir)
+
+**Plugin**
+
+- Fix installation des dépendances : elle échouait à chaque fois quand l'environnement Python du plugin était abîmé. Il est maintenant recréé automatiquement
+
 ## Version 2.0.1 (31/12/2026)
 
 **Caméras**
