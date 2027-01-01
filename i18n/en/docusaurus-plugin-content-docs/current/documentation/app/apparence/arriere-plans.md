@@ -5,7 +5,13 @@ description: "The tool that sets the background of the app, a menu, a group or a
 
 The same tool is used wherever a background is chosen: [app](./fond-ecran.md), [menus](../mise-en-page/menus.md), [groups](../mise-en-page/contenu.md#groupes) and [widgets](/docs/documentation/widgets/apparence#personnaliser).
 
-First choose the **type**: none, picture or colors. The preview shows the result. Confirm with the **✓** of the header bar.
+First choose the **type**: none, picture or colors. The preview, in the proportions of the element, shows the result and stays visible while you adjust the rest. You can try another type without losing your settings as long as the page is open. Confirm with the **✓** of the header bar.
+
+On a wide screen, such as a computer or a tablet, the preview and the [favorites](#favoris) are on the left, the settings on the right.
+
+<Figures>
+  <Figure src="/img/app/backgroundPicker6.png" alt="The page on a wide screen, in two columns" width="720px" />
+</Figures>
 
 ## None {#aucun}
 
@@ -20,7 +26,7 @@ The element keeps the background provided by the app: color of the theme, backgr
 <Options>
 <Option name="Picture">
 
-A picture from the library, or one of yours.
+Tap **Choose a picture**: a picture from the library, or one of yours.
 
 </Option>
 <Option name="Resize mode" id="mode-de-redimensionnement">
@@ -46,32 +52,46 @@ The opacity of the picture.
 
 <Figures>
   <Figure src="/img/app/backgroundPicker3.png" alt="A gradient of three colors" width="230px">A gradient of three colors</Figure>
-  <Figure src="/img/app/backgroundPicker4.png" alt="The opacity and rotation settings" width="230px">Opacity and rotation</Figure>
-  <Figure src="/img/app/backgroundPicker5.png" alt="Slanted bands" width="230px">Bands of color</Figure>
+  <Figure src="/img/app/backgroundPicker5.png" alt="Slanted bands of color" width="230px">Bands of color</Figure>
+  <Figure src="/img/app/backgroundPicker4.png" alt="The direction and opacity settings" width="230px">Direction and opacity</Figure>
 </Figures>
 
 <Options>
+<Option name="Blended or bands">
+
+**Blended** mixes the colors into each other. **Bands** keeps them plain, side by side. Going from one to the other spreads the colors evenly.
+
+</Option>
+<Option name="Bar of the colors">
+
+It shows your colors in order, with handles to drag:
+
+- with **Blended**, each circle is a color: drag it to move the color, tap it to change it;
+- with **Bands**, each handle is the limit between two colors: drag it to change their size. Tap a band to change its color.
+
+</Option>
 <Option name="List of the colors">
 
-- **+** adds a color; tap a row to change it;
-- the **slider** sets the place of the color in the background;
+On the right of each color, its place, or the part taken by its band.
+
+- **Add a color** adds one at the end and spreads the colors evenly again;
+- tap a row to change its color;
 - the **handle**, on the right, changes the order;
 - **swipe** a row sideways to delete it.
 
 </Option>
-<Option name="Gradient or bands">
+<Option name="Direction" id="direction">
 
-The <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/gradient/default/48px.svg" width="20" zoom="false" alt="gradient" /> button switches from a gradient, where the colors blend into each other, to bands of plain color.
+The direction of the gradient or the bands, when there are at least two colors. Tap one of the eight arrows, or set the exact angle with the slider. If you choose nothing, the colors go from top to bottom.
+
+**Center** then moves the point around which the colors turn, as a percentage of the width and the height. <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/restart_alt/default/48px.svg" width="20" zoom="false" alt="return arrow" /> goes back to the initial direction.
+
+This card isn't shown for the elements that need no angle, such as the bar of a slider.
 
 </Option>
 <Option name="Opacity">
 
 The opacity of the whole.
-
-</Option>
-<Option name="Rotation">
-
-Tilts the gradient or the bands: an angle in degrees, and a center as a percentage of the width and the height. At least two colors are needed.
 
 </Option>
 </Options>
@@ -82,11 +102,12 @@ For the picture as for the colors, **Use a command** gives the opacity the value
 
 ## Favorites {#favoris}
 
-The favorites let you reuse a background elsewhere in the app.
+The favorites let you reuse a background elsewhere in the app. They are shown on the page, whatever the type chosen.
 
 <Figures>
-  <Figure src="/img/app/backgroundPicker2.png" alt="List of the favorite backgrounds" width="380px" />
+  <Figure src="/img/app/backgroundPicker2.png" alt="The favorite backgrounds, the one of the page is circled" width="380px" />
 </Figures>
 
+- **Tap a favorite** to use it. You can then change it: the favorite itself stays the same.
 - <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/heart_plus/default/48px.svg" width="20" zoom="false" alt="heart with a plus" /> adds the current background to the favorites.
-- <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/favorite/default/48px.svg" width="20" zoom="false" alt="heart" /> opens the list. Tap a favorite, then **OK** to use it or **Remove** to delete it.
+- <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/favorite/default/48px.svg" width="20" zoom="false" alt="full heart" /> means that it is already one of them, and the favorite is circled. Tap this heart to remove it; **Cancel** puts it back.

@@ -5,7 +5,13 @@ description: "L'outil qui règle le fond de l'application, d'un menu, d'un group
 
 Le même outil sert partout où l'on choisit un fond : [fond d'écran](./fond-ecran.md), [menus](../mise-en-page/menus.md), [groupes](../mise-en-page/contenu.md#groupes) et [widgets](/docs/documentation/widgets/apparence#personnaliser).
 
-Choisissez d'abord le **type** : aucun, image ou couleurs. L'aperçu montre le résultat. Validez avec le **✓** de la barre du haut.
+Choisissez d'abord le **type** : aucun, image ou couleurs. L'aperçu, aux proportions de l'élément, montre le résultat et reste visible pendant que vous réglez la suite. Vous pouvez essayer un autre type sans perdre vos réglages tant que la page est ouverte. Validez avec le **✓** de la barre du haut.
+
+Sur un écran large, comme un ordinateur ou une tablette, l'aperçu et les [favoris](#favoris) sont à gauche, les réglages à droite.
+
+<Figures>
+  <Figure src="/img/app/backgroundPicker6.png" alt="La page sur un écran large, en deux colonnes" width="720px" />
+</Figures>
 
 ## Aucun {#aucun}
 
@@ -20,7 +26,7 @@ L'élément garde le fond prévu par l'application : couleur du thème, fond de 
 <Options>
 <Option name="Image">
 
-Une image de la bibliothèque, ou l'une des vôtres.
+Touchez **Choisir une image** : une image de la bibliothèque, ou l'une des vôtres.
 
 </Option>
 <Option name="Mode de redimensionnement" id="mode-de-redimensionnement">
@@ -46,32 +52,46 @@ L'opacité de l'image.
 
 <Figures>
   <Figure src="/img/app/backgroundPicker3.png" alt="Un dégradé de trois couleurs" width="230px">Un dégradé de trois couleurs</Figure>
-  <Figure src="/img/app/backgroundPicker4.png" alt="Les réglages de transparence et de rotation" width="230px">Transparence et rotation</Figure>
-  <Figure src="/img/app/backgroundPicker5.png" alt="Des bandes inclinées" width="230px">Des bandes de couleur</Figure>
+  <Figure src="/img/app/backgroundPicker5.png" alt="Des bandes de couleur inclinées" width="230px">Des bandes de couleur</Figure>
+  <Figure src="/img/app/backgroundPicker4.png" alt="Les réglages de direction et de transparence" width="230px">Direction et transparence</Figure>
 </Figures>
 
 <Options>
+<Option name="Fondu ou bandes">
+
+**Fondu** mélange les couleurs l'une dans l'autre. **Bandes** les garde unies, côte à côte. Passer de l'un à l'autre répartit les couleurs également.
+
+</Option>
+<Option name="Barre des couleurs">
+
+Elle montre vos couleurs dans l'ordre, avec des poignées à faire glisser :
+
+- en **Fondu**, chaque rond est une couleur : glissez-le pour la déplacer, touchez-le pour la changer ;
+- en **Bandes**, chaque poignée est la limite entre deux couleurs : glissez-la pour changer leur taille. Touchez une bande pour changer sa couleur.
+
+</Option>
 <Option name="Liste des couleurs">
 
-- **+** ajoute une couleur ; touchez une ligne pour la changer ;
-- le **curseur** règle la place de la couleur dans l'arrière-plan ;
+À droite de chaque couleur, sa place, ou la part occupée par sa bande.
+
+- **Ajouter une couleur** en ajoute une à la fin et répartit de nouveau les couleurs ;
+- touchez une ligne pour changer sa couleur ;
 - la **poignée**, à droite, change l'ordre ;
 - **glissez** une ligne sur le côté pour la supprimer.
 
 </Option>
-<Option name="Dégradé ou bandes">
+<Option name="Direction" id="direction">
 
-Le bouton <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/gradient/default/48px.svg" width="20" zoom="false" alt="dégradé" /> passe d'un dégradé, où les couleurs se fondent l'une dans l'autre, à des bandes de couleur unie.
+Le sens du dégradé ou des bandes, quand il y a au moins deux couleurs. Touchez l'une des huit flèches, ou réglez l'angle exact avec le curseur. Sans choix de votre part, les couleurs vont de haut en bas.
+
+**Centre** déplace ensuite le point autour duquel les couleurs tournent, en pourcentage de la largeur et de la hauteur. <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/restart_alt/default/48px.svg" width="20" zoom="false" alt="flèche de retour" /> revient au sens de départ.
+
+Cette carte n'apparaît pas pour les éléments qui n'ont pas besoin d'angle, comme la barre d'un curseur.
 
 </Option>
 <Option name="Transparence">
 
 L'opacité de l'ensemble.
-
-</Option>
-<Option name="Rotation">
-
-Incline le dégradé ou les bandes : un angle en degrés, et un centre en pourcentage de la largeur et de la hauteur. Il faut au moins deux couleurs.
 
 </Option>
 </Options>
@@ -82,11 +102,12 @@ Pour l'image comme pour les couleurs, **Utiliser une commande** donne à la tran
 
 ## Favoris {#favoris}
 
-Les favoris permettent de réutiliser un arrière-plan ailleurs dans l'application.
+Les favoris permettent de réutiliser un arrière-plan ailleurs dans l'application. Ils sont affichés sur la page, quel que soit le type choisi.
 
 <Figures>
-  <Figure src="/img/app/backgroundPicker2.png" alt="Liste des arrière-plans favoris" width="380px" />
+  <Figure src="/img/app/backgroundPicker2.png" alt="Les arrière-plans favoris, celui de la page est entouré" width="380px" />
 </Figures>
 
+- **Touchez un favori** pour l'utiliser. Vous pouvez ensuite le modifier : le favori, lui, ne change pas.
 - <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/heart_plus/default/48px.svg" width="20" zoom="false" alt="cœur avec un plus" /> ajoute l'arrière-plan actuel aux favoris.
-- <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/favorite/default/48px.svg" width="20" zoom="false" alt="cœur" /> ouvre la liste. Touchez un favori, puis **OK** pour l'utiliser ou **Supprimer** pour le retirer.
+- <img src="https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/favorite/default/48px.svg" width="20" zoom="false" alt="cœur plein" /> indique qu'il en fait déjà partie, et le favori est entouré. Touchez ce cœur pour le retirer ; **Annuler** le remet.

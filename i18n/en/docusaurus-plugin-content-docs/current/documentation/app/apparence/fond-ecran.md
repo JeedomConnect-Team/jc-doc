@@ -15,22 +15,26 @@ These settings are saved in the plugin, with the [configuration of the device](/
 :::
 
 <Options>
-<Option name="Background animations" id="animations">
-
-Small animations during the holidays: snowflakes at Christmas, bells at Easter.
-
-</Option>
 <Option name="Background">
 
-The usual background, chosen with the [Background](./arriere-plans.md) tool: none, a picture or colors.
+The usual background, shown large. Tap **Edit** to choose it with the [Background](./arriere-plans.md) tool: none, a picture or colors.
 
 </Option>
 <Option name="Background under conditions" id="fond-décran-sous-conditions">
 
 Other backgrounds, shown when their condition is true. The app tests them from top to bottom and keeps **the first one whose condition is true**. If none fits, it shows the usual background.
 
+**+** adds one, with its background and its [condition](#écrire-une-condition). Tap a row to change it, move it with its **handle** to change the order, swipe it sideways to delete it.
+
+</Option>
+<Option name="Background animations" id="animations">
+
+Small animations during the holidays: snowflakes at Christmas, bells at Easter. This setting is only shown at these times.
+
 </Option>
 </Options>
+
+Save with the **floppy disk** of the header bar.
 
 A [menu](../mise-en-page/menus.md) can also have its own background: on its page, it replaces these ones.
 

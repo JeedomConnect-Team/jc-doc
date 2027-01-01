@@ -15,22 +15,26 @@ Ces réglages sont enregistrés dans le plugin, avec la [configuration de l'appa
 :::
 
 <Options>
-<Option name="Animations de l'arrière-plan" id="animations">
-
-De petites animations pendant les fêtes : des flocons de neige à Noël, des cloches à Pâques.
-
-</Option>
 <Option name="Fond d'écran">
 
-Le fond habituel, choisi avec l'outil [Arrière-plan](./arriere-plans.md) : aucun, une image ou des couleurs.
+Le fond habituel, montré en grand. Touchez **Modifier** pour le choisir avec l'outil [Arrière-plan](./arriere-plans.md) : aucun, une image ou des couleurs.
 
 </Option>
 <Option name="Fond d'écran sous conditions" id="fond-décran-sous-conditions">
 
 D'autres fonds, affichés quand leur condition est vraie. L'application les teste de haut en bas et garde **le premier dont la condition est vraie**. Si aucun ne convient, elle affiche le fond habituel.
 
+**+** en ajoute un, avec son fond et sa [condition](#écrire-une-condition). Touchez une ligne pour la modifier, déplacez-la avec sa **poignée** pour changer l'ordre, glissez-la sur le côté pour la supprimer.
+
+</Option>
+<Option name="Animations de l'arrière-plan" id="animations">
+
+De petites animations pendant les fêtes : des flocons de neige à Noël, des cloches à Pâques. Ce réglage n'apparaît qu'à ces périodes.
+
 </Option>
 </Options>
+
+Enregistrez avec la **disquette** de la barre du haut.
 
 Un [menu](../mise-en-page/menus.md) peut aussi avoir son propre fond : sur sa page, il remplace ceux-ci.
 
