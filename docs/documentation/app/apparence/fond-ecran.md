@@ -29,7 +29,7 @@ D'autres fonds, affichés quand leur condition est vraie. L'application les test
 </Option>
 <Option name="Animations de l'arrière-plan" id="animations">
 
-De petites animations pendant les fêtes : des flocons de neige à Noël, des cloches à Pâques. Elles sont désactivées par défaut, et ce réglage n'apparaît qu'à ces périodes.
+De petites animations pendant les fêtes : des flocons de neige à Noël (du 20 au 31 décembre), des cloches à Pâques (le dimanche et le lundi). Elles sont désactivées par défaut.
 
 </Option>
 </Options>

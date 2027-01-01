@@ -29,7 +29,7 @@ Other backgrounds, shown when their condition is true. The app tests them from t
 </Option>
 <Option name="Background animations" id="animations">
 
-Small animations during the holidays: snowflakes at Christmas, bells at Easter. They are off by default, and this setting is only shown at these times.
+Small animations during the holidays: snowflakes at Christmas (December 20 to 31), bells at Easter (Sunday and Monday). They are off by default.
 
 </Option>
 </Options>
