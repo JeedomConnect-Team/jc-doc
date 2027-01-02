@@ -110,16 +110,15 @@ A **bottom menu** is a page of the app: *Home*, *Upstairs*, *Garden*...
 <Steps>
 
 1. Go back to the home page, still empty, and tap **Add items**.
-2. Tap **+**, then give the menu a **name** and a **picture**.
+2. Tap **Add**, then give the menu a **name** and a **picture**.
 3. Tap **Elements** and accept to save the menu.
-4. Tap **Widgets**, check the ones you just created and confirm with ✓.
-5. Tap the **floppy disk** to save the page.
+4. Tap **Widgets**, check the ones you just created and confirm with ✓: they are added to the page right away.
 
 </Steps>
 
 <Figures>
   <Figure src="/img/app/menuEdit.png" alt="The settings of a bottom menu" width="280px">2 and 3. The menu</Figure>
-  <Figure src="/img/app/grids/elements.webp" alt="The list of the items of a page" width="280px">4 and 5. The content of its page</Figure>
+  <Figure src="/img/app/grids/elements.webp" alt="The list of the items of a page" width="280px">4. The content of its page</Figure>
 </Figures>
 
 </TabItem>

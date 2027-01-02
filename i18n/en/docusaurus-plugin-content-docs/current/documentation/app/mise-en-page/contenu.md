@@ -16,7 +16,7 @@ A page contains three kinds of items:
 
 1. **Long press the menu** of the page, then choose **Manage content**.
 2. Tap **Widgets**, **Components** or **Group**. For the widgets and the components, check the ones to add; you can also create a new one.
-3. Tap the **floppy disk** to save.
+3. Confirm with ✓: the items are added to the page right away.
 
 </Steps>
 
@@ -35,9 +35,23 @@ With several Jeedoms, a page can also contain [widgets of another Jeedom](../mul
 
 ## Using the list {#listes}
 
-- **Tap** an item to open its settings.
-- The **handle**, on the right, changes the order. With the [advanced grid](./grille-avancee.md), the order doesn't matter: the handle is replaced by the lock and the depth of the item.
-- **Swipe** an item sideways to remove it from the page. A banner lets you undo for a few seconds.
+<Figures>
+  <Figure src="/img/app/grids/elementMenu.webp" alt="What can be done with an item of the page" width="300px">The ⋮ button of an item</Figure>
+</Figures>
+
+| Gesture | Effect |
+|---|---|
+| **Tap** an item | Opens its settings, shared by all your devices |
+| **Palette** | [Customizes](/docs/documentation/widgets/apparence#personnaliser) the widget or the component, **on this device only**. It is filled when this is already done |
+| **⋮**, or long press | **Edit**, **Customize**, **Move to...** another page or a group, **Remove** |
+| **Handle**, on the right | Changes the order |
+| **Swipe** sideways | Removes the item from the page. A banner lets you undo for a few seconds |
+
+With more than ten items, a field lets you **search** for one by its name, its room or its type.
+
+With the [advanced grid](./grille-avancee.md), the order doesn't matter: the handle disappears, and the lock and the depth of each item are shown under its name.
+
+After changing the order or removing an item, tap **Save**, at the bottom of the screen.
 
 Removing a widget from a page doesn't delete it: it stays in the plugin, and on your other pages.
 

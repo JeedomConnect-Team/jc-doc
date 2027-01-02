@@ -33,8 +33,8 @@ You don't have to choose once and for all: a single page can be in advanced grid
 <Steps>
 
 1. **Long press its menu**, then choose **Edit this menu**.
-2. In the **Grid** card, tap **Grid mode** and choose **Advanced** or **Standard**.
-3. Tap the **floppy disk** to save.
+2. In **Grid mode**, choose **Advanced** or **Standard**.
+3. Tap **Save**, at the bottom of the screen.
 
 </Steps>
 

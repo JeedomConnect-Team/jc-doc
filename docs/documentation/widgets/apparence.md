@@ -50,7 +50,7 @@ Une lampe de couleur garde la couleur de la lampe, et une alarme déclenchée re
 
 ## Personnaliser un widget {#personnaliser}
 
-Appui long sur un widget (clic droit sur un ordinateur) → **Personnaliser ce widget**.
+Appui long sur un widget (clic droit sur un ordinateur) → **Personnaliser ce widget**. Vous pouvez aussi toucher la **palette** à côté de son nom, dans la [liste des éléments](/docs/documentation/app/mise-en-page/contenu#listes) d'une page.
 
 Ces réglages ne valent que **sur cet appareil** et passent avant ceux du widget. Un aperçu montre le résultat au fur et à mesure.
 
@@ -62,6 +62,10 @@ Ces réglages ne valent que **sur cet appareil** et passent avant ceux du widget
 | **Historique** | L'apparence de sa courbe |
 
 Le menu de la page permet de tout remettre à zéro avec **Réinitialiser**, ou de copier ces réglages vers d'autres widgets avec **Partager les paramètres**.
+
+### Personnaliser un composant {#composants}
+
+Un [composant](./composants.md) se personnalise de la même façon : **Personnaliser ce composant**, ou la palette. Vous retrouvez ses réglages d'apparence (texte, couleurs, tailles...), son fond, sa pastille et sa condition d'affichage. Ce qu'il fait, ses commandes et ses actions, reste le même sur tous vos appareils.
 
 ### Masquer des éléments {#masquer}
 

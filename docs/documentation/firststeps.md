@@ -110,16 +110,15 @@ Un **menu du bas** est une page de l'application : *Accueil*, *Étage*, *Jardin*
 <Steps>
 
 1. Revenez à l'accueil, encore vide, et touchez **Ajouter des éléments**.
-2. Touchez **+**, puis donnez un **nom** et une **image** au menu.
+2. Touchez **Ajouter**, puis donnez un **nom** et une **image** au menu.
 3. Touchez **Eléments** et acceptez d'enregistrer le menu.
-4. Touchez **Widgets**, cochez ceux que vous venez de créer et validez avec ✓.
-5. Touchez la **disquette** pour enregistrer la page.
+4. Touchez **Widgets**, cochez ceux que vous venez de créer et validez avec ✓ : ils sont aussitôt ajoutés à la page.
 
 </Steps>
 
 <Figures>
   <Figure src="/img/app/menuEdit.png" alt="Les réglages d'un menu du bas" width="280px">2 et 3. Le menu</Figure>
-  <Figure src="/img/app/grids/elements.webp" alt="La liste des éléments d'une page" width="280px">4 et 5. Le contenu de sa page</Figure>
+  <Figure src="/img/app/grids/elements.webp" alt="La liste des éléments d'une page" width="280px">4. Le contenu de sa page</Figure>
 </Figures>
 
 </TabItem>

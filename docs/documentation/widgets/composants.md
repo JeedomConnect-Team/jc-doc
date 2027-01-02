@@ -14,6 +14,8 @@ Un **composant** est un élément tout simple : un texte, une image, un bouton..
 Pour superposer des composants, passez la page en [grille avancée](/docs/documentation/app/mise-en-page/grille-avancee).
 :::
 
+Pour changer l'apparence d'un composant sur un seul appareil, utilisez [Personnaliser ce composant](./apparence.md#composants).
+
 ## Les 7 composants
 
 <Gallery>

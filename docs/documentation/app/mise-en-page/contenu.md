@@ -16,7 +16,7 @@ Une page contient trois sortes d'éléments :
 
 1. Faites un **appui long sur le menu** de la page, puis choisissez **Gérer le contenu**.
 2. Touchez **Widgets**, **Composants** ou **Groupe**. Pour les widgets et les composants, cochez ceux à ajouter ; vous pouvez aussi en créer un nouveau.
-3. Touchez la **disquette** pour enregistrer.
+3. Validez avec ✓ : les éléments sont aussitôt ajoutés à la page.
 
 </Steps>
 
@@ -35,9 +35,23 @@ Avec plusieurs Jeedom, une page peut aussi contenir des [widgets d'un autre Jeed
 
 ## Utiliser la liste {#listes}
 
-- **Touchez** un élément pour ouvrir ses réglages.
-- La **poignée**, à droite, change l'ordre. Avec la [grille avancée](./grille-avancee.md), l'ordre ne compte pas : la poignée est remplacée par le verrou et la profondeur de l'élément.
-- **Glissez** un élément sur le côté pour le retirer de la page. Un bandeau permet d'annuler pendant quelques secondes.
+<Figures>
+  <Figure src="/img/app/grids/elementMenu.webp" alt="Les actions possibles sur un élément de la page" width="300px">Le bouton ⋮ d'un élément</Figure>
+</Figures>
+
+| Geste | Effet |
+|---|---|
+| **Toucher** un élément | Ouvre ses réglages, communs à tous vos appareils |
+| **Palette** | [Personnalise](/docs/documentation/widgets/apparence#personnaliser) le widget ou le composant, **sur cet appareil seulement**. Elle est pleine quand c'est déjà fait |
+| **⋮**, ou appui long | **Editer**, **Personnaliser**, **Déplacer vers...** une autre page ou un groupe, **Retirer** |
+| **Poignée**, à droite | Change l'ordre |
+| **Glisser** sur le côté | Retire l'élément de la page. Un bandeau permet d'annuler pendant quelques secondes |
+
+Au-delà de dix éléments, un champ permet d'en **rechercher** un par son nom, sa pièce ou son type.
+
+Avec la [grille avancée](./grille-avancee.md), l'ordre ne compte pas : la poignée disparaît, et le verrou et la profondeur de chaque élément s'affichent sous son nom.
+
+Après un changement d'ordre ou un retrait, touchez **Enregistrer**, en bas de l'écran.
 
 Retirer un widget d'une page ne le supprime pas : il reste dans le plugin, et sur vos autres pages.
 

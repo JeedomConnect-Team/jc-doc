@@ -41,13 +41,17 @@ Faites un appui long sur un menu, du bas ou du haut (clic droit sur ordinateur).
   <Figure src="/img/app/menuManager.png" alt="La liste des menus du bas" width="330px">La liste des menus</Figure>
 </Figures>
 
-- **+** ajoute un menu.
+En haut, un **aperçu** montre la barre telle qu'elle sera.
+
+- **Ajouter** crée un menu.
 - **Touchez** un menu pour ouvrir ses réglages.
+- Le bouton gris sous son nom (*3 menus haut*, *8 éléments*) ouvre directement ce qu'il contient.
+- **⋮** permet aussi de le **masquer**, de le **supprimer** ou, pour un menu du haut, de le **déplacer** dans un autre menu du bas.
 - La **poignée**, à droite, change l'ordre.
 - **Glissez** un menu sur le côté pour le supprimer. Un bandeau permet d'annuler pendant quelques secondes.
 
-:::warning N'oubliez pas d'enregistrer
-Touchez la **disquette** de la barre du haut avant de quitter l'écran. Sinon, les changements sont perdus.
+:::note Enregistrer
+Dès que vous changez quelque chose, le bouton **Enregistrer** apparaît en bas de l'écran. Si vous quittez la page sans l'avoir touché, l'application vous demande quoi faire.
 :::
 
 ## Réglages d'un menu du bas {#menus-du-bas}
@@ -56,7 +60,9 @@ Touchez la **disquette** de la barre du haut avant de quitter l'écran. Sinon, l
   <Figure src="/img/app/menuEdit.png" alt="Réglages d'un menu du bas" width="330px" />
 </Figures>
 
-En haut de l'écran, un bouton ouvre ce que contient la page : **Menus haut** si elle a des onglets, **Eléments** sinon.
+L'image et le nom se changent directement en haut de l'écran : touchez l'image pour en choisir une autre, écrivez le nom dans son champ.
+
+En dessous, **Contenu** ouvre ce que contient la page : **Menus haut** si elle a des onglets, **Eléments** sinon.
 
 <Options>
 <Option name="Actif">
@@ -111,7 +117,7 @@ Une commande ou un scénario à lancer quand vous glissez le doigt **vers le hau
 
 ## Menus du haut {#menus-du-haut}
 
-Ils se créent depuis les réglages d'un menu du bas, avec le bouton **Menus haut**. Vous pouvez aussi n'utiliser que des menus du haut, sans menu du bas.
+Ils se créent depuis les réglages d'un menu du bas, avec la ligne **Menus haut**. Vous pouvez aussi n'utiliser que des menus du haut, sans menu du bas.
 
 Leurs réglages sont les mêmes, en plus court : actif, visible sous condition, nom et mode de grille.
 

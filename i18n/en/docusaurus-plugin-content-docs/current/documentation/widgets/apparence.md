@@ -50,7 +50,7 @@ A color light keeps the color of the light, and a triggered alarm stays red. [Te
 
 ## Customizing a widget {#personnaliser}
 
-Long press on a widget (right click on a computer) → **Customize this widget**.
+Long press on a widget (right click on a computer) → **Customize this widget**. You can also tap the **palette** next to its name, in the [list of the items](/docs/documentation/app/mise-en-page/contenu#listes) of a page.
 
 These settings only apply **on this device** and take precedence over those of the widget. A preview shows the result as you go.
 
@@ -62,6 +62,10 @@ These settings only apply **on this device** and take precedence over those of t
 | **History** | The look of its curve |
 
 The menu of the page lets you set everything back with **Reset**, or copy these settings to other widgets with **Settings share**.
+
+### Customizing a component {#composants}
+
+A [component](./composants.md) is customized the same way: **Customize this component**, or the palette. You find its settings of appearance (text, colors, sizes...), its background, its badge and its display condition. What it does, its commands and its actions, stays the same on all your devices.
 
 ### Hiding items {#masquer}
 

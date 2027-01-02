@@ -41,13 +41,17 @@ Long press a menu, at the bottom or at the top (right-click on a computer).
   <Figure src="/img/app/menuManager.png" alt="The list of the bottom menus" width="330px">The list of menus</Figure>
 </Figures>
 
-- **+** adds a menu.
+At the top, a **preview** shows the bar as it will be.
+
+- **Add** creates a menu.
 - **Tap** a menu to open its settings.
+- The grey button under its name (*3 top menus*, *8 items*) directly opens what it contains.
+- **⋮** also lets you **hide** it, **remove** it or, for a top menu, **move** it to another bottom menu.
 - The **handle**, on the right, changes the order.
 - **Swipe** a menu sideways to delete it. A banner lets you undo for a few seconds.
 
-:::warning Don't forget to save
-Tap the **floppy disk** in the header bar before leaving the screen. Otherwise, the changes are lost.
+:::note Saving
+As soon as you change something, the **Save** button appears at the bottom of the screen. If you leave the page without tapping it, the app asks you what to do.
 :::
 
 ## Settings of a bottom menu {#menus-du-bas}
@@ -56,7 +60,9 @@ Tap the **floppy disk** in the header bar before leaving the screen. Otherwise, 
   <Figure src="/img/app/menuEdit.png" alt="Settings of a bottom menu" width="330px" />
 </Figures>
 
-At the top of the screen, a button opens what the page contains: **Top menus** if it has tabs, **Elements** otherwise.
+The picture and the name are changed directly at the top of the screen: tap the picture to choose another one, write the name in its field.
+
+Below, **Content** opens what the page contains: **Top menus** if it has tabs, **Elements** otherwise.
 
 <Options>
 <Option name="Enable">
@@ -111,7 +117,7 @@ A command or a scenario to run when you swipe **up** or **down** on the icon of 
 
 ## Top menus {#menus-du-haut}
 
-They are created from the settings of a bottom menu, with the **Top menus** button. You can also use only top menus, without any bottom menu.
+They are created from the settings of a bottom menu, with the **Top menus** line. You can also use only top menus, without any bottom menu.
 
 Their settings are the same, but fewer: enable, visible under condition, name and grid mode.
 

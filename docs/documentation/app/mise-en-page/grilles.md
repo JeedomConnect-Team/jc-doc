@@ -33,8 +33,8 @@ Rien n'oblige à choisir une fois pour toutes : une seule page peut être en gri
 <Steps>
 
 1. Faites un **appui long sur son menu**, puis choisissez **Editer ce menu**.
-2. Dans la carte **Grille**, touchez **Mode de grille** et choisissez **Avancée** ou **Standard**.
-3. Touchez la **disquette** pour enregistrer.
+2. Dans **Mode de grille**, choisissez **Avancée** ou **Standard**.
+3. Touchez **Enregistrer**, en bas de l'écran.
 
 </Steps>
 

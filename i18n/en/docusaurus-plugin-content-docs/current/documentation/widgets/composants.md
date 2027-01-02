@@ -14,6 +14,8 @@ A **component** is a very simple element: a text, a picture, a button... It has 
 To stack components, switch the page to the [advanced grid](/docs/documentation/app/mise-en-page/grille-avancee).
 :::
 
+To change the look of a component on one device only, use [Customize this component](./apparence.md#composants).
+
 ## The 7 components {#les-7-composants}
 
 <Gallery>
