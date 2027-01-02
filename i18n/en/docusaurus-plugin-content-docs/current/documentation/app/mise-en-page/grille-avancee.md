@@ -106,7 +106,7 @@ To always keep the same presentation, choose it with the [Forced display](/docs/
 
 ## Groups {#groupes}
 
-In an advanced grid, a [group](./contenu.md#groupes) is a frame that is always open, with **its own grid**: its items are placed freely inside.
+In an advanced grid, a [group](./contenu.md#groupes) is a frame that is always open, with **its own grid**: its items are placed freely inside. It doesn't fold: tapping its title doesn't close it, and the **Expanded by default** option has no effect.
 
 <Figures>
   <Figure src="/img/app/grids/groupAdvanced.webp" alt="A Lights group at the top of an advanced grid" width="280px">A group and its three lights</Figure>

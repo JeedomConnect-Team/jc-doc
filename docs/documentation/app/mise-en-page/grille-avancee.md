@@ -106,7 +106,7 @@ Pour garder toujours la même présentation, choisissez-la avec l'option [Affich
 
 ## Les groupes {#groupes}
 
-Dans une grille avancée, un [groupe](./contenu.md#groupes) est un cadre toujours ouvert, avec **sa propre grille** : ses éléments se placent librement à l'intérieur.
+Dans une grille avancée, un [groupe](./contenu.md#groupes) est un cadre toujours ouvert, avec **sa propre grille** : ses éléments se placent librement à l'intérieur. Il ne se replie pas : toucher son titre ne le ferme pas, et l'option **Développé par défaut** est sans effet.
 
 <Figures>
   <Figure src="/img/app/grids/groupAdvanced.webp" alt="Un groupe Lumières en haut d'une grille avancée" width="280px">Un groupe et ses trois lampes</Figure>

@@ -70,6 +70,8 @@ Pour changer un widget de place sans ouvrir la liste :
 
 Un groupe rassemble des éléments sous un titre. Toucher ce titre ouvre ou ferme le groupe : la page reste courte, et tout reste à portée de main.
 
+Dans une [grille avancée](./grille-avancee.md#groupes), un groupe ne se replie pas : il reste toujours ouvert.
+
 <Figures>
   <Figure src="/img/app/grids/group.webp" alt="Une page avec un groupe ouvert et un groupe fermé" width="300px">Un groupe ouvert, un autre fermé</Figure>
 </Figures>
@@ -89,7 +91,7 @@ Le titre du groupe.
 </Option>
 <Option name="Développé par défaut">
 
-Le groupe est ouvert quand la page s'affiche. Sinon, il est fermé.
+Le groupe est ouvert quand la page s'affiche. Sinon, il est fermé. Sans effet dans une grille avancée.
 
 </Option>
 <Option name="Couleur du titre">

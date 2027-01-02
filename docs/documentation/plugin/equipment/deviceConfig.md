@@ -132,7 +132,7 @@ Avec [plusieurs Jeedom](/docs/documentation/app/multiJeedom#widgets-dun-autre-je
 |---|---|
 | **Actif** | Affiche ou masque le groupe |
 | **Nom**, **Couleur du titre** | Le titre du groupe, et sa couleur |
-| **Développé par défaut** | Le groupe est ouvert à l'affichage de la page |
+| **Développé par défaut** | Le groupe est ouvert à l'affichage de la page. Sans effet en [grille avancée](/docs/documentation/app/mise-en-page/grille-avancee#groupes), où un groupe reste toujours ouvert |
 
 ## Fond d'écran
 

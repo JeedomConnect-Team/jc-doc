@@ -70,6 +70,8 @@ To move a widget without opening the list:
 
 A group gathers items under a title. Tapping this title opens or closes the group: the page stays short, and everything stays within reach.
 
+In an [advanced grid](./grille-avancee.md#groupes), a group doesn't fold: it always stays open.
+
 <Figures>
   <Figure src="/img/app/grids/group.webp" alt="A page with an open group and a closed group" width="300px">An open group, and a closed one</Figure>
 </Figures>
@@ -89,7 +91,7 @@ The title of the group.
 </Option>
 <Option name="Expanded by default">
 
-The group is open when the page is shown. Otherwise, it is closed.
+The group is open when the page is shown. Otherwise, it is closed. No effect in an advanced grid.
 
 </Option>
 <Option name="Title color">

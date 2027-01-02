@@ -132,7 +132,7 @@ With [several Jeedoms](/docs/documentation/app/multiJeedom#widgets-dun-autre-jee
 |---|---|
 | **Actif** (Enabled) | Shows or hides the group |
 | **Nom** (Name), **Couleur du titre** (Title color) | The title of the group, and its color |
-| **Développé par défaut** (Expanded by default) | The group is open when the page is shown |
+| **Développé par défaut** (Expanded by default) | The group is open when the page is shown. No effect in an [advanced grid](/docs/documentation/app/mise-en-page/grille-avancee#groupes), where a group always stays open |
 
 ## Fond d'écran (Background) {#fond-décran}
 
