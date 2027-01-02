@@ -19,6 +19,11 @@ What changes in JeeConnect, version by version. The app and the plugin move forw
 
 ## Version 2.0.2 (coming soon)
 
+**Menus**
+
+- [Bottom menu](/docs/documentation/app/apparence/menus#menus-du-bas): its position and its titles now have an automatic choice, according to the screen. At the bottom in portrait, on the left in landscape
+- Fix position of the menu and titles that didn't follow your choice on a wide screen
+
 **Plugin**
 
 - Fix installation of the dependencies: it failed every time when the Python environment of the plugin was damaged. It is now created again automatically

@@ -27,14 +27,17 @@ Taille des titres : petit, moyen ou grand.
 ## Menus du bas {#menus-du-bas}
 
 <Options>
-<Option name="Menu du bas à gauche">
+<Option name="Position du menu bas">
 
-Place la barre à gauche de l'écran. C'est plus confortable en paysage et sur une tablette. Quand l'écran ou la fenêtre est très large, l'application le fait d'elle-même.
+- **Automatique** (par défaut) : en bas quand l'écran ou la fenêtre est en portrait, à gauche en paysage.
+- **En bas** ou **À gauche** : toujours à cet endroit.
 
 </Option>
-<Option name="Cacher le titre des menus bas">
+<Option name="Titre des menus bas">
 
-Ne garde que les icônes.
+- **Automatique** (par défaut) : le titre est affiché, sauf quand la barre est à gauche d'un petit écran, comme un téléphone en paysage.
+- **Affiché** : toujours avec le titre.
+- **Masqué** : seulement les icônes.
 
 </Option>
 <Option name="Taille du menu bas">

@@ -27,14 +27,17 @@ Size of the titles: small, medium or large.
 ## Bottom menus {#menus-du-bas}
 
 <Options>
-<Option name="Bottom menu to left">
+<Option name="Bottom menu position">
 
-Puts the bar on the left of the screen. It is more comfortable in landscape and on a tablet. When the screen or the window is very wide, the app does it by itself.
+- **Automatic** (default): at the bottom when the screen or the window is in portrait, on the left in landscape.
+- **At the bottom** or **On the left**: always there.
 
 </Option>
-<Option name="Hide bottom menu titles">
+<Option name="Bottom menu titles">
 
-Only keeps the icons.
+- **Automatic** (default): the title is shown, except when the bar is on the left of a small screen, like a phone in landscape.
+- **Shown**: always with the title.
+- **Hidden**: only the icons.
 
 </Option>
 <Option name="Bottom menu size">
