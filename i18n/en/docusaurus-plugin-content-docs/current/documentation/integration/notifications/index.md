@@ -2,6 +2,7 @@
 title: Notifications
 sidebar_label: Overview
 pagination_label: Notifications
+keywords: ["push notification", "push notifications", "alert"]
 description: "Receiving Jeedom's messages on the phone, the tablet, the computer and in the car."
 ---
 
